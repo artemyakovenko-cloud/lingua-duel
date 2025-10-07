@@ -1,0 +1,72 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  nickname  String
+  createdAt DateTime @default(now())
+  games     Game[]
+  scores    Score[]
+}
+
+model Word {
+  id            String   @id @default(cuid())
+  langFrom      String
+  langTo        String
+  textFrom      String
+  textToCorrect String
+  distractors   String[]
+  level         String
+  createdAt     DateTime @default(now())
+  rounds        Round[]
+
+  @@unique([textFrom, textToCorrect], name: "textFrom_textToCorrect_unique")
+}
+
+model Game {
+  id              String   @id @default(cuid())
+  userId          String
+  mode            String
+  totalRounds     Int
+  botCorrectCount Int?
+  seed            String?
+  startedAt       DateTime @default(now())
+  finishedAt      DateTime?
+  user            User     @relation(fields: [userId], references: [id])
+  rounds          Round[]
+}
+
+model Round {
+  id      String   @id @default(cuid())
+  gameId  String
+  wordId  String
+  correct Boolean
+  answer  String?
+  timeMs  Int
+  game    Game    @relation(fields: [gameId], references: [id])
+  word    Word    @relation(fields: [wordId], references: [id])
+}
+
+model Score {
+  id        String   @id @default(cuid())
+  userId    String
+  points    Int
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+model Room {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  seed      String
+  state     String
+  hostId    String
+  guestId   String?
+  createdAt DateTime @default(now())
+}
