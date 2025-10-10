@@ -41,20 +41,26 @@ export default function Game() {
   if (!data) return <div className="card">Loading...</div>;
   const round = data.rounds[idx];
 
-  async function handleAnswer(answer: string) {
-    if (!round) return;
-    await post('/game/answer', { gameId: data.gameId, roundId: round.roundId, mode, answer, startedAt: startTsRef.current });
-    const next = idx + 1;
-    if (next >= data.rounds.length) {
-      const res: any = await post('/game/finish', { gameId: data.gameId });
-      nav('/result', { state: res });
-      setStatus('done');
-    } else {
-      setIdx(next);
-      startTsRef.current = Date.now();
-      setBar(100);
-    }
+async function handleAnswer(answer: string) {
+  if (!round) return;
+  await post('/game/answer', {
+    gameId: data!.gameId,
+    roundId: round.roundId,
+    mode,
+    answer,
+    startedAt: startTsRef.current
+  });
+  const next = idx + 1;
+  if (next >= data!.rounds.length) {
+    const res: any = await post('/game/finish', { gameId: data!.gameId });
+    nav('/result', { state: res });
+    setStatus('done');
+  } else {
+    setIdx(next);
+    startTsRef.current = Date.now();
+    setBar(100);
   }
+}
 
   return (
     <div className="card grid">

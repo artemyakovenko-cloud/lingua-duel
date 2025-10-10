@@ -3,8 +3,9 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
 }
 
 model User {
@@ -30,20 +31,20 @@ model Word {
 }
 
 model Game {
-  id              String   @id @default(cuid())
+  id              String    @id @default(cuid())
   userId          String
   mode            String
   totalRounds     Int
   botCorrectCount Int?
   seed            String?
-  startedAt       DateTime @default(now())
+  startedAt       DateTime  @default(now())
   finishedAt      DateTime?
-  user            User     @relation(fields: [userId], references: [id])
+  user            User      @relation(fields: [userId], references: [id])
   rounds          Round[]
 }
 
 model Round {
-  id      String   @id @default(cuid())
+  id      String  @id @default(cuid())
   gameId  String
   wordId  String
   correct Boolean
