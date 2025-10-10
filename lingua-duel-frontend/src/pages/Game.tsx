@@ -52,7 +52,7 @@ export default function Game() {
     });
     const next = idx + 1;
     if (next >= data!.rounds.length) {
-      const res: any = await post('/game/finish', { gameId: data!.gameId });
+      const res = await post('/game/finish', { gameId: data!.gameId });
       nav('/result', { state: res });
       setStatus('done');
     } else {

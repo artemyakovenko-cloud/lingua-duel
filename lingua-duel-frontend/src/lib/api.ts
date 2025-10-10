@@ -1,5 +1,4 @@
-// src/lib/api.ts
-const API = import.meta.env.VITE_API_URL || 'http://localhost:8080';
+const API = (import.meta as any).env?.VITE_API_URL ?? 'http://localhost:8080';
 
 export async function post<T>(path: string, body: any): Promise<T> {
   const res = await fetch(`${API}${path}`, {
