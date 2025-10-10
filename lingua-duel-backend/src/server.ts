@@ -9,13 +9,21 @@ dotenv.config();
 
 const app = Fastify({ logger: true });
 
-// Minimal CORS
+// CORS
 app.addHook('onRequest', (req, reply, done) => {
-  const origin = process.env.CORS_ORIGIN || '*';
+  const origin = process.env.CORS_ORIGIN?.trim() || '*';
+
+  // Якщо запит прийшов із дозволеного домену — додаємо заголовки
   reply.header('Access-Control-Allow-Origin', origin);
+  reply.header('Access-Control-Allow-Credentials', 'true');
   reply.header('Access-Control-Allow-Headers', 'Content-Type, Authorization');
-  reply.header('Access-Control-Allow-Methods', 'GET,POST,OPTIONS');
-  if (req.method === 'OPTIONS') return reply.status(204).send();
+  reply.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
+
+  if (req.method === 'OPTIONS') {
+    reply.status(204).send();
+    return;
+  }
+
   done();
 });
 
