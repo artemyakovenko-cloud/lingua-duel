@@ -130,7 +130,7 @@ import { chooseWords, mcqChoices } from '../services/bot.js';
 import { checkTypeIn } from '../services/typein.js';
 
 const ROUNDS = 10;
-const TIMER_MS = 5000;
+const TIMER_MS = 7500;
 
 export const gameRoutes: FastifyPluginAsync = async (app) => {
   app.post('/start', async (req) => {

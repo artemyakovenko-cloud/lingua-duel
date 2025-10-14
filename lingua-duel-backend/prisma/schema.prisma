@@ -5,7 +5,6 @@ generator client {
 datasource db {
   provider  = "postgresql"
   url       = env("DATABASE_URL")
-  directUrl = env("DIRECT_URL")
 }
 
 model User {
@@ -17,17 +16,18 @@ model User {
 }
 
 model Word {
-  id            String   @id @default(cuid())
-  langFrom      String
-  langTo        String
-  textFrom      String
-  textToCorrect String
-  distractors   String[]
-  level         String
-  createdAt     DateTime @default(now())
-  rounds        Round[]
+  id             String    @id @default(cuid())
+  langFrom       String
+  langTo         String
+  textFrom       String
+  textToCorrect  String
+  distractors    String[]
+  level          String
+  createdAt      DateTime  @default(now())
+  rounds         Round[]
 
-  @@unique([textFrom, textToCorrect], name: "textFrom_textToCorrect_unique")
+  @@unique([langFrom, langTo, textFrom, textToCorrect], name: "unique_word_per_lang_pair")
+  @@index([langFrom, langTo], name: "by_lang_pair")
 }
 
 model Game {
