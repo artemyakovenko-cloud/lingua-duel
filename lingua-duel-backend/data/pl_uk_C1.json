@@ -1,0 +1,1402 @@
+[
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ambitny",
+    "textToCorrect": "амбітний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dokładny",
+    "textToCorrect": "точний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sumienny",
+    "textToCorrect": "сумлінний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "niezawodny",
+    "textToCorrect": "надійний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "niezależny",
+    "textToCorrect": "незалежний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "skromny",
+    "textToCorrect": "скромний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ostrożny",
+    "textToCorrect": "обережний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zaradny",
+    "textToCorrect": "кмітливий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wytrwały",
+    "textToCorrect": "витривалий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprawny",
+    "textToCorrect": "справний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rzetelny",
+    "textToCorrect": "добросовісний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "życzliwy",
+    "textToCorrect": "доброжичливий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uprzejmy",
+    "textToCorrect": "учтивий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "stanowczy",
+    "textToCorrect": "рішучий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "swobodny",
+    "textToCorrect": "вільний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "bezpośredni",
+    "textToCorrect": "безпосередній",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wrażliwy",
+    "textToCorrect": "чутливий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wrogi",
+    "textToCorrect": "ворожий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "lojalny",
+    "textToCorrect": "лояльний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "obojętny",
+    "textToCorrect": "байдужий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nerwowy",
+    "textToCorrect": "нервовий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "spięty",
+    "textToCorrect": "зажатий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zdecydowany",
+    "textToCorrect": "рішучий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozsądny",
+    "textToCorrect": "розсудливий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "porządny",
+    "textToCorrect": "порядний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pewny",
+    "textToCorrect": "певний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przyjazny",
+    "textToCorrect": "дружній",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "konkretny",
+    "textToCorrect": "конкретний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pomocny",
+    "textToCorrect": "корисний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wylewny",
+    "textToCorrect": "відвертий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uzasadniać",
+    "textToCorrect": "обґрунтовувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "negocjować",
+    "textToCorrect": "перемовлятись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zastosować",
+    "textToCorrect": "застосувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wdrażać",
+    "textToCorrect": "впроваджувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przełożyć",
+    "textToCorrect": "перенести",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odwołać",
+    "textToCorrect": "скасувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "doprecyzować",
+    "textToCorrect": "уточнити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nadzorować",
+    "textToCorrect": "наглядати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zabezpieczyć",
+    "textToCorrect": "забезпечити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zlekceważyć",
+    "textToCorrect": "знехтувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zrezygnować",
+    "textToCorrect": "відмовитись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wykluczyć",
+    "textToCorrect": "виключити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uwzględnić",
+    "textToCorrect": "врахувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przestrzegać",
+    "textToCorrect": "дотримуватись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ocenić",
+    "textToCorrect": "оцінити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "porównać",
+    "textToCorrect": "порівняти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przewidzieć",
+    "textToCorrect": "передбачити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wyjaśnić",
+    "textToCorrect": "пояснити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zidentyfikować",
+    "textToCorrect": "ідентифікувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "założyć",
+    "textToCorrect": "припустити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ustalić",
+    "textToCorrect": "встановити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przekonać",
+    "textToCorrect": "переконати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odkładać",
+    "textToCorrect": "відкладати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wznowić",
+    "textToCorrect": "відновити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przyspieszyć",
+    "textToCorrect": "прискорити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "spowolnić",
+    "textToCorrect": "сповільнити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ograniczyć",
+    "textToCorrect": "обмежити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "poszerzyć",
+    "textToCorrect": "розширити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprostować",
+    "textToCorrect": "спростувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zaktualizować",
+    "textToCorrect": "оновити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wykazać",
+    "textToCorrect": "показати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pochwalić",
+    "textToCorrect": "похвалити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uprzedzić",
+    "textToCorrect": "попередити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zawahać się",
+    "textToCorrect": "заперечуватись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zaakceptować",
+    "textToCorrect": "прийняти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odrzucić",
+    "textToCorrect": "відхилити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zaproponować",
+    "textToCorrect": "запропонувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odpowiedzieć",
+    "textToCorrect": "відповісти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przypuszczać",
+    "textToCorrect": "припускати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "namawiać",
+    "textToCorrect": "намовляти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dostosować",
+    "textToCorrect": "пристосувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozwiązać",
+    "textToCorrect": "розв’язати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zabezpieczać",
+    "textToCorrect": "забезпечувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozważać",
+    "textToCorrect": "розмірковувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dopilnować",
+    "textToCorrect": "додивитись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uzgodnić",
+    "textToCorrect": "узгодити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wahać się",
+    "textToCorrect": "вагатись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zapobiegać",
+    "textToCorrect": "запобігати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wątpliwość",
+    "textToCorrect": "сумнів",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprzeczność",
+    "textToCorrect": "суперечність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uzasadnienie",
+    "textToCorrect": "обґрунтування",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "porozumienie",
+    "textToCorrect": "порозуміння",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przyzwyczajenie",
+    "textToCorrect": "звичка",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odpowiedzialność",
+    "textToCorrect": "відповідальність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przydział",
+    "textToCorrect": "розподіл",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "terminarz",
+    "textToCorrect": "розклад",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rezerwacja",
+    "textToCorrect": "бронювання",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "potwierdzenie",
+    "textToCorrect": "підтвердження",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprzęt",
+    "textToCorrect": "обладнання",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "oprogramowanie",
+    "textToCorrect": "програмне забезпечення",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dostęp",
+    "textToCorrect": "доступ",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uprawnienia",
+    "textToCorrect": "повноваження",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zależność",
+    "textToCorrect": "залежність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ustalenie",
+    "textToCorrect": "встановлення",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "warunek",
+    "textToCorrect": "умова",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przepis",
+    "textToCorrect": "правило",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ograniczenie",
+    "textToCorrect": "обмеження",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozszerzenie",
+    "textToCorrect": "розширення",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szczegół",
+    "textToCorrect": "деталь",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wersja",
+    "textToCorrect": "версія",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "konsultacja",
+    "textToCorrect": "консультація",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uwaga",
+    "textToCorrect": "увага",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wniosek",
+    "textToCorrect": "висновок",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dowód",
+    "textToCorrect": "доказ",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "postęp",
+    "textToCorrect": "прогрес",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "trudność",
+    "textToCorrect": "трудність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "usterka",
+    "textToCorrect": "несправність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "awaria",
+    "textToCorrect": "поломка",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "naprawa",
+    "textToCorrect": "ремонт",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wymiana",
+    "textToCorrect": "заміна",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "oszczędność",
+    "textToCorrect": "економія",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wydatki",
+    "textToCorrect": "видатки",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "umowa",
+    "textToCorrect": "угода",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zobowiązanie",
+    "textToCorrect": "зобов’язання",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozliczenie",
+    "textToCorrect": "розрахунок",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przelew",
+    "textToCorrect": "переказ",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "saldo",
+    "textToCorrect": "сальдо",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "potrącenie",
+    "textToCorrect": "вирахування",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "świadczenie",
+    "textToCorrect": "виплата",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zysk",
+    "textToCorrect": "прибуток",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "strata",
+    "textToCorrect": "збиток",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zapasy",
+    "textToCorrect": "запаси",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "harmonogram",
+    "textToCorrect": "графік",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "priorytet",
+    "textToCorrect": "пріоритет",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pomiar",
+    "textToCorrect": "вимір",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ocena",
+    "textToCorrect": "оцінка",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ryzyko",
+    "textToCorrect": "ризик",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "korzyść",
+    "textToCorrect": "користь",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "konflikt",
+    "textToCorrect": "конфлікт",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "porada",
+    "textToCorrect": "порада",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nawyk",
+    "textToCorrect": "звичка",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "napięcie",
+    "textToCorrect": "напруга",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "komfort",
+    "textToCorrect": "комфорт",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przeciążenie",
+    "textToCorrect": "перевантаження",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odporność",
+    "textToCorrect": "стійкість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "równowaga",
+    "textToCorrect": "рівновага",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "motywacja",
+    "textToCorrect": "мотивація",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wyzwanie",
+    "textToCorrect": "виклик",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozwiązanie",
+    "textToCorrect": "рішення",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wskazówka",
+    "textToCorrect": "підказка",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mam mieszane uczucia",
+    "textToCorrect": "маю змішані почуття",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "trudno powiedzieć",
+    "textToCorrect": "важко сказати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jestem pod presją",
+    "textToCorrect": "я є під тиском",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "z całym szacunkiem",
+    "textToCorrect": "з усією повагою",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "muszę przyznać",
+    "textToCorrect": "мушу визнати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie mam wątpliwości",
+    "textToCorrect": "не маю сумнівів",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to nie wystarczy",
+    "textToCorrect": "це не вистачить",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to nie działa",
+    "textToCorrect": "це не працює",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to ma sens",
+    "textToCorrect": "це має сенс",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to nie ma sensu",
+    "textToCorrect": "це не має сенсу",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "co proponujesz",
+    "textToCorrect": "що пропонуєш",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "co sugerujesz",
+    "textToCorrect": "що пропонуєш",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "na wszelki wypadek",
+    "textToCorrect": "на всякий випадок",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "na dłuższą metę",
+    "textToCorrect": "на довшу мету",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "w grę wchodzi",
+    "textToCorrect": "в гру входить",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "weź pod uwagę",
+    "textToCorrect": "візьми до уваги",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "biorę to pod uwagę",
+    "textToCorrect": "беру це до уваги",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dla świętego spokoju",
+    "textToCorrect": "для святого спокою",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "do rzeczy",
+    "textToCorrect": "до речі",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "bez dwóch zdań",
+    "textToCorrect": "без двох слів",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie wykluczam",
+    "textToCorrect": "не виключаю",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to zależy",
+    "textToCorrect": "це залежить",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "masz rację",
+    "textToCorrect": "маєш рацію",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "po pierwsze",
+    "textToCorrect": "по-перше",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "po drugie",
+    "textToCorrect": "по-друге",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie jestem pewien",
+    "textToCorrect": "не є певен",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jestem przekonany",
+    "textToCorrect": "я є переконаний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zgadzam się częściowo",
+    "textToCorrect": "погоджуюся частково",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to brzmi rozsądnie",
+    "textToCorrect": "це звучить розсудливо",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprawa jest pilna",
+    "textToCorrect": "справа є термінова",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "bez pośpiechu",
+    "textToCorrect": "без поспіху",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "daj znać",
+    "textToCorrect": "дай знати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "od razu",
+    "textToCorrect": "відразу",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie teraz",
+    "textToCorrect": "не зараз",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "za chwilę",
+    "textToCorrect": "за мить",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jak najszybciej",
+    "textToCorrect": "якнайшвидше",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "w miarę możliwości",
+    "textToCorrect": "в міру можливостей",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie mam czasu",
+    "textToCorrect": "не маю часу",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie widzę problemu",
+    "textToCorrect": "не бачу проблеми",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to wymaga czasu",
+    "textToCorrect": "це вимагає часу",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to jest priorytet",
+    "textToCorrect": "це є пріоритет",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to jest ryzyko",
+    "textToCorrect": "це є ризик",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to się opłaca",
+    "textToCorrect": "це окупається",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to nie opłaca się",
+    "textToCorrect": "це не окупається",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "daj mi znać",
+    "textToCorrect": "дай мені знати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "daj proszę znać",
+    "textToCorrect": "дай прошу знати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mam propozycję",
+    "textToCorrect": "маю пропозицію",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dobra robota",
+    "textToCorrect": "добра робота",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "biorę odpowiedzialność",
+    "textToCorrect": "беру відповідальність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mam zobowiązanie",
+    "textToCorrect": "маю зобов’язання",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie mam pewności",
+    "textToCorrect": "не маю певності",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie wykluczam tego",
+    "textToCorrect": "не виключаю цього",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie zapominaj",
+    "textToCorrect": "не забувай",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to priorytet teraz",
+    "textToCorrect": "це пріоритет зараз",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprawdzę to",
+    "textToCorrect": "перевірю це",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zaktualizuję jutro",
+    "textToCorrect": "оновлю завтра",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "potrzebuję potwierdzenia",
+    "textToCorrect": "потребую підтвердження",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "brakuje szczegółów",
+    "textToCorrect": "бракує деталей",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przejdźmy dalej",
+    "textToCorrect": "перейдемо далі",
+    "level": "C1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to moja decyzja",
+    "textToCorrect": "це моє рішення",
+    "level": "C1"
+  }
+]

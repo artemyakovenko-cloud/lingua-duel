@@ -1,0 +1,1402 @@
+[
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "acquaintance",
+    "textToCorrect": "знайомство, знайомий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "adolescent",
+    "textToCorrect": "підліток",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "affectionate",
+    "textToCorrect": "ласкавий, ніжний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "agitated",
+    "textToCorrect": "схвильований",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "allege",
+    "textToCorrect": "стверджувати без доказів",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "alleviate",
+    "textToCorrect": "полегшувати",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ambiguity",
+    "textToCorrect": "неоднозначність",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ample",
+    "textToCorrect": "достатній, широкий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "anxious",
+    "textToCorrect": "стурбований",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "appealing",
+    "textToCorrect": "привабливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "apprehensive",
+    "textToCorrect": "стривожений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "arrogant",
+    "textToCorrect": "зарозумілий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "astonished",
+    "textToCorrect": "здивований",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "authentic",
+    "textToCorrect": "справжній",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "awkward",
+    "textToCorrect": "незграбний, незручний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "baffled",
+    "textToCorrect": "збентежений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bargain",
+    "textToCorrect": "вигідна угода",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bashful",
+    "textToCorrect": "сором’язливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "benevolent",
+    "textToCorrect": "доброзичливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "blissful",
+    "textToCorrect": "блаженний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "boast",
+    "textToCorrect": "хвалитися",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bold",
+    "textToCorrect": "сміливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "brag",
+    "textToCorrect": "вихвалятися",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "brisk",
+    "textToCorrect": "жвавий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "brittle",
+    "textToCorrect": "крихкий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "broad-minded",
+    "textToCorrect": "толерантний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "brutal",
+    "textToCorrect": "жорстокий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "candid",
+    "textToCorrect": "щирий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "capable",
+    "textToCorrect": "здатний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "carefree",
+    "textToCorrect": "безтурботний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cautious",
+    "textToCorrect": "обережний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "chaotic",
+    "textToCorrect": "хаотичний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "charming",
+    "textToCorrect": "чарівний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cheerful",
+    "textToCorrect": "веселий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cling",
+    "textToCorrect": "чіплятися",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "coherent",
+    "textToCorrect": "логічний, зв’язний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "collaborate",
+    "textToCorrect": "співпрацювати",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "compassionate",
+    "textToCorrect": "співчутливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "complacent",
+    "textToCorrect": "самозадоволений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "comprehensive",
+    "textToCorrect": "повний, всебічний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "contemplate",
+    "textToCorrect": "обмірковувати",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "content",
+    "textToCorrect": "задоволений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "contradict",
+    "textToCorrect": "суперечити",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "contribute",
+    "textToCorrect": "сприяти",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conversational",
+    "textToCorrect": "розмовний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cordial",
+    "textToCorrect": "сердечний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "courteous",
+    "textToCorrect": "ввічливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "credible",
+    "textToCorrect": "правдоподібний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "crucial",
+    "textToCorrect": "вирішальний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cynical",
+    "textToCorrect": "цинічний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dazzling",
+    "textToCorrect": "вражаючий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "decent",
+    "textToCorrect": "пристойний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dedicated",
+    "textToCorrect": "відданий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "deliberate",
+    "textToCorrect": "навмисний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "delicate",
+    "textToCorrect": "ніжний, делікатний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "delighted",
+    "textToCorrect": "задоволений, щасливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "demanding",
+    "textToCorrect": "вимогливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dense",
+    "textToCorrect": "густий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dependable",
+    "textToCorrect": "надійний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "desperate",
+    "textToCorrect": "відчайдушний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dignified",
+    "textToCorrect": "гідний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "diligent",
+    "textToCorrect": "старанний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "discreet",
+    "textToCorrect": "обережний, тактовний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "distinctive",
+    "textToCorrect": "відмінний, характерний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "distracted",
+    "textToCorrect": "розсіяний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "divine",
+    "textToCorrect": "божественний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dominant",
+    "textToCorrect": "домінуючий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "down-to-earth",
+    "textToCorrect": "практичний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dreary",
+    "textToCorrect": "похмурий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "durable",
+    "textToCorrect": "міцний, довговічний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "eccentric",
+    "textToCorrect": "ексцентричний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "elated",
+    "textToCorrect": "захоплений, у піднесеному настрої",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "eloquent",
+    "textToCorrect": "красномовний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "embrace",
+    "textToCorrect": "приймати, обіймати",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "emphasize",
+    "textToCorrect": "підкреслювати",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "empathetic",
+    "textToCorrect": "емпатичний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "endure",
+    "textToCorrect": "витримувати",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enrich",
+    "textToCorrect": "збагачувати",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enthusiastic",
+    "textToCorrect": "ентузіазмований",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "essential",
+    "textToCorrect": "необхідний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "established",
+    "textToCorrect": "відомий, усталений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exceptional",
+    "textToCorrect": "винятковий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exhausted",
+    "textToCorrect": "виснажений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exhilarated",
+    "textToCorrect": "піднесений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "explicit",
+    "textToCorrect": "чіткий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fascinated",
+    "textToCorrect": "зачарований",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "feasible",
+    "textToCorrect": "здійсненний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "flexible",
+    "textToCorrect": "гнучкий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "flustered",
+    "textToCorrect": "схвильований",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fortunate",
+    "textToCorrect": "щасливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fragile",
+    "textToCorrect": "крихкий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "frank",
+    "textToCorrect": "відвертий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "frantic",
+    "textToCorrect": "шалений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "furious",
+    "textToCorrect": "розлючений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "genuine",
+    "textToCorrect": "справжній",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "gloomy",
+    "textToCorrect": "похмурий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "graceful",
+    "textToCorrect": "витончений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "grateful",
+    "textToCorrect": "вдячний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "greedy",
+    "textToCorrect": "жадібний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "guilty",
+    "textToCorrect": "винний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "handy",
+    "textToCorrect": "зручний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "harsh",
+    "textToCorrect": "різкий, суворий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hassle",
+    "textToCorrect": "морока, клопіт",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hazardous",
+    "textToCorrect": "небезпечний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hesitant",
+    "textToCorrect": "нерішучий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hostile",
+    "textToCorrect": "ворожий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "humble",
+    "textToCorrect": "скромний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hysterical",
+    "textToCorrect": "істеричний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ignorant",
+    "textToCorrect": "неосвічений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "imminent",
+    "textToCorrect": "неминучий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "impartial",
+    "textToCorrect": "неупереджений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "impeccable",
+    "textToCorrect": "бездоганний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "impressive",
+    "textToCorrect": "вражаючий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "incredible",
+    "textToCorrect": "неймовірний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "indifferent",
+    "textToCorrect": "байдужий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "indignant",
+    "textToCorrect": "обурений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "indispensable",
+    "textToCorrect": "незамінний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "inevitable",
+    "textToCorrect": "неминучий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ingenious",
+    "textToCorrect": "винахідливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "inquisitive",
+    "textToCorrect": "допитливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "insightful",
+    "textToCorrect": "проникливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "insistent",
+    "textToCorrect": "наполегливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "inspiring",
+    "textToCorrect": "надихаючий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "intense",
+    "textToCorrect": "інтенсивний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "intriguing",
+    "textToCorrect": "захопливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "intuitive",
+    "textToCorrect": "інтуїтивний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "irritable",
+    "textToCorrect": "дратівливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "jealous",
+    "textToCorrect": "заздрісний, ревнивий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "joyful",
+    "textToCorrect": "радісний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "keen",
+    "textToCorrect": "захоплений, проникливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lenient",
+    "textToCorrect": "поблажливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "liberate",
+    "textToCorrect": "звільняти",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lifeless",
+    "textToCorrect": "безжиттєвий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lonely",
+    "textToCorrect": "самотній",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "loyal",
+    "textToCorrect": "вірний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "magnificent",
+    "textToCorrect": "величний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "mature",
+    "textToCorrect": "зрілий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "meaningful",
+    "textToCorrect": "змістовний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "meticulous",
+    "textToCorrect": "ретельний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "miserable",
+    "textToCorrect": "нещасний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "modest",
+    "textToCorrect": "скромний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "moody",
+    "textToCorrect": "мінливий у настрої",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "motivated",
+    "textToCorrect": "вмотивований",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "naive",
+    "textToCorrect": "наївний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "negligent",
+    "textToCorrect": "недбалий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "nostalgic",
+    "textToCorrect": "ностальгічний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "notorious",
+    "textToCorrect": "сумнозвісний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "obedient",
+    "textToCorrect": "слухняний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "oblivious",
+    "textToCorrect": "неуважний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "obscure",
+    "textToCorrect": "незрозумілий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "odd",
+    "textToCorrect": "дивний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "offensive",
+    "textToCorrect": "образливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "optimistic",
+    "textToCorrect": "оптимістичний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "outgoing",
+    "textToCorrect": "комунікабельний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "outspoken",
+    "textToCorrect": "щирий, прямий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "overwhelmed",
+    "textToCorrect": "пригнічений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "painstaking",
+    "textToCorrect": "старанний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "passionate",
+    "textToCorrect": "палкий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "peculiar",
+    "textToCorrect": "дивний, своєрідний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "perceptive",
+    "textToCorrect": "проникливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "persistent",
+    "textToCorrect": "наполегливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "persuasive",
+    "textToCorrect": "переконливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "plausible",
+    "textToCorrect": "ймовірний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "pleasant",
+    "textToCorrect": "приємний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "poised",
+    "textToCorrect": "врівноважений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "polished",
+    "textToCorrect": "вишуканий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "precious",
+    "textToCorrect": "дорогоцінний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "predictable",
+    "textToCorrect": "передбачуваний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "prestigious",
+    "textToCorrect": "престижний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "priceless",
+    "textToCorrect": "безцінний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "profound",
+    "textToCorrect": "глибокий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "prosperous",
+    "textToCorrect": "заможний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "punctual",
+    "textToCorrect": "пунктуальний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "rational",
+    "textToCorrect": "раціональний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "reckless",
+    "textToCorrect": "безрозсудний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "reluctant",
+    "textToCorrect": "неохочий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "reliable",
+    "textToCorrect": "надійний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "resilient",
+    "textToCorrect": "стійкий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "respectful",
+    "textToCorrect": "шанобливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "resourceful",
+    "textToCorrect": "винахідливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ruthless",
+    "textToCorrect": "безжалісний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "sarcastic",
+    "textToCorrect": "саркастичний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "satisfied",
+    "textToCorrect": "задоволений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "sceptical",
+    "textToCorrect": "скептичний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "sincere",
+    "textToCorrect": "щирий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "sophisticated",
+    "textToCorrect": "витончений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "spontaneous",
+    "textToCorrect": "спонтанний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "stubborn",
+    "textToCorrect": "впертий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "stunning",
+    "textToCorrect": "приголомшливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "subtle",
+    "textToCorrect": "тонкий, витончений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "superb",
+    "textToCorrect": "чудовий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "supportive",
+    "textToCorrect": "підтримуючий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "suspicious",
+    "textToCorrect": "підозрілий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "tactful",
+    "textToCorrect": "тактовний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "tedious",
+    "textToCorrect": "нудний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "tense",
+    "textToCorrect": "напружений",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "thrifty",
+    "textToCorrect": "ощадливий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "timid",
+    "textToCorrect": "боязкий",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "tolerant",
+    "textToCorrect": "толерантний",
+    "level": "C2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "tremendous",
+    "textToCorrect": "величезний",
+    "level": "C2"
+  }
+]

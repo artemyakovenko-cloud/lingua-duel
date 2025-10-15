@@ -1,0 +1,1346 @@
+[
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ja",
+    "textToCorrect": "я",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ty",
+    "textToCorrect": "ти",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "on",
+    "textToCorrect": "він",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ona",
+    "textToCorrect": "вона",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ono",
+    "textToCorrect": "воно",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "my",
+    "textToCorrect": "ми",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wy",
+    "textToCorrect": "ви",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "oni",
+    "textToCorrect": "вони",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "one",
+    "textToCorrect": "вони",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mój",
+    "textToCorrect": "мій",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "moja",
+    "textToCorrect": "моя",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "moje",
+    "textToCorrect": "моє",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "twój",
+    "textToCorrect": "твій",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "twoja",
+    "textToCorrect": "твоя",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "twoje",
+    "textToCorrect": "твоє",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jego",
+    "textToCorrect": "його",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jej",
+    "textToCorrect": "її",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nasz",
+    "textToCorrect": "наш",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wasz",
+    "textToCorrect": "ваш",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "być",
+    "textToCorrect": "бути",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mieć",
+    "textToCorrect": "мати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "robić",
+    "textToCorrect": "робити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "iść",
+    "textToCorrect": "йти",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jeść",
+    "textToCorrect": "їсти",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pić",
+    "textToCorrect": "пити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mówić",
+    "textToCorrect": "говорити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozumieć",
+    "textToCorrect": "розуміти",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czytać",
+    "textToCorrect": "читати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pisać",
+    "textToCorrect": "писати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "słuchać",
+    "textToCorrect": "слухати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "oglądać",
+    "textToCorrect": "дивитися",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "spać",
+    "textToCorrect": "спати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wiedzieć",
+    "textToCorrect": "знати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "znać",
+    "textToCorrect": "знати (когось)",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "chcieć",
+    "textToCorrect": "хотіти",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "móc",
+    "textToCorrect": "могти",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "musieć",
+    "textToCorrect": "мусити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "kochać",
+    "textToCorrect": "кохати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "lubić",
+    "textToCorrect": "подобатися, любити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pytać",
+    "textToCorrect": "питати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odpowiadać",
+    "textToCorrect": "відповідати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pracować",
+    "textToCorrect": "працювати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uczyć się",
+    "textToCorrect": "вчитися",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "kupić",
+    "textToCorrect": "купити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprzedać",
+    "textToCorrect": "продати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "płacić",
+    "textToCorrect": "платити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "prosić",
+    "textToCorrect": "просити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dziękować",
+    "textToCorrect": "дякувати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pomagać",
+    "textToCorrect": "допомагати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jechać",
+    "textToCorrect": "їхати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wracać",
+    "textToCorrect": "повертатися",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wchodzić",
+    "textToCorrect": "заходити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wychodzić",
+    "textToCorrect": "виходити",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "otwierać",
+    "textToCorrect": "відкривати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zamykać",
+    "textToCorrect": "закривати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "brać",
+    "textToCorrect": "брати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dać",
+    "textToCorrect": "дати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dostawać",
+    "textToCorrect": "отримувати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dom",
+    "textToCorrect": "будинок",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mieszkanie",
+    "textToCorrect": "квартира",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pokój",
+    "textToCorrect": "кімната",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "łóżko",
+    "textToCorrect": "ліжко",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "stół",
+    "textToCorrect": "стіл",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "krzesło",
+    "textToCorrect": "стілець",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "okno",
+    "textToCorrect": "вікно",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "drzwi",
+    "textToCorrect": "двері",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "lodówka",
+    "textToCorrect": "холодильник",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "telefon",
+    "textToCorrect": "телефон",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "komputer",
+    "textToCorrect": "комп’ютер",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "miasto",
+    "textToCorrect": "місто",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ulica",
+    "textToCorrect": "вулиця",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sklep",
+    "textToCorrect": "крамниця",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szkoła",
+    "textToCorrect": "школа",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "praca",
+    "textToCorrect": "робота",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "autobus",
+    "textToCorrect": "автобус",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pociąg",
+    "textToCorrect": "поїзд",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "samochód",
+    "textToCorrect": "автомобіль",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rower",
+    "textToCorrect": "велосипед",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pies",
+    "textToCorrect": "пес",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "kot",
+    "textToCorrect": "кіт",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dziecko",
+    "textToCorrect": "дитина",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rodzina",
+    "textToCorrect": "родина",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "matka",
+    "textToCorrect": "мати",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ojciec",
+    "textToCorrect": "батько",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "brat",
+    "textToCorrect": "брат",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "siostra",
+    "textToCorrect": "сестра",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jedzenie",
+    "textToCorrect": "їжа",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "woda",
+    "textToCorrect": "вода",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "kawa",
+    "textToCorrect": "кава",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "herbata",
+    "textToCorrect": "чай",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "chleb",
+    "textToCorrect": "хліб",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "masło",
+    "textToCorrect": "масло",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ser",
+    "textToCorrect": "сир",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mięso",
+    "textToCorrect": "м’ясо",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "owoc",
+    "textToCorrect": "фрукт",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "warzywo",
+    "textToCorrect": "овоч",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ryż",
+    "textToCorrect": "рис",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zupa",
+    "textToCorrect": "суп",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sklepikarz",
+    "textToCorrect": "продавець",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "lekarz",
+    "textToCorrect": "лікар",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "apteka",
+    "textToCorrect": "аптека",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szpital",
+    "textToCorrect": "лікарня",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pieniądze",
+    "textToCorrect": "гроші",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "bilet",
+    "textToCorrect": "квиток",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czas",
+    "textToCorrect": "час",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dzień",
+    "textToCorrect": "день",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "tydzień",
+    "textToCorrect": "тиждень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "miesiąc",
+    "textToCorrect": "місяць",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rok",
+    "textToCorrect": "рік",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dobry",
+    "textToCorrect": "добрий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zły",
+    "textToCorrect": "поганий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "duży",
+    "textToCorrect": "великий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mały",
+    "textToCorrect": "малий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nowy",
+    "textToCorrect": "новий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "stary",
+    "textToCorrect": "старий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ładny",
+    "textToCorrect": "гарний",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "brzydki",
+    "textToCorrect": "некрасивий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "tani",
+    "textToCorrect": "дешевий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "drogi",
+    "textToCorrect": "дорогий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ciepły",
+    "textToCorrect": "теплий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zimny",
+    "textToCorrect": "холодний",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "łatwy",
+    "textToCorrect": "легкий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "trudny",
+    "textToCorrect": "важкий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szybki",
+    "textToCorrect": "швидкий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wolny",
+    "textToCorrect": "повільний, вільний",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "bliski",
+    "textToCorrect": "близький",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "daleki",
+    "textToCorrect": "далекий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "poniedziałek",
+    "textToCorrect": "понеділок",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wtorek",
+    "textToCorrect": "вівторок",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "środa",
+    "textToCorrect": "середа",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czwartek",
+    "textToCorrect": "четвер",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "piątek",
+    "textToCorrect": "п’ятниця",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sobota",
+    "textToCorrect": "субота",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "niedziela",
+    "textToCorrect": "неділя",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "styczeń",
+    "textToCorrect": "січень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "luty",
+    "textToCorrect": "лютий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "marzec",
+    "textToCorrect": "березень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "kwiecień",
+    "textToCorrect": "квітень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "maj",
+    "textToCorrect": "травень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czerwiec",
+    "textToCorrect": "червень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "lipiec",
+    "textToCorrect": "липень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sierpień",
+    "textToCorrect": "серпень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wrzesień",
+    "textToCorrect": "вересень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "październik",
+    "textToCorrect": "жовтень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "listopad",
+    "textToCorrect": "листопад",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "grudzień",
+    "textToCorrect": "грудень",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "biały",
+    "textToCorrect": "білий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czarny",
+    "textToCorrect": "чорний",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czerwony",
+    "textToCorrect": "червоний",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zielony",
+    "textToCorrect": "зелений",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "niebieski",
+    "textToCorrect": "синій",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "żółty",
+    "textToCorrect": "жовтий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pomarańczowy",
+    "textToCorrect": "помаранчевий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "fioletowy",
+    "textToCorrect": "фіолетовий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "brązowy",
+    "textToCorrect": "коричневий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szary",
+    "textToCorrect": "сірий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "różowy",
+    "textToCorrect": "рожевий",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zero",
+    "textToCorrect": "нуль",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jeden",
+    "textToCorrect": "один",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dwa",
+    "textToCorrect": "два",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "trzy",
+    "textToCorrect": "три",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "cztery",
+    "textToCorrect": "чотири",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pięć",
+    "textToCorrect": "п’ять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sześć",
+    "textToCorrect": "шість",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "siedem",
+    "textToCorrect": "сім",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "osiem",
+    "textToCorrect": "вісім",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dziewięć",
+    "textToCorrect": "дев’ять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dziesięć",
+    "textToCorrect": "десять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jedenaście",
+    "textToCorrect": "одинадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dwanaście",
+    "textToCorrect": "дванадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "trzynaście",
+    "textToCorrect": "тринадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czternaście",
+    "textToCorrect": "чотирнадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "piętnaście",
+    "textToCorrect": "п’ятнадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szesnaście",
+    "textToCorrect": "шістнадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "siedemnaście",
+    "textToCorrect": "сімнадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "osiemnaście",
+    "textToCorrect": "вісімнадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dziewiętnaście",
+    "textToCorrect": "дев’ятнадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dwadzieścia",
+    "textToCorrect": "двадцять",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "cześć",
+    "textToCorrect": "привіт",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dzień dobry",
+    "textToCorrect": "добрий день",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dobry wieczór",
+    "textToCorrect": "добрий вечір",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "do widzenia",
+    "textToCorrect": "до побачення",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "proszę",
+    "textToCorrect": "будь ласка",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dziękuję",
+    "textToCorrect": "дякую",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przepraszam",
+    "textToCorrect": "перепрошую",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "tak",
+    "textToCorrect": "так",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie",
+    "textToCorrect": "ні",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ile to kosztuje?",
+    "textToCorrect": "скільки це коштує?",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "gdzie jest toaleta?",
+    "textToCorrect": "де туалет?",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pomocy!",
+    "textToCorrect": "допоможіть!",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "na zdrowie",
+    "textToCorrect": "будьте здорові",
+    "level": "A1"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "smacznego",
+    "textToCorrect": "смачного",
+    "level": "A1"
+  }
+]

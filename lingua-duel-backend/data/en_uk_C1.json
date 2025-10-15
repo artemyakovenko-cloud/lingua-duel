@@ -1,0 +1,1402 @@
+[
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "abandon",
+    "textToCorrect": "покидати, відмовлятись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "abstract",
+    "textToCorrect": "абстрактний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "academic",
+    "textToCorrect": "академічний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "accelerate",
+    "textToCorrect": "прискорювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "accomplish",
+    "textToCorrect": "виконувати, досягати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "accountable",
+    "textToCorrect": "відповідальний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "accumulate",
+    "textToCorrect": "накопичувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "accurately",
+    "textToCorrect": "точно",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "acknowledgement",
+    "textToCorrect": "визнання, підтвердження",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "adaptation",
+    "textToCorrect": "адаптація",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "adequately",
+    "textToCorrect": "належним чином",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "adjacent",
+    "textToCorrect": "сусідній",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "advocate",
+    "textToCorrect": "захисник, відстоювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "aesthetic",
+    "textToCorrect": "естетичний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "affection",
+    "textToCorrect": "прихильність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "agriculture",
+    "textToCorrect": "сільське господарство",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "allocate",
+    "textToCorrect": "розподіляти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "alteration",
+    "textToCorrect": "зміна",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ambiguous",
+    "textToCorrect": "неоднозначний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "amend",
+    "textToCorrect": "виправляти, змінювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "analogy",
+    "textToCorrect": "аналогія",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "anticipate",
+    "textToCorrect": "передбачати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "apparent",
+    "textToCorrect": "очевидний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "applicable",
+    "textToCorrect": "застосовний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "approximate",
+    "textToCorrect": "приблизний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "arbitrary",
+    "textToCorrect": "довільний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "articulate",
+    "textToCorrect": "чітко висловлювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "aspect",
+    "textToCorrect": "аспект",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assemble",
+    "textToCorrect": "збирати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assert",
+    "textToCorrect": "стверджувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assessment",
+    "textToCorrect": "оцінювання",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assign",
+    "textToCorrect": "призначати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assumption",
+    "textToCorrect": "припущення",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "attain",
+    "textToCorrect": "досягати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "authorize",
+    "textToCorrect": "санкціонувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "awareness",
+    "textToCorrect": "усвідомлення",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "beneficial",
+    "textToCorrect": "корисний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bias",
+    "textToCorrect": "упередженість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bond",
+    "textToCorrect": "зв’язок, облігація",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "boundary",
+    "textToCorrect": "межа",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "briefly",
+    "textToCorrect": "коротко",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "capability",
+    "textToCorrect": "здатність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "capacity",
+    "textToCorrect": "місткість, потужність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cease",
+    "textToCorrect": "припиняти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "circumstance",
+    "textToCorrect": "обставина",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "clarity",
+    "textToCorrect": "чіткість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "coherent",
+    "textToCorrect": "послідовний, логічний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "coincide",
+    "textToCorrect": "співпадати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "collapse",
+    "textToCorrect": "крах, руйнуватись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "colleague",
+    "textToCorrect": "колега",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "commence",
+    "textToCorrect": "починати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "commodity",
+    "textToCorrect": "товар",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "comparable",
+    "textToCorrect": "порівнянний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "compensate",
+    "textToCorrect": "компенсувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "competent",
+    "textToCorrect": "компетентний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "compile",
+    "textToCorrect": "укладати, компілювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "complement",
+    "textToCorrect": "доповнювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "comprehensive",
+    "textToCorrect": "всебічний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "comprise",
+    "textToCorrect": "складатися з",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conceive",
+    "textToCorrect": "задумати, уявляти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "concentrate",
+    "textToCorrect": "зосереджуватись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "concurrent",
+    "textToCorrect": "одночасний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conduct",
+    "textToCorrect": "проводити, поведінка",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "confer",
+    "textToCorrect": "радитись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "confine",
+    "textToCorrect": "обмежувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conform",
+    "textToCorrect": "пристосовуватись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "confront",
+    "textToCorrect": "протистояти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "consequently",
+    "textToCorrect": "внаслідок цього",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conscious",
+    "textToCorrect": "свідомий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "consent",
+    "textToCorrect": "згода",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "considerably",
+    "textToCorrect": "значно",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "consistently",
+    "textToCorrect": "послідовно",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "constitute",
+    "textToCorrect": "становити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "constraint",
+    "textToCorrect": "обмеження",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "consult",
+    "textToCorrect": "консультувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "consume",
+    "textToCorrect": "споживати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "controversial",
+    "textToCorrect": "суперечливий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "convention",
+    "textToCorrect": "угода, з’їзд",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conversely",
+    "textToCorrect": "навпаки",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "convey",
+    "textToCorrect": "передавати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conviction",
+    "textToCorrect": "переконання, вирок",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cooperate",
+    "textToCorrect": "співпрацювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "coordinate",
+    "textToCorrect": "координувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "correspond",
+    "textToCorrect": "відповідати, листуватись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "credible",
+    "textToCorrect": "достовірний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "crucially",
+    "textToCorrect": "вирішально",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cultivate",
+    "textToCorrect": "вирощувати, розвивати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "currency",
+    "textToCorrect": "валюта",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "data",
+    "textToCorrect": "дані",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "debate",
+    "textToCorrect": "дискусія",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "decent",
+    "textToCorrect": "пристойний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "declare",
+    "textToCorrect": "оголошувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dedicate",
+    "textToCorrect": "присвячувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "deficiency",
+    "textToCorrect": "дефіцит, нестача",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "define",
+    "textToCorrect": "визначати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "definite",
+    "textToCorrect": "чіткий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "deliberate",
+    "textToCorrect": "навмисний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "demanding",
+    "textToCorrect": "вимогливий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "denote",
+    "textToCorrect": "позначати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "derive",
+    "textToCorrect": "походити від",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "desirable",
+    "textToCorrect": "бажаний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "detect",
+    "textToCorrect": "виявляти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "differentiation",
+    "textToCorrect": "розрізнення",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "diminish",
+    "textToCorrect": "зменшуватись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "discretion",
+    "textToCorrect": "розсудливість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "displace",
+    "textToCorrect": "витісняти",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "distinct",
+    "textToCorrect": "окремий, чіткий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "distinction",
+    "textToCorrect": "відмінність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "distort",
+    "textToCorrect": "спотворювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "diverse",
+    "textToCorrect": "різноманітний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "domain",
+    "textToCorrect": "сфера",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dominate",
+    "textToCorrect": "панувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "drastic",
+    "textToCorrect": "радикальний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "duration",
+    "textToCorrect": "тривалість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dynamic",
+    "textToCorrect": "динамічний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "economical",
+    "textToCorrect": "економний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "elaborate",
+    "textToCorrect": "детальний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "elementary",
+    "textToCorrect": "базовий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "emerge",
+    "textToCorrect": "з’являтись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "emphasis",
+    "textToCorrect": "наголос",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "empirical",
+    "textToCorrect": "емпіричний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enable",
+    "textToCorrect": "дозволяти, надавати можливість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "encounter",
+    "textToCorrect": "зіткнення",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enforce",
+    "textToCorrect": "змушувати виконувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enhance",
+    "textToCorrect": "покращувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enormous",
+    "textToCorrect": "величезний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ensure",
+    "textToCorrect": "гарантувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "entail",
+    "textToCorrect": "передбачати, тягти за собою",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "entity",
+    "textToCorrect": "сутність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "equation",
+    "textToCorrect": "рівняння",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "equivalent",
+    "textToCorrect": "еквівалентний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "erode",
+    "textToCorrect": "роз’їдати, руйнувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "establish",
+    "textToCorrect": "засновувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "estate",
+    "textToCorrect": "власність, нерухомість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ethical",
+    "textToCorrect": "етичний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "evaluate",
+    "textToCorrect": "оцінювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "eventually",
+    "textToCorrect": "зрештою",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "evidence",
+    "textToCorrect": "докази",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "evolve",
+    "textToCorrect": "еволюціонувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exceed",
+    "textToCorrect": "перевищувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exclude",
+    "textToCorrect": "виключати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exhibit",
+    "textToCorrect": "демонструвати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "expand",
+    "textToCorrect": "розширювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "expertise",
+    "textToCorrect": "експертиза, досвід",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "explicit",
+    "textToCorrect": "чіткий, однозначний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exploitation",
+    "textToCorrect": "експлуатація",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "expose",
+    "textToCorrect": "викривати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "extent",
+    "textToCorrect": "ступінь",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "extract",
+    "textToCorrect": "витяг, добувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "facilitate",
+    "textToCorrect": "сприяти, полегшувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "feasible",
+    "textToCorrect": "здійсненний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "feature",
+    "textToCorrect": "особливість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "federal",
+    "textToCorrect": "федеральний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fluctuate",
+    "textToCorrect": "коливатись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "forthcoming",
+    "textToCorrect": "майбутній",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "framework",
+    "textToCorrect": "структура, рамки",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fundamental",
+    "textToCorrect": "фундаментальний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "generate",
+    "textToCorrect": "створювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "govern",
+    "textToCorrect": "керувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "highlight",
+    "textToCorrect": "підсвічувати, наголошувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hypothesis",
+    "textToCorrect": "гіпотеза",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "identical",
+    "textToCorrect": "тотожний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ideological",
+    "textToCorrect": "ідеологічний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "illustrate",
+    "textToCorrect": "пояснювати, ілюструвати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "immense",
+    "textToCorrect": "величезний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "implementation",
+    "textToCorrect": "впровадження",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "implication",
+    "textToCorrect": "наслідок",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "imply",
+    "textToCorrect": "натякати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "incentive",
+    "textToCorrect": "стимул",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "incorporate",
+    "textToCorrect": "включати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "indicate",
+    "textToCorrect": "вказувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "inevitable",
+    "textToCorrect": "неминучий",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "infer",
+    "textToCorrect": "робити висновок",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "inhibit",
+    "textToCorrect": "стримувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "initially",
+    "textToCorrect": "спочатку",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "initiative",
+    "textToCorrect": "ініціатива",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "innovation",
+    "textToCorrect": "інновація",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "insight",
+    "textToCorrect": "розуміння",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "inspect",
+    "textToCorrect": "оглядати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "instance",
+    "textToCorrect": "приклад",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "institute",
+    "textToCorrect": "інститут",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "integrate",
+    "textToCorrect": "об’єднувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "integrity",
+    "textToCorrect": "цілісність",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "intense",
+    "textToCorrect": "інтенсивний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "interpret",
+    "textToCorrect": "тлумачити",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "intervene",
+    "textToCorrect": "втручатись",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "involve",
+    "textToCorrect": "залучати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "isolate",
+    "textToCorrect": "ізолювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "justify",
+    "textToCorrect": "виправдовувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "legislation",
+    "textToCorrect": "законодавство",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "likewise",
+    "textToCorrect": "так само",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "maintain",
+    "textToCorrect": "підтримувати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "maturity",
+    "textToCorrect": "зрілість",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "mechanism",
+    "textToCorrect": "механізм",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "minimize",
+    "textToCorrect": "зменшувати до мінімуму",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "modify",
+    "textToCorrect": "змінювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "monitor",
+    "textToCorrect": "контролювати",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "mutual",
+    "textToCorrect": "взаємний",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "notion",
+    "textToCorrect": "поняття",
+    "level": "C1"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "objective",
+    "textToCorrect": "мета",
+    "level": "C1"
+  }
+]

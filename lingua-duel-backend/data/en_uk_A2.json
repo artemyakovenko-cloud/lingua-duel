@@ -1,0 +1,1402 @@
+[
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "airport",
+    "textToCorrect": "аеропорт",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "angry",
+    "textToCorrect": "злий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "apartment",
+    "textToCorrect": "квартира",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "apple pie",
+    "textToCorrect": "яблучний пиріг",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "art gallery",
+    "textToCorrect": "картинна галерея",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "autumn",
+    "textToCorrect": "осінь",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bank account",
+    "textToCorrect": "банківський рахунок",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bathroom",
+    "textToCorrect": "ванна кімната",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "battery",
+    "textToCorrect": "батарея",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "beautiful",
+    "textToCorrect": "красивий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "beginning",
+    "textToCorrect": "початок",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bill",
+    "textToCorrect": "рахунок",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "blanket",
+    "textToCorrect": "ковдра",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "boring",
+    "textToCorrect": "нудний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bread",
+    "textToCorrect": "хліб",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bridge",
+    "textToCorrect": "міст",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bright",
+    "textToCorrect": "яскравий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bring",
+    "textToCorrect": "приносити",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "brush",
+    "textToCorrect": "щітка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "building",
+    "textToCorrect": "будівля",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bus stop",
+    "textToCorrect": "зупинка автобуса",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "butter",
+    "textToCorrect": "масло",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "camera",
+    "textToCorrect": "фотоапарат",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "camping",
+    "textToCorrect": "кемпінг",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "capital",
+    "textToCorrect": "столиця",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "carpet",
+    "textToCorrect": "килим",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "carry",
+    "textToCorrect": "нести",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "celebrate",
+    "textToCorrect": "святкувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "chair",
+    "textToCorrect": "стілець",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "change",
+    "textToCorrect": "змінювати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cheap",
+    "textToCorrect": "дешевий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cheese",
+    "textToCorrect": "сир",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "chicken",
+    "textToCorrect": "курка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cinema",
+    "textToCorrect": "кінотеатр",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "climb",
+    "textToCorrect": "лізти",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "clothes",
+    "textToCorrect": "одяг",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cloudy",
+    "textToCorrect": "хмарний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "coast",
+    "textToCorrect": "узбережжя",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "coffee shop",
+    "textToCorrect": "кавʼярня",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "comfortable",
+    "textToCorrect": "зручний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "company",
+    "textToCorrect": "компанія",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "concert",
+    "textToCorrect": "концерт",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cook (verb)",
+    "textToCorrect": "готувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "corner",
+    "textToCorrect": "ріг",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "corridor",
+    "textToCorrect": "коридор",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "countryside",
+    "textToCorrect": "сільська місцевість",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cousin",
+    "textToCorrect": "двоюрідний брат/сестра",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cover",
+    "textToCorrect": "накривати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "cream",
+    "textToCorrect": "вершки",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "credit card",
+    "textToCorrect": "кредитна картка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "culture",
+    "textToCorrect": "культура",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "currency",
+    "textToCorrect": "валюта",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "curtain",
+    "textToCorrect": "штора",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "customer",
+    "textToCorrect": "клієнт",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "daily",
+    "textToCorrect": "щоденний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dangerous",
+    "textToCorrect": "небезпечний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dear",
+    "textToCorrect": "дорогий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "decide",
+    "textToCorrect": "вирішувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "delicious",
+    "textToCorrect": "смачний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "department store",
+    "textToCorrect": "універсам",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dictionary",
+    "textToCorrect": "словник",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "different",
+    "textToCorrect": "різний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dining room",
+    "textToCorrect": "їдальня",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dinner",
+    "textToCorrect": "вечеря",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "direction",
+    "textToCorrect": "напрямок",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "discount",
+    "textToCorrect": "знижка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dishwasher",
+    "textToCorrect": "посудомийна машина",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "doctor",
+    "textToCorrect": "лікар",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "double room",
+    "textToCorrect": "двомісний номер",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "downstairs",
+    "textToCorrect": "внизу",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dream",
+    "textToCorrect": "мрія",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dryer",
+    "textToCorrect": "сушарка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "earlier",
+    "textToCorrect": "раніше",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "east",
+    "textToCorrect": "схід",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "easily",
+    "textToCorrect": "легко",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "electricity",
+    "textToCorrect": "електрика",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "elevator",
+    "textToCorrect": "ліфт",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "emergency",
+    "textToCorrect": "надзвичайна ситуація",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enough",
+    "textToCorrect": "достатньо",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "entrance",
+    "textToCorrect": "вхід",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "environment",
+    "textToCorrect": "довкілля",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "everyday",
+    "textToCorrect": "щоденний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "excellent",
+    "textToCorrect": "відмінний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "explain",
+    "textToCorrect": "пояснювати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "factory",
+    "textToCorrect": "фабрика",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fail (exam)",
+    "textToCorrect": "провалити",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fall asleep",
+    "textToCorrect": "заснути",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fashion",
+    "textToCorrect": "мода",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fasten seatbelt",
+    "textToCorrect": "пристібнути ремінь",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "favourite",
+    "textToCorrect": "улюблений",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "feel better",
+    "textToCorrect": "почуватися краще",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "festival",
+    "textToCorrect": "фестиваль",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "finally",
+    "textToCorrect": "нарешті",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "finish",
+    "textToCorrect": "закінчувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "first aid",
+    "textToCorrect": "перша допомога",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fishing",
+    "textToCorrect": "риболовля",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "flood",
+    "textToCorrect": "повінь",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "flower shop",
+    "textToCorrect": "квітковий магазин",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "follow",
+    "textToCorrect": "стежити/дотримуватися",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "foreign",
+    "textToCorrect": "іноземний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "forest",
+    "textToCorrect": "ліс",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "free time",
+    "textToCorrect": "вільний час",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fresh",
+    "textToCorrect": "свіжий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fridge",
+    "textToCorrect": "холодильник",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "front door",
+    "textToCorrect": "парадні двері",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "furniture",
+    "textToCorrect": "меблі",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "gallery",
+    "textToCorrect": "галерея",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "garage",
+    "textToCorrect": "гараж",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "get dressed",
+    "textToCorrect": "одягатися",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "gift",
+    "textToCorrect": "подарунок",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "gloves",
+    "textToCorrect": "рукавички",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "grass",
+    "textToCorrect": "трава",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "grocery store",
+    "textToCorrect": "продуктовий магазин",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "guest",
+    "textToCorrect": "гість",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "half price",
+    "textToCorrect": "півціни",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "handbag",
+    "textToCorrect": "сумочка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "happen",
+    "textToCorrect": "траплятися",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hardworking",
+    "textToCorrect": "працьовитий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "health",
+    "textToCorrect": "здоровʼя",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "heater",
+    "textToCorrect": "обігрівач",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "heavy",
+    "textToCorrect": "важкий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "helpful",
+    "textToCorrect": "корисний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hire (rent)",
+    "textToCorrect": "орендувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "history",
+    "textToCorrect": "історія",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "holiday",
+    "textToCorrect": "свято/відпустка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "homework",
+    "textToCorrect": "домашнє завдання",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hope",
+    "textToCorrect": "сподіватися",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hotel reservation",
+    "textToCorrect": "бронювання готелю",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "houseplant",
+    "textToCorrect": "кімнатна рослина",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "how often",
+    "textToCorrect": "як часто",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "however",
+    "textToCorrect": "однак",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hungry",
+    "textToCorrect": "голодний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ice cream",
+    "textToCorrect": "морозиво",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "improve",
+    "textToCorrect": "покращувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "include",
+    "textToCorrect": "включати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "indoors",
+    "textToCorrect": "у приміщенні",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "information desk",
+    "textToCorrect": "довідка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "injury",
+    "textToCorrect": "травма",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ink",
+    "textToCorrect": "чорнило",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "instruction",
+    "textToCorrect": "інструкція",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "interest",
+    "textToCorrect": "інтерес",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "international",
+    "textToCorrect": "міжнародний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "interview",
+    "textToCorrect": "співбесіда/інтервʼю",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "introduce",
+    "textToCorrect": "представляти",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "island",
+    "textToCorrect": "острів",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "jam",
+    "textToCorrect": "варення",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "jewellery",
+    "textToCorrect": "ювелірні вироби",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "join",
+    "textToCorrect": "приєднуватися",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "journey",
+    "textToCorrect": "подорож",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "judge (verb)",
+    "textToCorrect": "судити",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "juice",
+    "textToCorrect": "сік",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "kettle",
+    "textToCorrect": "чайник",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "keyboard",
+    "textToCorrect": "клавіатура",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "kilometre",
+    "textToCorrect": "кілометр",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "kitchen sink",
+    "textToCorrect": "кухонна мийка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "knife",
+    "textToCorrect": "ніж",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lake",
+    "textToCorrect": "озеро",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lamp",
+    "textToCorrect": "лампа",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "laundry",
+    "textToCorrect": "прання",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lawyer",
+    "textToCorrect": "юрист",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "leaf",
+    "textToCorrect": "листок",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "left (direction)",
+    "textToCorrect": "ліворуч",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lemonade",
+    "textToCorrect": "лимонад",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lend",
+    "textToCorrect": "позичати (комусь)",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "library card",
+    "textToCorrect": "читацький квиток",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lift (give a lift)",
+    "textToCorrect": "підвезти",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "light (weight)",
+    "textToCorrect": "легкий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "local",
+    "textToCorrect": "місцевий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lonely",
+    "textToCorrect": "самотній",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lose weight",
+    "textToCorrect": "схуднути",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "luggage",
+    "textToCorrect": "багаж",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "lunch break",
+    "textToCorrect": "обідня перерва",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "mail",
+    "textToCorrect": "пошта",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "main course",
+    "textToCorrect": "основна страва",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "manager",
+    "textToCorrect": "менеджер",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "market",
+    "textToCorrect": "ринок",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "married",
+    "textToCorrect": "одружений/заміжня",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "medicine",
+    "textToCorrect": "ліки",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "memory",
+    "textToCorrect": "памʼять",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "message",
+    "textToCorrect": "повідомлення",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "midnight",
+    "textToCorrect": "північ",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "mirror",
+    "textToCorrect": "дзеркало",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "modern",
+    "textToCorrect": "сучасний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "monthly",
+    "textToCorrect": "щомісячно",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "mosquito",
+    "textToCorrect": "комар",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "mountain",
+    "textToCorrect": "гора",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "museum",
+    "textToCorrect": "музей",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "nearby",
+    "textToCorrect": "поблизу",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "neighbourhood",
+    "textToCorrect": "район (де живеш)",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "network",
+    "textToCorrect": "мережа",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "newsagent",
+    "textToCorrect": "кіоск преси",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "noisy",
+    "textToCorrect": "галасливий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "north",
+    "textToCorrect": "північ",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "note",
+    "textToCorrect": "нотатка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "oil",
+    "textToCorrect": "олія",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "online order",
+    "textToCorrect": "онлайн‑замовлення",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "outdoors",
+    "textToCorrect": "на вулиці",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "oven",
+    "textToCorrect": "духовка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "pack",
+    "textToCorrect": "пакувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "painkiller",
+    "textToCorrect": "знеболювальне",
+    "level": "A2"
+  }
+]

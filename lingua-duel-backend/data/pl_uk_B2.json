@@ -1,0 +1,765 @@
+[
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozwiązywać",
+    "textToCorrect": "вирішувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "analizować",
+    "textToCorrect": "аналізувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "doświadczać",
+    "textToCorrect": "досвідчувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "negocjować",
+    "textToCorrect": "вести переговори",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "realizować",
+    "textToCorrect": "реалізовувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uwzględniać",
+    "textToCorrect": "враховувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przyznać",
+    "textToCorrect": "визнати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "oszacować",
+    "textToCorrect": "оцінити",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wymagać",
+    "textToCorrect": "вимагати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "posiadać",
+    "textToCorrect": "володіти",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przewidywać",
+    "textToCorrect": "передбачати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "obejmować",
+    "textToCorrect": "охоплювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ograniczać",
+    "textToCorrect": "обмежувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odnosić się",
+    "textToCorrect": "стосуватись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pochodzić",
+    "textToCorrect": "походити",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "składać się",
+    "textToCorrect": "складатися",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uzależniać",
+    "textToCorrect": "залежати від",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zależeć",
+    "textToCorrect": "залежати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wyjaśniać",
+    "textToCorrect": "пояснювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "tworzyć",
+    "textToCorrect": "створювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dążyć",
+    "textToCorrect": "прагнути",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "poradzić sobie",
+    "textToCorrect": "впоратися",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "oszczędzać",
+    "textToCorrect": "економити",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "opanować",
+    "textToCorrect": "оволодіти",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "doceniać",
+    "textToCorrect": "цінувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wspierać",
+    "textToCorrect": "підтримувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zrezygnować",
+    "textToCorrect": "відмовитись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zaufać",
+    "textToCorrect": "довіритись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "podkreślać",
+    "textToCorrect": "підкреслювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wątpić",
+    "textToCorrect": "сумніватись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przyznać się",
+    "textToCorrect": "зізнатись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zasugerować",
+    "textToCorrect": "запропонувати, натякнути",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wykonywać",
+    "textToCorrect": "виконувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "udzielać",
+    "textToCorrect": "надавати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zwiększać",
+    "textToCorrect": "збільшувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "społeczność",
+    "textToCorrect": "спільнота",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dziedzina",
+    "textToCorrect": "галузь",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rozwój",
+    "textToCorrect": "розвиток",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "doświadczenie",
+    "textToCorrect": "досвід",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wiedza",
+    "textToCorrect": "знання",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "umiejętność",
+    "textToCorrect": "навичка",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odpowiedzialność",
+    "textToCorrect": "відповідальність",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pewność",
+    "textToCorrect": "впевненість",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "motywacja",
+    "textToCorrect": "мотивація",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "postawa",
+    "textToCorrect": "ставлення",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wpływ",
+    "textToCorrect": "вплив",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wartość",
+    "textToCorrect": "цінність",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wolność",
+    "textToCorrect": "свобода",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "bezpieczeństwo",
+    "textToCorrect": "безпека",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zagrożenie",
+    "textToCorrect": "загроза",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zjawisko",
+    "textToCorrect": "явище",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "warunek",
+    "textToCorrect": "умова",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "skutek",
+    "textToCorrect": "наслідок",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sytuacja",
+    "textToCorrect": "ситуація",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "okoliczność",
+    "textToCorrect": "обставина",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wniosek",
+    "textToCorrect": "висновок",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dowód",
+    "textToCorrect": "доказ",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "fakt",
+    "textToCorrect": "факт",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "argument",
+    "textToCorrect": "аргумент",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "cel",
+    "textToCorrect": "мета",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rezultat",
+    "textToCorrect": "результат",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "osiągnięcie",
+    "textToCorrect": "досягнення",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "porównanie",
+    "textToCorrect": "порівняння",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ocena",
+    "textToCorrect": "оцінка",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "postęp",
+    "textToCorrect": "прогрес",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "obowiązek",
+    "textToCorrect": "обов’язок",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "prawo",
+    "textToCorrect": "право",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprawiedliwość",
+    "textToCorrect": "справедливість",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "społeczność lokalna",
+    "textToCorrect": "місцева спільнота",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rynek pracy",
+    "textToCorrect": "ринок праці",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "gospodarka",
+    "textToCorrect": "економіка",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "edukacja",
+    "textToCorrect": "освіта",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nauka",
+    "textToCorrect": "наука",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "środowisko",
+    "textToCorrect": "середовище",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przyroda",
+    "textToCorrect": "природа",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "energia",
+    "textToCorrect": "енергія",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "technologia",
+    "textToCorrect": "технологія",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "kultura",
+    "textToCorrect": "культура",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "religia",
+    "textToCorrect": "релігія",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sztuka",
+    "textToCorrect": "мистецтво",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "świadomy",
+    "textToCorrect": "свідомий",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "aktywny",
+    "textToCorrect": "активний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "bierny",
+    "textToCorrect": "пасивний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "doświadczony",
+    "textToCorrect": "досвідчений",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "inteligentny",
+    "textToCorrect": "розумний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "racjonalny",
+    "textToCorrect": "раціональний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "emocjonalny",
+    "textToCorrect": "емоційний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "twórczy",
+    "textToCorrect": "творчий",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "samodzielny",
+    "textToCorrect": "самостійний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odpowiedni",
+    "textToCorrect": "відповідний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "współczesny",
+    "textToCorrect": "сучасний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprawiedliwy",
+    "textToCorrect": "справедливий",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "konieczny",
+    "textToCorrect": "необхідний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wrażliwy",
+    "textToCorrect": "чутливий",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "niewinny",
+    "textToCorrect": "невинний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szczególny",
+    "textToCorrect": "особливий",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "złożony",
+    "textToCorrect": "складний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zależny",
+    "textToCorrect": "залежний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zadowalający",
+    "textToCorrect": "задовільний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "moim zdaniem to zależy od sytuacji",
+    "textToCorrect": "на мою думку, це залежить від ситуації",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie jestem pewien, ale...",
+    "textToCorrect": "я не впевнений, але...",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "z jednej strony... z drugiej strony...",
+    "textToCorrect": "з одного боку... з іншого боку...",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "trzeba przyznać, że...",
+    "textToCorrect": "треба визнати, що...",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wydaje mi się, że...",
+    "textToCorrect": "мені здається, що...",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "muszę przyznać, że...",
+    "textToCorrect": "мусив визнати, що...",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie mam nic przeciwko temu",
+    "textToCorrect": "не маю нічого проти цього",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nie do końca się zgadzam",
+    "textToCorrect": "не зовсім згоден",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "jeśli dobrze rozumiem...",
+    "textToCorrect": "якщо я правильно розумію...",
+    "level": "B2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "na dłuższą metę",
+    "textToCorrect": "в довгостроковій перспективі",
+    "level": "B2"
+  }
+]

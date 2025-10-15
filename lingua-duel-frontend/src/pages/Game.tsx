@@ -22,27 +22,57 @@ const langLabel: Record<string, string> = {
   uk: 'Українська',
 };
 
+const VALID_LEVELS = ['A1','A2','B1','B2','C1','C2'] as const;
+type Level = typeof VALID_LEVELS[number];
+
+function normalizeLevel(raw: string | null): Level {
+  const up = (raw || '').toUpperCase();
+  return (VALID_LEVELS as readonly string[]).includes(up) ? (up as Level) : 'B1';
+}
+
+function mapExternalModeToInternal(raw: string | null): 'mcq' | 'typein' {
+  switch ((raw || '').toLowerCase()) {
+    case 'multiple-choice':
+    case 'mcq':
+      return 'mcq';
+    case 'typing':
+    case 'typein':
+      return 'typein';
+    case 'flashcards':
+      // поки що у нас немає екрана карток — підміняємо на mcq
+      return 'mcq';
+    default:
+      return 'mcq';
+  }
+}
+
+function humanModeLabel(m: 'mcq' | 'typein') {
+  return m === 'mcq' ? 'MCQ' : 'Type-in';
+}
+
 export default function Game() {
   const nav = useNavigate();
   const { userId } = useUser();
   const [params] = useSearchParams();
 
-  // читаємо пару мов з URL: /game?from=pl&to=uk
+  // читаємо пару мов + level + mode з URL: /game?from=pl&to=uk&level=B1&mode=multiple-choice
   const from = (params.get('from') || 'en').toLowerCase();
   const to = (params.get('to') || 'uk').toLowerCase();
+  const level: Level = normalizeLevel(params.get('level'));
+  const initialMode: 'mcq' | 'typein' = mapExternalModeToInternal(params.get('mode'));
 
-  const [mode, setMode] = useState<'mcq' | 'typein'>('mcq');
+  const [mode, setMode] = useState<'mcq' | 'typein'>(initialMode);
   const [data, setData] = useState<StartRes | null>(null);
   const [idx, setIdx] = useState(0);
   const [status, setStatus] = useState<'playing' | 'done'>('playing');
   const startTsRef = useRef<number>(0);
   const [bar, setBar] = useState(100);
 
-  // старт гри під вибрані from/to
+  // старт гри під вибрані from/to/level/mode
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      const res = await post<StartRes>('/game/start', { userId, mode, from, to });
+      const res = await post<StartRes>('/game/start', { userId, mode, from, to, level });
       if (cancelled) return;
       setData(res);
       setIdx(0);
@@ -53,7 +83,7 @@ export default function Game() {
     return () => {
       cancelled = true;
     };
-  }, [mode, userId, from, to]);
+  }, [mode, userId, from, to, level]);
 
   // таймер прогресбару
   useEffect(() => {
@@ -78,6 +108,7 @@ export default function Game() {
       mode,
       answer,
       startedAt: startTsRef.current,
+      level, // на випадок, якщо бек логить рівень раунду
     });
     const next = idx + 1;
     if (next >= data.rounds.length) {
@@ -103,7 +134,10 @@ export default function Game() {
           </button>
         </div>
         <div style={{ opacity: 0.8, fontSize: 13 }}>
-          Mode: <strong>{(langLabel[from] || from).toUpperCase()} → {(langLabel[to] || to).toUpperCase()}</strong>
+          Mode:{' '}
+          <strong>
+            {(langLabel[from] || from).toUpperCase()} → {(langLabel[to] || to).toUpperCase()} • {level} • {humanModeLabel(mode)}
+          </strong>
         </div>
       </div>
 

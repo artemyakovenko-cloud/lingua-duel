@@ -1,0 +1,1360 @@
+[
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ability",
+    "textToCorrect": "здібність",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "access",
+    "textToCorrect": "доступ",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "accurate",
+    "textToCorrect": "точний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "achieve",
+    "textToCorrect": "досягати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "acknowledge",
+    "textToCorrect": "визнавати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "acquire",
+    "textToCorrect": "здобувати, отримувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "adapt",
+    "textToCorrect": "пристосовуватись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "adjust",
+    "textToCorrect": "коригувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "affect",
+    "textToCorrect": "впливати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "agency",
+    "textToCorrect": "агентство",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "agreement",
+    "textToCorrect": "угода, домовленість",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "aid",
+    "textToCorrect": "допомога",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "aim",
+    "textToCorrect": "мета",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "alarm",
+    "textToCorrect": "тривога, сигналізація",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "alter",
+    "textToCorrect": "змінювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "analyse",
+    "textToCorrect": "аналізувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "annual",
+    "textToCorrect": "щорічний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "appeal",
+    "textToCorrect": "звернення, привабливість",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "approach",
+    "textToCorrect": "підхід",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "approve",
+    "textToCorrect": "схвалювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "argue",
+    "textToCorrect": "сперечатись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "arise",
+    "textToCorrect": "виникати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "aspect",
+    "textToCorrect": "аспект",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assess",
+    "textToCorrect": "оцінювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assign",
+    "textToCorrect": "призначати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assist",
+    "textToCorrect": "допомагати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "assume",
+    "textToCorrect": "припускати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "attach",
+    "textToCorrect": "прикріплювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "attempt",
+    "textToCorrect": "спроба",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "attitude",
+    "textToCorrect": "ставлення",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "authority",
+    "textToCorrect": "влада, повноваження",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "aware",
+    "textToCorrect": "обізнаний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "balance",
+    "textToCorrect": "баланс",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "barrier",
+    "textToCorrect": "перешкода",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "benefit",
+    "textToCorrect": "користь, вигода",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "bias",
+    "textToCorrect": "упередження",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "border",
+    "textToCorrect": "кордон",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "brief",
+    "textToCorrect": "короткий",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "budget",
+    "textToCorrect": "бюджет",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "candidate",
+    "textToCorrect": "кандидат",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "capacity",
+    "textToCorrect": "потужність, місткість",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "category",
+    "textToCorrect": "категорія",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "challenge",
+    "textToCorrect": "виклик",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "circumstance",
+    "textToCorrect": "обставина",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "citizen",
+    "textToCorrect": "громадянин",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "civil",
+    "textToCorrect": "цивільний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "claim",
+    "textToCorrect": "вимога, претензія",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "client",
+    "textToCorrect": "клієнт",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "collapse",
+    "textToCorrect": "крах, обвал",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "combine",
+    "textToCorrect": "поєднувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "comfort",
+    "textToCorrect": "комфорт",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "command",
+    "textToCorrect": "команда, наказ",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "comment",
+    "textToCorrect": "коментар",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "commit",
+    "textToCorrect": "вчиняти",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "committee",
+    "textToCorrect": "комітет",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "common",
+    "textToCorrect": "загальний, поширений",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "compare",
+    "textToCorrect": "порівнювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "compete",
+    "textToCorrect": "конкурувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "complex",
+    "textToCorrect": "складний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "component",
+    "textToCorrect": "компонент, складова",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "compose",
+    "textToCorrect": "складати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conclude",
+    "textToCorrect": "робити висновок",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "concrete",
+    "textToCorrect": "конкретний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conduct",
+    "textToCorrect": "проводити",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conference",
+    "textToCorrect": "конференція",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "confirm",
+    "textToCorrect": "підтверджувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "conflict",
+    "textToCorrect": "конфлікт",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "confuse",
+    "textToCorrect": "плутати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "consequence",
+    "textToCorrect": "наслідок",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "considerable",
+    "textToCorrect": "значний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "construct",
+    "textToCorrect": "будувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "consume",
+    "textToCorrect": "споживати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "contact",
+    "textToCorrect": "контакт",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "container",
+    "textToCorrect": "контейнер",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "context",
+    "textToCorrect": "контекст",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "contract",
+    "textToCorrect": "договір",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "contrast",
+    "textToCorrect": "контраст",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "contribute",
+    "textToCorrect": "вносити вклад",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "convenient",
+    "textToCorrect": "зручний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "convince",
+    "textToCorrect": "переконувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "corporate",
+    "textToCorrect": "корпоративний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "critic",
+    "textToCorrect": "критик",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "crucial",
+    "textToCorrect": "вирішальний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "current",
+    "textToCorrect": "поточний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "debate",
+    "textToCorrect": "дискусія",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "debt",
+    "textToCorrect": "борг",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "decade",
+    "textToCorrect": "десятиліття",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "declare",
+    "textToCorrect": "оголошувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "decline",
+    "textToCorrect": "зменшуватись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "define",
+    "textToCorrect": "визначати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "deliver",
+    "textToCorrect": "доставляти",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "demand",
+    "textToCorrect": "попит, вимагати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "demonstrate",
+    "textToCorrect": "демонструвати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "deny",
+    "textToCorrect": "заперечувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "depend",
+    "textToCorrect": "залежати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "derive",
+    "textToCorrect": "походити від",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "deserve",
+    "textToCorrect": "заслуговувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "despite",
+    "textToCorrect": "попри",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "detect",
+    "textToCorrect": "виявляти",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "determine",
+    "textToCorrect": "визначати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "develop",
+    "textToCorrect": "розвивати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "device",
+    "textToCorrect": "пристрій",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "differ",
+    "textToCorrect": "відрізнятись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dimension",
+    "textToCorrect": "розмір, вимір",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "direct",
+    "textToCorrect": "спрямовувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "disappear",
+    "textToCorrect": "зникати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "disaster",
+    "textToCorrect": "катастрофа",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "discipline",
+    "textToCorrect": "дисципліна",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "discount",
+    "textToCorrect": "знижка",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "discover",
+    "textToCorrect": "відкривати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "disease",
+    "textToCorrect": "хвороба",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dismiss",
+    "textToCorrect": "звільняти",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "display",
+    "textToCorrect": "показувати, відображати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "distinguish",
+    "textToCorrect": "розрізняти",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "district",
+    "textToCorrect": "район",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "diversity",
+    "textToCorrect": "різноманіття",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "domestic",
+    "textToCorrect": "внутрішній, домашній",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dominate",
+    "textToCorrect": "домінувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "draft",
+    "textToCorrect": "чернетка",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "dramatic",
+    "textToCorrect": "вражаючий",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "due",
+    "textToCorrect": "через, належний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "duty",
+    "textToCorrect": "обов’язок",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ease",
+    "textToCorrect": "полегшувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "economy",
+    "textToCorrect": "економіка",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "efficient",
+    "textToCorrect": "ефективний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "effort",
+    "textToCorrect": "зусилля",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "elect",
+    "textToCorrect": "обирати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "element",
+    "textToCorrect": "елемент",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "eliminate",
+    "textToCorrect": "усувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "emerge",
+    "textToCorrect": "з’являтись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "emphasis",
+    "textToCorrect": "наголос, акцент",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "employ",
+    "textToCorrect": "наймати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enable",
+    "textToCorrect": "давати змогу",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "encounter",
+    "textToCorrect": "зустрічати, зіштовхуватись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "encourage",
+    "textToCorrect": "заохочувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "engage",
+    "textToCorrect": "залучати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enhance",
+    "textToCorrect": "покращувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "ensure",
+    "textToCorrect": "забезпечувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "enterprise",
+    "textToCorrect": "підприємство",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "entertain",
+    "textToCorrect": "розважати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "entire",
+    "textToCorrect": "повний, увесь",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "environment",
+    "textToCorrect": "довкілля",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "equivalent",
+    "textToCorrect": "еквівалент",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "error",
+    "textToCorrect": "помилка",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "escape",
+    "textToCorrect": "втеча",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "establish",
+    "textToCorrect": "засновувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "estimate",
+    "textToCorrect": "оцінювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "evaluate",
+    "textToCorrect": "оцінювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "eventually",
+    "textToCorrect": "зрештою",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "evidence",
+    "textToCorrect": "доказ",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "evolve",
+    "textToCorrect": "розвиватись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exceed",
+    "textToCorrect": "перевищувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exchange",
+    "textToCorrect": "обмін",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "exclude",
+    "textToCorrect": "виключати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "expand",
+    "textToCorrect": "розширювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "expectation",
+    "textToCorrect": "очікування",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "expense",
+    "textToCorrect": "витрата",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "expert",
+    "textToCorrect": "експерт",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "explain",
+    "textToCorrect": "пояснювати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "explore",
+    "textToCorrect": "досліджувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "expose",
+    "textToCorrect": "викривати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "extend",
+    "textToCorrect": "розширювати, продовжувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "extent",
+    "textToCorrect": "ступінь, масштаб",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "external",
+    "textToCorrect": "зовнішній",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "extraordinary",
+    "textToCorrect": "надзвичайний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "facility",
+    "textToCorrect": "заклад, об’єкт",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "factor",
+    "textToCorrect": "фактор",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "faith",
+    "textToCorrect": "віра",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "feature",
+    "textToCorrect": "особливість",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "feedback",
+    "textToCorrect": "зворотний зв’язок",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "figure",
+    "textToCorrect": "цифра, фігура",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "finance",
+    "textToCorrect": "фінанси",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "firm",
+    "textToCorrect": "фірма",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "flexible",
+    "textToCorrect": "гнучкий",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "focus",
+    "textToCorrect": "зосереджуватись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "force",
+    "textToCorrect": "сила",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "formal",
+    "textToCorrect": "формальний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "former",
+    "textToCorrect": "колишній",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fortune",
+    "textToCorrect": "удача, статок",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "found",
+    "textToCorrect": "засновувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "foundation",
+    "textToCorrect": "фундамент",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "frame",
+    "textToCorrect": "рамка",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "function",
+    "textToCorrect": "функція",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "fund",
+    "textToCorrect": "фонд",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "gain",
+    "textToCorrect": "отримувати, здобуток",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "gender",
+    "textToCorrect": "стать",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "generate",
+    "textToCorrect": "генерувати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "global",
+    "textToCorrect": "глобальний",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "gradually",
+    "textToCorrect": "поступово",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "grant",
+    "textToCorrect": "грант, надавати",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "guarantee",
+    "textToCorrect": "гарантія",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "handle",
+    "textToCorrect": "керувати, справлятись",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "harm",
+    "textToCorrect": "шкода",
+    "level": "B2"
+  },
+  {
+    "langFrom": "en",
+    "langTo": "uk",
+    "textFrom": "hire",
+    "textToCorrect": "наймати",
+    "level": "B2"
+  }
+]

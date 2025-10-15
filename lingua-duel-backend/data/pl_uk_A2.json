@@ -1,0 +1,744 @@
+[
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odwiedzać",
+    "textToCorrect": "відвідувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zwiedzać",
+    "textToCorrect": "оглядати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wynajmować",
+    "textToCorrect": "орендувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rezerwować",
+    "textToCorrect": "бронювати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "planować",
+    "textToCorrect": "планувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "porównywać",
+    "textToCorrect": "порівнювати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "gotować",
+    "textToCorrect": "готувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprzątać",
+    "textToCorrect": "прибирати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "prasować",
+    "textToCorrect": "прасувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "prać",
+    "textToCorrect": "прати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "naprawiać",
+    "textToCorrect": "ремонтувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zmieniać",
+    "textToCorrect": "змінювати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zatrudniać",
+    "textToCorrect": "наймати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zarabiać",
+    "textToCorrect": "заробляти",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "oszczędzać",
+    "textToCorrect": "заощаджувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pożyczać",
+    "textToCorrect": "позичати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wysyłać",
+    "textToCorrect": "надсилати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odbierać",
+    "textToCorrect": "забирати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "spotykać",
+    "textToCorrect": "зустрічати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "organizować",
+    "textToCorrect": "організовувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wynosić",
+    "textToCorrect": "становити (коштувати)",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zamawiać",
+    "textToCorrect": "замовляти",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "reklamować",
+    "textToCorrect": "рекламувати, скаржитись",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "korzystać",
+    "textToCorrect": "користуватися",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ładować",
+    "textToCorrect": "заряджати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "drukować",
+    "textToCorrect": "друкувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nagrywać",
+    "textToCorrect": "записувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprawdzać",
+    "textToCorrect": "перевіряти",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "potwierdzać",
+    "textToCorrect": "підтверджувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "odwoływać",
+    "textToCorrect": "скасовувати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wynajem",
+    "textToCorrect": "оренда",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rachunek",
+    "textToCorrect": "рахунок",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "faktura",
+    "textToCorrect": "фактура",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "umowa",
+    "textToCorrect": "договір",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przesyłka",
+    "textToCorrect": "посилка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "poczta",
+    "textToCorrect": "пошта",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "spotkanie",
+    "textToCorrect": "зустріч",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zaproszenie",
+    "textToCorrect": "запрошення",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uroczystość",
+    "textToCorrect": "урочистість",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "kierowca",
+    "textToCorrect": "водій",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pasażer",
+    "textToCorrect": "пасажир",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "bagaż",
+    "textToCorrect": "багаж",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "lot",
+    "textToCorrect": "рейс",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "lotnisko",
+    "textToCorrect": "аеропорт",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "recepcja",
+    "textToCorrect": "рецепція",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "rezerwacja",
+    "textToCorrect": "бронювання",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "nocleg",
+    "textToCorrect": "ночівля",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pokwitowanie",
+    "textToCorrect": "квитанція",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przejazd",
+    "textToCorrect": "проїзд",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "trasa",
+    "textToCorrect": "маршрут",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "przystanek",
+    "textToCorrect": "зупинка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "karta",
+    "textToCorrect": "картка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "gotówka",
+    "textToCorrect": "готівка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zawód",
+    "textToCorrect": "професія",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "stanowisko",
+    "textToCorrect": "посада",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "godziny otwarcia",
+    "textToCorrect": "години роботи",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "termin",
+    "textToCorrect": "термін",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zabieg",
+    "textToCorrect": "процедура",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "opłata",
+    "textToCorrect": "оплата",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zysk",
+    "textToCorrect": "прибуток",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "strata",
+    "textToCorrect": "збиток",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szansa",
+    "textToCorrect": "шанс",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ryzyko",
+    "textToCorrect": "ризик",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dowód osobisty",
+    "textToCorrect": "посвідчення особи",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "paszport",
+    "textToCorrect": "паспорт",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "prawo jazdy",
+    "textToCorrect": "водійські права",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ubezpieczenie",
+    "textToCorrect": "страхування",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "choroba",
+    "textToCorrect": "хвороба",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "objaw",
+    "textToCorrect": "симптом",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "badanie",
+    "textToCorrect": "обстеження",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "recepta",
+    "textToCorrect": "рецепт",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "apteczka",
+    "textToCorrect": "аптечка",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "warunek",
+    "textToCorrect": "умова",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zasada",
+    "textToCorrect": "правило",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zgoda",
+    "textToCorrect": "згода",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprzęt",
+    "textToCorrect": "обладнання",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "oprogramowanie",
+    "textToCorrect": "програмне забезпечення",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "hasło",
+    "textToCorrect": "пароль",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "konto",
+    "textToCorrect": "обліковий запис",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wygodny",
+    "textToCorrect": "зручний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "sprawny",
+    "textToCorrect": "справний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "uszkodzony",
+    "textToCorrect": "пошкоджений",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "pilny",
+    "textToCorrect": "терміновий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ważny",
+    "textToCorrect": "важливий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dostępny",
+    "textToCorrect": "доступний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zajęty",
+    "textToCorrect": "зайнятий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "wolny",
+    "textToCorrect": "вільний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "prawidłowy",
+    "textToCorrect": "правильний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "błędny",
+    "textToCorrect": "помилковий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "szczególny",
+    "textToCorrect": "особливий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "zwykły",
+    "textToCorrect": "звичайний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "tymczasowy",
+    "textToCorrect": "тимчасовий",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "stały",
+    "textToCorrect": "постійний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "niezbędny",
+    "textToCorrect": "необхідний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ogólny",
+    "textToCorrect": "загальний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "dokładny",
+    "textToCorrect": "точний",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czy mogę prosić o...?",
+    "textToCorrect": "чи можу попросити ...?",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "to nie działa",
+    "textToCorrect": "це не працює",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "mam problem z...",
+    "textToCorrect": "маю проблему з ...",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czy jest dostępne?",
+    "textToCorrect": "чи доступно?",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "chciałbym zarezerwować",
+    "textToCorrect": "хотів би забронювати",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "ile czasu to zajmie?",
+    "textToCorrect": "скільки часу це займе?",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czy akceptujecie karty?",
+    "textToCorrect": "ви приймаєте картки?",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "proszę o potwierdzenie",
+    "textToCorrect": "будь ласка, підтвердіть",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "czy mogę otrzymać fakturę?",
+    "textToCorrect": "чи можу отримати фактуру?",
+    "level": "A2"
+  },
+  {
+    "langFrom": "pl",
+    "langTo": "uk",
+    "textFrom": "gdzie mogę odebrać?",
+    "textToCorrect": "де можу забрати?",
+    "level": "A2"
+  }
+]
