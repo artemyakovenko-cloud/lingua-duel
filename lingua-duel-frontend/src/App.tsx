@@ -7,7 +7,7 @@ export default function App() {
     <div className="container">
       <div className="header">
         <Link to="/" className="link">Lingua Duel</Link>
-        <div className="nick">{nickname ? `@${nickname}` : ''}</div>
+        <Link to="/profile" className="nick link">{nickname ? `@${nickname}` : ''} ⚙️</Link>
       </div>
       <Outlet />
     </div>
