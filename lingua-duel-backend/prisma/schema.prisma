@@ -3,8 +3,8 @@ generator client {
 }
 
 datasource db {
-  provider  = "postgresql"
-  url       = env("DATABASE_URL")
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
 }
 
 model User {
@@ -16,47 +16,58 @@ model User {
 }
 
 model Word {
-  id             String    @id @default(cuid())
-  langFrom       String
-  langTo         String
-  textFrom       String
-  textToCorrect  String
-  distractors    String[]
-  level          String
-  createdAt      DateTime  @default(now())
-  rounds         Round[]
+  id            String    @id @default(cuid())
+  langFrom      String
+  langTo        String
+  textFrom      String
+  textToCorrect String
+  distractors   String[]
+  createdAt     DateTime  @default(now())
+  level         CEFRLevel
+  rounds        Round[]
 
   @@unique([langFrom, langTo, textFrom, textToCorrect], name: "unique_word_per_lang_pair")
-  @@index([langFrom, langTo], name: "by_lang_pair")
+  @@index([langFrom, langTo], map: "by_lang_pair")
+  @@index([langFrom, langTo, level], map: "by_lang_pair_level")
 }
 
 model Game {
-  id              String    @id @default(cuid())
+  id              String    @id @default(uuid())
   userId          String
   mode            String
-  totalRounds     Int
-  botCorrectCount Int?
-  seed            String?
-  startedAt       DateTime  @default(now())
+  langFrom        String
+  langTo          String
+  playerScore     Int       @default(0)
+  botScore        Int       @default(0)
+  startedAt       DateTime?
   finishedAt      DateTime?
-  user            User      @relation(fields: [userId], references: [id])
-  rounds          Round[]
+  durationMs      Int?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+  level           CEFRLevel
+  totalRounds     Int       @default(10)
+  botCorrectCount Int       @default(0)
+  user            User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  roundsRel       Round[]   @relation("GameToRound")
+
+  @@index([userId, createdAt(sort: Desc)], map: "idx_games_user_created")
+  @@index([createdAt(sort: Desc)], map: "idx_games_created")
 }
 
 model Round {
-  id      String  @id @default(cuid())
+  id      String  @id @default(uuid())
   gameId  String
   wordId  String
   correct Boolean
   answer  String?
   timeMs  Int
-  game    Game    @relation(fields: [gameId], references: [id])
+  game    Game    @relation("GameToRound", fields: [gameId], references: [id], onDelete: Cascade)
   word    Word    @relation(fields: [wordId], references: [id])
 }
 
 model Score {
   id        String   @id @default(cuid())
-  userId    String
+  userId    String   
   points    Int
   createdAt DateTime @default(now())
   user      User     @relation(fields: [userId], references: [id])
@@ -70,4 +81,13 @@ model Room {
   hostId    String
   guestId   String?
   createdAt DateTime @default(now())
+}
+
+enum CEFRLevel {
+  A1
+  A2
+  B1
+  B2
+  C1
+  C2
 }

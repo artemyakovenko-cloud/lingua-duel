@@ -51,13 +51,6 @@
   {
     "langFrom": "en",
     "langTo": "uk",
-    "textFrom": "bathroom",
-    "textToCorrect": "ванна кімната",
-    "level": "A2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
     "textFrom": "battery",
     "textToCorrect": "батарея",
     "level": "A2"
@@ -95,13 +88,6 @@
     "langTo": "uk",
     "textFrom": "boring",
     "textToCorrect": "нудний",
-    "level": "A2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
-    "textFrom": "bread",
-    "textToCorrect": "хліб",
     "level": "A2"
   },
   {
@@ -193,13 +179,6 @@
     "langTo": "uk",
     "textFrom": "celebrate",
     "textToCorrect": "святкувати",
-    "level": "A2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
-    "textFrom": "chair",
-    "textToCorrect": "стілець",
     "level": "A2"
   },
   {

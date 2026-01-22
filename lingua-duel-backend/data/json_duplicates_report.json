@@ -1,0 +1,2043 @@
+[
+
+  {
+    "key": "en|uk|confirm|підтверджувати",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|convenient|зручний",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|deliver|доставляти",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|despite|попри",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|develop|розвивати",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|discount|знижка",
+    "fileA": "en_uk_A2.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|district|район",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|efficient|ефективний",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|employ|наймати",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|encourage|заохочувати",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|environment|довкілля",
+    "fileA": "en_uk_A2.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|eventually|зрештою",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|explain|пояснювати",
+    "fileA": "en_uk_A2.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|explore|досліджувати",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_B2.json"
+  },
+  {
+    "key": "en|uk|aspect|аспект",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|assign|призначати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|circumstance|обставина",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|colleague|колега",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|consume|споживати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|currency|валюта",
+    "fileA": "en_uk_A2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|debate|дискусія",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|declare|оголошувати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|define|визначати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|derive|походити від",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|detect|виявляти",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|emerge|з’являтись",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|enhance|покращувати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|establish|засновувати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|evaluate|оцінювати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|eventually|зрештою",
+    "fileA": "en_uk_B1.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|exceed|перевищувати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|exclude|виключати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|expand|розширювати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|expose|викривати",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C1.json"
+  },
+  {
+    "key": "en|uk|crucial|вирішальний",
+    "fileA": "en_uk_B2.json",
+    "fileB": "en_uk_C2.json"
+  },
+  {
+    "key": "en|uk|feasible|здійсненний",
+    "fileA": "en_uk_C1.json",
+    "fileB": "en_uk_C2.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "|||",
+    "fileA": "json_duplicates_report.json",
+    "fileB": "json_duplicates_report.json"
+  },
+  {
+    "key": "pl|uk|dziękować|дякувати",
+    "fileA": "pl_uk_A1.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|sprawdzać|перевіряти",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|organizować|організовувати",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|praca|робота",
+    "fileA": "pl_uk_A1.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|zawód|професія",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|spotkanie|зустріч",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|umowa|договір",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|warunek|умова",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|dokładny|точний",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|to nie działa|це не працює",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|nic się nie stało|ніч не сталося",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_B1.json"
+  },
+  {
+    "key": "pl|uk|wątpić|сумніватись",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_B2.json"
+  },
+  {
+    "key": "pl|uk|warunek|умова",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B2.json"
+  },
+  {
+    "key": "pl|uk|cel|мета",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_B2.json"
+  },
+  {
+    "key": "pl|uk|rezultat|результат",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_B2.json"
+  },
+  {
+    "key": "pl|uk|obowiązek|обов’язок",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_B2.json"
+  },
+  {
+    "key": "pl|uk|kultura|культура",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_B2.json"
+  },
+  {
+    "key": "pl|uk|sztuka|мистецтво",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_B2.json"
+  },
+  {
+    "key": "pl|uk|szczególny|особливий",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_B2.json"
+  },
+  {
+    "key": "pl|uk|ambitny|амбітний",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|dokładny|точний",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|niezależny|незалежний",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|sprawny|справний",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|życzliwy|доброжичливий",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|wrażliwy|чутливий",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|nerwowy|нервовий",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|zrezygnować|відмовитись",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|odkładać|відкладати",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|odpowiedzialność|відповідальність",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|rezerwacja|бронювання",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|sprzęt|обладнання",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|oprogramowanie|програмне забезпечення",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|warunek|умова",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|wniosek|висновок",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|dowód|доказ",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|postęp|прогрес",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|zysk|прибуток",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|strata|збиток",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|ocena|оцінка",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|ryzyko|ризик",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|motywacja|мотивація",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|to nie działa|це не працює",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|to nie ma sensu|це не має сенсу",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|to zależy|це залежить",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|masz rację|маєш рацію",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|nie jestem pewien|не є певен",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|nie mam czasu|не маю часу",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C1.json"
+  },
+  {
+    "key": "pl|uk|cierpliwy|терплячий",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|doświadczony|досвідчений",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|energiczny|енергійний",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|inteligentny|розумний",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|lojalny|вірний",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|odważny|сміливий",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|pewny siebie|впевнений у собі",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|przyjazny|дружній",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|racjonalny|раціональний",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|rozsądny|розсудливий",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|sprawiedliwy|справедливий",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|szczery|щирий",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|uczciwy|чесний",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|wrażliwy|чутливий",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|zdecydowany|рішучий",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|życzliwy|доброжичливий",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|złożony|складний",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|dokładny|точний",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|emocjonalny|емоційний",
+    "fileA": "pl_uk_B2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|konkretny|конкретний",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|niezbędny|необхідний",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|niezależny|незалежний",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|pewny|певний",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|szczególny|особливий",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|zdecydowany|рішучий",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|zdolny|здібний",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|zorganizowany|організований",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|ważny|важливий",
+    "fileA": "pl_uk_A2.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|daj spokój|дай спокій",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|z całym szacunkiem|з усією повагою",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|nie jestem pewien|не є певен",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to nie ma sensu|це не має сенсу",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|nic nie szkodzi|ніч не шкодить",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|nie mam pojęcia|не маю поняття",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to brzmi dobrze|це звучить добре",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to nie wystarczy|це не вистачить",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to się opłaca|це окупається",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to nie opłaca się|це не окупається",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to nie jest ważne|це не є важливе",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to jest możliwe|це є можливе",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to jest niemożliwe|це є неможливе",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to ma sens|це має сенс",
+    "fileA": "pl_uk_C1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to zależy|це залежить",
+    "fileA": "pl_uk_B1.json",
+    "fileB": "pl_uk_C2.json"
+  },
+  {
+    "key": "pl|uk|to się zdarza|це трапляється",
+    "fileA": "pl_uk_C2.json",
+    "fileB": "pl_uk_C2.json"
+  }
+]

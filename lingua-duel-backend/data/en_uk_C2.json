@@ -338,13 +338,6 @@
   {
     "langFrom": "en",
     "langTo": "uk",
-    "textFrom": "crucial",
-    "textToCorrect": "вирішальний",
-    "level": "C2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
     "textFrom": "cynical",
     "textToCorrect": "цинічний",
     "level": "C2"
@@ -359,22 +352,8 @@
   {
     "langFrom": "en",
     "langTo": "uk",
-    "textFrom": "decent",
-    "textToCorrect": "пристойний",
-    "level": "C2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
     "textFrom": "dedicated",
     "textToCorrect": "відданий",
-    "level": "C2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
-    "textFrom": "deliberate",
-    "textToCorrect": "навмисний",
     "level": "C2"
   },
   {
@@ -606,13 +585,6 @@
     "langTo": "uk",
     "textFrom": "feasible",
     "textToCorrect": "здійсненний",
-    "level": "C2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
-    "textFrom": "flexible",
-    "textToCorrect": "гнучкий",
     "level": "C2"
   },
   {
@@ -863,13 +835,6 @@
   {
     "langFrom": "en",
     "langTo": "uk",
-    "textFrom": "intense",
-    "textToCorrect": "інтенсивний",
-    "level": "C2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
     "textFrom": "intriguing",
     "textToCorrect": "захопливий",
     "level": "C2"
@@ -928,13 +893,6 @@
     "langTo": "uk",
     "textFrom": "lifeless",
     "textToCorrect": "безжиттєвий",
-    "level": "C2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
-    "textFrom": "lonely",
-    "textToCorrect": "самотній",
     "level": "C2"
   },
   {

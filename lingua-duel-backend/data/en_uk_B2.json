@@ -394,13 +394,6 @@
   {
     "langFrom": "en",
     "langTo": "uk",
-    "textFrom": "compare",
-    "textToCorrect": "порівнювати",
-    "level": "B2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
     "textFrom": "compete",
     "textToCorrect": "конкурувати",
     "level": "B2"
@@ -452,13 +445,6 @@
     "langTo": "uk",
     "textFrom": "conference",
     "textToCorrect": "конференція",
-    "level": "B2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
-    "textFrom": "confirm",
-    "textToCorrect": "підтверджувати",
     "level": "B2"
   },
   {
@@ -1173,13 +1159,6 @@
     "langTo": "uk",
     "textFrom": "faith",
     "textToCorrect": "віра",
-    "level": "B2"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
-    "textFrom": "feature",
-    "textToCorrect": "особливість",
     "level": "B2"
   },
   {

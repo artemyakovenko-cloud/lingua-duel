@@ -681,13 +681,6 @@
   {
     "langFrom": "en",
     "langTo": "uk",
-    "textFrom": "demanding",
-    "textToCorrect": "вимогливий",
-    "level": "C1"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
     "textFrom": "denote",
     "textToCorrect": "позначати",
     "level": "C1"
@@ -1199,13 +1192,6 @@
   {
     "langFrom": "en",
     "langTo": "uk",
-    "textFrom": "inevitable",
-    "textToCorrect": "неминучий",
-    "level": "C1"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
     "textFrom": "infer",
     "textToCorrect": "робити висновок",
     "level": "C1"
@@ -1334,13 +1320,6 @@
     "langTo": "uk",
     "textFrom": "likewise",
     "textToCorrect": "так само",
-    "level": "C1"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
-    "textFrom": "maintain",
-    "textToCorrect": "підтримувати",
     "level": "C1"
   },
   {

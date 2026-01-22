@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "Game" ADD COLUMN     "totalRounds" INTEGER NOT NULL DEFAULT 10;

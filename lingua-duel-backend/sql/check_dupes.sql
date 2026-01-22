@@ -1,0 +1,11 @@
+SELECT 
+  langFrom, 
+  langTo, 
+  textFrom, 
+  textToCorrect, 
+  level, 
+  COUNT(*) AS duplicates
+FROM "Word"
+GROUP BY langFrom, langTo, textFrom, textToCorrect, level
+HAVING COUNT(*) > 1
+ORDER BY duplicates DESC;

@@ -345,13 +345,6 @@
   {
     "langFrom": "en",
     "langTo": "uk",
-    "textFrom": "convenient",
-    "textToCorrect": "зручний",
-    "level": "B1"
-  },
-  {
-    "langFrom": "en",
-    "langTo": "uk",
     "textFrom": "conversation",
     "textToCorrect": "розмова",
     "level": "B1"

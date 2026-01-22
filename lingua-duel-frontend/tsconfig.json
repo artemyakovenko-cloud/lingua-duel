@@ -6,7 +6,8 @@
     "jsx": "react-jsx",
     "moduleResolution": "Bundler",
     "strict": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "types": ["vite/client"]   // ← додай оце
   },
   "include": ["src"]
 }

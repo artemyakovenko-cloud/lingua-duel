@@ -1,0 +1,2324 @@
+id,langFrom,langTo,textFrom,textToCorrect,distractors,createdAt,level
+cmg89o6f20000ux9rgt5rflsy,en,uk,man,чоловік,[],2025-10-01 17:35:01.501,A1
+cmg89o6o90001ux9r8qu65qmm,en,uk,woman,жінка,[],2025-10-01 17:35:01.833,A1
+cmg89o6s50002ux9r829y2m4s,en,uk,city,місто,[],2025-10-01 17:35:01.973,B1
+cmg89v58b0002uxc65iwgzu8o,en,uk,boy,хлопчик,[],2025-10-01 17:40:26.555,A1
+cmg89v5cw0003uxc6q2oeabd6,en,uk,girl,дівчинка,[],2025-10-01 17:40:26.72,A1
+cmg89v5gz0004uxc6sfob3pkj,en,uk,child,дитина,[],2025-10-01 17:40:26.868,A1
+cmg89v5kw0005uxc61ctzs82i,en,uk,family,сім'я,[],2025-10-01 17:40:27.008,A1
+cmg89v5ow0006uxc6jh59pbda,en,uk,friend,друг,[],2025-10-01 17:40:27.152,A1
+cmg89v5sm0007uxc6sytn0vsp,en,uk,people,люди,[],2025-10-01 17:40:27.287,A1
+cmg89v5wo0008uxc6zz0t4cfm,en,uk,name,ім'я,[],2025-10-01 17:40:27.432,A1
+cmg89v60l0009uxc6xzb4fj07,en,uk,person,особа,[],2025-10-01 17:40:27.573,B1
+cmg89v64l000auxc6y9nko864,en,uk,mother,мама,[],2025-10-01 17:40:27.717,A1
+cmg89v68d000buxc6zizbaznr,en,uk,father,батько,[],2025-10-01 17:40:27.854,A1
+cmg89v6cj000cuxc61575mfy2,en,uk,brother,брат,[],2025-10-01 17:40:28.004,A1
+cmg89v6gf000duxc6d8ugurku,en,uk,sister,сестра,[],2025-10-01 17:40:28.144,A1
+cmg89v6kc000euxc6b1nk5vu0,en,uk,son,син,[],2025-10-01 17:40:28.285,B1
+cmg89v6o8000fuxc69qikjw84,en,uk,daughter,дочка,[],2025-10-01 17:40:28.425,B1
+cmg89v6vr000huxc6jtze9na7,en,uk,town,містечко,[],2025-10-01 17:40:28.695,B1
+cmg89v6zv000iuxc6rjstie5l,en,uk,village,село,[],2025-10-01 17:40:28.844,B1
+cmg89v73z000juxc6fw91lz4g,en,uk,country,країна,[],2025-10-01 17:40:28.991,B1
+cmg89v77w000kuxc6a4q5b11e,en,uk,street,вулиця,[],2025-10-01 17:40:29.132,B1
+cmg89v7bp000luxc6thndx62h,en,uk,house,дім,[],2025-10-01 17:40:29.269,B1
+cmg89v7fh000muxc6pbqcg7dz,en,uk,apartment,квартира,[],2025-10-01 17:40:29.406,A2
+cmg89v7je000nuxc6urb5a8i4,en,uk,room,кімната,[],2025-10-01 17:40:29.547,A1
+cmg89v7nf000ouxc69742i7sg,en,uk,school,школа,[],2025-10-01 17:40:29.691,A1
+cmg89v7r3000puxc679bjh424,en,uk,university,університет,[],2025-10-01 17:40:29.824,B1
+cmg89v7vk000quxc6moiud4u1,en,uk,office,офіс,[],2025-10-01 17:40:29.984,B1
+cmg89v7zk000ruxc6a51xpvq0,en,uk,shop,магазин,[],2025-10-01 17:40:30.128,B1
+cmg89v83h000suxc6ah2kx3gv,en,uk,market,ринок,[],2025-10-01 17:40:30.269,A2
+cmg89v87f000tuxc6kagv2a79,en,uk,restaurant,ресторан,[],2025-10-01 17:40:30.412,B1
+cmg89v8b7000uuxc6r8redd92,en,uk,hotel,готель,[],2025-10-01 17:40:30.547,B1
+cmg89v8ez000vuxc62bnbp22s,en,uk,bank,банк,[],2025-10-01 17:40:30.683,B1
+cmg89v8j3000wuxc64j7s1grw,en,uk,table,стіл,[],2025-10-01 17:40:30.832,A1
+cmg89v8n7000xuxc62dcqlks5,en,uk,chair,стілець,[],2025-10-01 17:40:30.979,A2
+cmg89v8qy000yuxc6vxa1jfr6,en,uk,bed,ліжко,[],2025-10-01 17:40:31.115,A1
+cmg89v8v3000zuxc6c2msbs5t,en,uk,sofa,диван,[],2025-10-01 17:40:31.263,B1
+cmg89v8za0010uxc6m3hz8bd8,en,uk,window,вікно,[],2025-10-01 17:40:31.415,A1
+cmg89v92z0011uxc694rtuc04,en,uk,door,двері,[],2025-10-01 17:40:31.548,A1
+cmg89v96u0012uxc6tpj42442,en,uk,kitchen,кухня,[],2025-10-01 17:40:31.686,A1
+cmg89v9at0013uxc6hhp1e72a,en,uk,bathroom,ванна,[],2025-10-01 17:40:31.83,B1
+cmg89v9ep0014uxc6j182bqoz,en,uk,toilet,туалет,[],2025-10-01 17:40:31.969,B1
+cmg89v9i90015uxc6fgiffaxe,en,uk,shower,душ,[],2025-10-01 17:40:32.097,B1
+cmg89v9m80016uxc6oo3jr0gk,en,uk,lamp,лампа,[],2025-10-01 17:40:32.24,A2
+cmg89v9px0017uxc6905dza8b,en,uk,TV,телевізор,[],2025-10-01 17:40:32.372,B1
+cmg89v9tj0018uxc6q8qzm0i4,en,uk,computer,комп'ютер,[],2025-10-01 17:40:32.503,A1
+cmg89v9x70019uxc6nwwxf6w3,en,uk,phone,телефон,[],2025-10-01 17:40:32.635,A1
+cmg89va14001auxc6cnc16vjt,en,uk,book,книга,[],2025-10-01 17:40:32.775,A1
+cmg89va4u001buxc6bhsqblc3,en,uk,pen,ручка,[],2025-10-01 17:40:32.911,A1
+cmg89va8m001cuxc6x69pjv3s,en,uk,food,їжа,[],2025-10-01 17:40:33.046,A1
+cmg89vaca001duxc6hl6ouumf,en,uk,drink,напій,[],2025-10-01 17:40:33.178,B1
+cmg89vagc001euxc6s908usla,en,uk,water,вода,[],2025-10-01 17:40:33.324,A1
+cmg89vakf001fuxc6yoi1c134,en,uk,tea,чай,[],2025-10-01 17:40:33.471,A1
+cmg89vaod001guxc6l5cmjgxt,en,uk,coffee,кава,[],2025-10-01 17:40:33.613,A1
+cmg89vasb001huxc65pp3d5nv,en,uk,milk,молоко,[],2025-10-01 17:40:33.756,A1
+cmg89vavz001iuxc6cdls28ti,en,uk,bread,хліб,[],2025-10-01 17:40:33.887,A2
+cmg89vazy001juxc6pehjihi4,en,uk,butter,масло,[],2025-10-01 17:40:34.03,A2
+cmg89vb3s001kuxc6c7pr4474,en,uk,cheese,сир,[],2025-10-01 17:40:34.169,A2
+cmg89vb7m001luxc6cugfrnal,en,uk,egg,яйце,[],2025-10-01 17:40:34.306,A1
+cmg89vbbo001muxc618kno7d1,en,uk,meat,м'ясо,[],2025-10-01 17:40:34.452,A1
+cmg89vbfl001nuxc6obfmm8wt,en,uk,chicken,курка,[],2025-10-01 17:40:34.593,A2
+cmg89vbjg001ouxc6dnea4fnt,en,uk,fish,риба,[],2025-10-01 17:40:34.732,A1
+cmg89vbnf001puxc6e1txgwfn,en,uk,rice,рис,[],2025-10-01 17:40:34.876,B1
+cmg89vbr9001quxc66cvkzkkh,en,uk,soup,суп,[],2025-10-01 17:40:35.013,B1
+cmg89vbv3001ruxc6puy5d4o0,en,uk,salad,салат,[],2025-10-01 17:40:35.151,B1
+cmg89vbyw001suxc6no9qkjgv,en,uk,apple,яблуко,[],2025-10-01 17:40:35.288,A1
+cmg89vc2q001tuxc6mf63eeg6,en,uk,banana,банан,[],2025-10-01 17:40:35.426,A1
+cmg89vc6j001uuxc60hikaq8w,en,uk,orange,апельсин,[],2025-10-01 17:40:35.563,A1
+cmg89vca4001vuxc6rtblblnb,en,uk,strawberry,полуниця,[],2025-10-01 17:40:35.692,B1
+cmg89vcdy001wuxc6iqo02mku,en,uk,tomato,помідор,[],2025-10-01 17:40:35.83,B1
+cmg89vchp001xuxc6xlrs7hck,en,uk,potato,картопля,[],2025-10-01 17:40:35.965,B1
+cmg89vcl8001yuxc6irbnndhc,en,uk,carrot,морква,[],2025-10-01 17:40:36.093,B1
+cmg89vcp7001zuxc6cpjqizgf,en,uk,onion,цибуля,[],2025-10-01 17:40:36.235,B1
+cmg89vcst0020uxc6bajc99ga,en,uk,car,автомобіль,[],2025-10-01 17:40:36.365,A1
+cmg89vcwb0021uxc6ld9x38is,en,uk,bus,автобус,[],2025-10-01 17:40:36.491,A1
+cmg89vd050022uxc60cvttgac,en,uk,train,потяг,[],2025-10-01 17:40:36.63,B1
+cmg89vd3r0023uxc68rxryvaf,en,uk,plane,літак,[],2025-10-01 17:40:36.759,B1
+cmg89vd7t0024uxc61vkzk8dh,en,uk,bicycle,велосипед,[],2025-10-01 17:40:36.905,B1
+cmg89vdbq0025uxc6ocivoqpq,en,uk,airport,аеропорт,[],2025-10-01 17:40:37.047,A2
+cmg89vdfq0026uxc63iajoinn,en,uk,station,станція,[],2025-10-01 17:40:37.19,B1
+cmg89vdjf0027uxc61s2gb3vh,en,uk,ticket,квиток,[],2025-10-01 17:40:37.324,B1
+cmg89vdn70028uxc6ww5jy3q7,en,uk,road,дорога,[],2025-10-01 17:40:37.459,B1
+cmg89vdqv0029uxc66oi6azvj,en,uk,bridge,міст,[],2025-10-01 17:40:37.591,A2
+cmg89vdui002auxc6gzv1jnvf,en,uk,map,карта,[],2025-10-01 17:40:37.723,B1
+cmg89vdyk002buxc6oc825zgp,en,uk,travel,подорож,[],2025-10-01 17:40:37.868,B1
+cmg89ve2g002cuxc6g5gne3q0,en,uk,time,час,[],2025-10-01 17:40:38.008,B1
+cmg89ve65002duxc60pwbb6qe,en,uk,day,день,[],2025-10-01 17:40:38.142,B1
+cmg89ve9u002euxc6ga9x4mon,en,uk,night,ніч,[],2025-10-01 17:40:38.274,B1
+cmg89vedr002fuxc6ejikesii,en,uk,morning,ранок,[],2025-10-01 17:40:38.416,B1
+cmg89vehi002guxc6mpwodbi1,en,uk,evening,вечір,[],2025-10-01 17:40:38.55,B1
+cmg89velc002huxc6frl2jl0e,en,uk,today,сьогодні,[],2025-10-01 17:40:38.688,B1
+cmg89veow002iuxc65qbieisx,en,uk,yesterday,вчора,[],2025-10-01 17:40:38.817,B1
+cmg89vesl002juxc6ibtw5hyz,en,uk,tomorrow,завтра,[],2025-10-01 17:40:38.949,B1
+cmg89vewg002kuxc6zmrji57w,en,uk,week,тиждень,[],2025-10-01 17:40:39.087,B1
+cmg89vf05002luxc6l34l6q8b,en,uk,month,місяць,[],2025-10-01 17:40:39.221,B1
+cmg89vf44002muxc637tyrkv6,en,uk,year,рік,[],2025-10-01 17:40:39.365,B1
+cmg89vf87002nuxc6wzav0brw,en,uk,spring,весна,[],2025-10-01 17:40:39.511,B1
+cmg89vfbx002ouxc6g5wdq2w4,en,uk,summer,літо,[],2025-10-01 17:40:39.645,B1
+cmg89vffo002puxc6929iet5n,en,uk,autumn,осінь,[],2025-10-01 17:40:39.78,A2
+cmg89vfjk002quxc6adc8718x,en,uk,winter,зима,[],2025-10-01 17:40:39.92,B1
+cmg89vft7002ruxc6v8gb9l5l,en,uk,sun,сонце,[],2025-10-01 17:40:40.049,B1
+cmg89vfzp002suxc637zzaz80,en,uk,rain,дощ,[],2025-10-01 17:40:40.501,B1
+cmg89vg3l002tuxc6d0jd27bj,en,uk,snow,сніг,[],2025-10-01 17:40:40.641,B1
+cmg89vg7e002uuxc65amu7w0a,en,uk,wind,вітер,[],2025-10-01 17:40:40.779,B1
+cmg89vgb8002vuxc6h3lpuffe,en,uk,weather,погода,[],2025-10-01 17:40:40.917,B1
+cmg89vgex002wuxc6hmqln8pb,en,uk,i,я,[],2025-10-01 17:40:41.049,B1
+cmg89vgiy002xuxc6io9qp4j4,en,uk,you,ти,[],2025-10-01 17:40:41.194,B1
+cmg89vgmw002yuxc6upytj816,en,uk,he,він,[],2025-10-01 17:40:41.337,B1
+cmg89vgql002zuxc6q26ks7n2,en,uk,she,вона,[],2025-10-01 17:40:41.468,B1
+cmg89vgum0030uxc6dcgvf4yw,en,uk,we,ми,[],2025-10-01 17:40:41.615,B1
+cmg89vgyg0031uxc6fk6h70xt,en,uk,they,вони,[],2025-10-01 17:40:41.753,B1
+cmg89vh2i0032uxc61o4uhdy6,en,uk,me,мене,[],2025-10-01 17:40:41.898,B1
+cmg89vh6k0033uxc64cz8lfag,en,uk,him,його,[],2025-10-01 17:40:42.043,B1
+cmg89vhab0034uxc6172rduo3,en,uk,her,її,[],2025-10-01 17:40:42.18,B1
+cmg89vhdz0035uxc65k2w7016,en,uk,us,нас,[],2025-10-01 17:40:42.311,B1
+cmg89vhhp0036uxc6wtu2uwhs,en,uk,them,їх,[],2025-10-01 17:40:42.445,B1
+cmg89vhlm0037uxc61yigjn2s,en,uk,my,мій,[],2025-10-01 17:40:42.587,B1
+cmg89vhpe0038uxc6susuknii,en,uk,your,твій,[],2025-10-01 17:40:42.722,B1
+cmg89vhte0039uxc6blewr9ak,en,uk,our,наш,[],2025-10-01 17:40:42.867,B1
+cmg89vhxc003auxc67z5ocp5x,en,uk,their,їхній,[],2025-10-01 17:40:43.008,B1
+cmg89vi1a003buxc6zr7ow22m,en,uk,one,один,[],2025-10-01 17:40:43.151,B1
+cmg89vi4y003cuxc60o5m8o9k,en,uk,two,два,[],2025-10-01 17:40:43.283,B1
+cmg89vi8s003duxc69zoxlnlw,en,uk,three,три,[],2025-10-01 17:40:43.42,B1
+cmg89vick003euxc6euwupdej,en,uk,four,чотири,[],2025-10-01 17:40:43.557,B1
+cmg89vigk003fuxc6kx6qeaz0,en,uk,five,п'ять,[],2025-10-01 17:40:43.7,B1
+cmg89vik7003guxc6pkhogymo,en,uk,six,шість,[],2025-10-01 17:40:43.831,B1
+cmg89vinw003huxc6jqve7sgw,en,uk,seven,сім,[],2025-10-01 17:40:43.964,B1
+cmg89virq003iuxc6tu0m1l0k,en,uk,eight,вісім,[],2025-10-01 17:40:44.102,B1
+cmg89vivq003juxc6zy1sx5le,en,uk,nine,дев'ять,[],2025-10-01 17:40:44.247,B1
+cmg89vizh003kuxc6zydk28cb,en,uk,ten,десять,[],2025-10-01 17:40:44.382,B1
+cmg89vj37003luxc6c99y5ws6,en,uk,twenty,двадцять,[],2025-10-01 17:40:44.515,B1
+cmg89vj6v003muxc6zz0pq5ef,en,uk,thirty,тридцять,[],2025-10-01 17:40:44.647,B1
+cmg89vjan003nuxc6y6mgk89w,en,uk,hundred,сто,[],2025-10-01 17:40:44.783,B1
+cmg89vjed003ouxc6c7xecx8b,en,uk,be,бути,[],2025-10-01 17:40:44.918,B1
+cmg89vji0003puxc6g0uvygbu,en,uk,have,мати,[],2025-10-01 17:40:45.048,B1
+cmg89vjln003quxc6plkgp13s,en,uk,do,робити,[],2025-10-01 17:40:45.18,B1
+cmg89vjpk003ruxc6j7awikua,en,uk,go,йти,[],2025-10-01 17:40:45.32,B1
+cmg89vjtb003suxc6y0lsl7ye,en,uk,come,приходити,[],2025-10-01 17:40:45.455,B1
+cmg89vjx8003tuxc6ukqxbc2f,en,uk,get,отримувати,[],2025-10-01 17:40:45.596,B1
+cmg89vk0z003uuxc6dqmntg22,en,uk,give,давати,[],2025-10-01 17:40:45.732,B1
+cmg89vk4x003vuxc6ko75cu0s,en,uk,take,брати,[],2025-10-01 17:40:45.873,B1
+cmg89vk8u003wuxc6f4n2omhg,en,uk,see,бачити,[],2025-10-01 17:40:46.014,B1
+cmg89vkcm003xuxc69b92a5cg,en,uk,say,казати,[],2025-10-01 17:40:46.151,B1
+cmg89vkga003yuxc6fcoufiwu,en,uk,ask,питати,[],2025-10-01 17:40:46.283,B1
+cmg89vkjz003zuxc6rduxybog,en,uk,answer,відповідати,[],2025-10-01 17:40:46.416,B1
+cmg89vknw0040uxc69ov38zjq,en,uk,need,потребувати,[],2025-10-01 17:40:46.556,B1
+cmg89vkrn0041uxc646xte0cz,en,uk,want,хотіти,[],2025-10-01 17:40:46.691,B1
+cmg89vkvj0042uxc6a7ruvwv8,en,uk,like,подобатися,[],2025-10-01 17:40:46.831,B1
+cmg89vkzl0043uxc6sc5dqg3u,en,uk,love,любити,[],2025-10-01 17:40:46.978,B1
+cmg89vl3f0044uxc68z9mpw02,en,uk,work,працювати,[],2025-10-01 17:40:47.115,B1
+cmg89vl770045uxc6qaom35gf,en,uk,study,вчитися,[],2025-10-01 17:40:47.251,B1
+cmg89vlav0046uxc6tnnrpor2,en,uk,learn,вивчати,[],2025-10-01 17:40:47.383,B1
+cmg89vlek0047uxc6ezk53fzp,en,uk,play,грати,[],2025-10-01 17:40:47.516,B1
+cmg89vlih0048uxc6pwaaay00,en,uk,open,відкривати,[],2025-10-01 17:40:47.657,B1
+cmg89vlmf0049uxc6jyzt1up9,en,uk,close,закривати,[],2025-10-01 17:40:47.799,B1
+cmg89vlq9004auxc6lonvy2c2,en,uk,start,починати,[],2025-10-01 17:40:47.937,B1
+cmg89vlu8004buxc6q76nd56c,en,uk,finish,закінчувати,[],2025-10-01 17:40:48.08,A2
+cmg89vlye004cuxc6wuhz1ij7,en,uk,help,допомагати,[],2025-10-01 17:40:48.231,B1
+cmg89vm24004duxc6rz7uwu0d,en,uk,try,пробувати,[],2025-10-01 17:40:48.364,B1
+cmg89vm5z004euxc6foiesjea,en,uk,use,використовувати,[],2025-10-01 17:40:48.503,B1
+cmg89vma3004fuxc64e32qh1k,en,uk,think,думати,[],2025-10-01 17:40:48.651,B1
+cmg89vme0004guxc6q3yxa3ry,en,uk,know,знати,[],2025-10-01 17:40:48.793,B1
+cmg89vmhs004huxc6o1ydsf7q,en,uk,remember,пам'ятати,[],2025-10-01 17:40:48.928,B1
+cmg89vmlm004iuxc6ylxvlj9w,en,uk,forget,забувати,[],2025-10-01 17:40:49.065,B1
+cmg89vmpi004juxc6pu6d979t,en,uk,eat,їсти,[],2025-10-01 17:40:49.206,B1
+cmg89vmtl004kuxc6ll2av7cv,en,uk,drink,пити,[],2025-10-01 17:40:49.353,B1
+cmg89vmxe004luxc690jflaav,en,uk,read,читати,[],2025-10-01 17:40:49.49,B1
+cmg89vn1c004muxc605vmyrs5,en,uk,write,писати,[],2025-10-01 17:40:49.632,B1
+cmg89vn59004nuxc63xu4wvok,en,uk,call,дзвонити,[],2025-10-01 17:40:49.773,B1
+cmg89vn90004ouxc6ihkh5c22,en,uk,wait,чекати,[],2025-10-01 17:40:49.908,B1
+cmg89vncu004puxc6yv24hvzv,en,uk,meet,зустрічати,[],2025-10-01 17:40:50.046,B1
+cmg89vngg004quxc6u4qo3sj6,en,uk,drive,керувати,[],2025-10-01 17:40:50.176,B1
+cmg89vnkg004ruxc6hk5m2694,en,uk,buy,купувати,[],2025-10-01 17:40:50.32,B1
+cmg89vno2004suxc6ei3oetfk,en,uk,sell,продавати,[],2025-10-01 17:40:50.451,B1
+cmg89vns0004tuxc6guw2jnlf,en,uk,pay,платити,[],2025-10-01 17:40:50.593,B1
+cmg89vnvq004uuxc6e1p77w4s,en,uk,clean,прибирати,[],2025-10-01 17:40:50.727,B1
+cmg89vnzl004vuxc6y38961wb,en,uk,wash,мити,[],2025-10-01 17:40:50.865,B1
+cmg89vo3f004wuxc6gv9onvx3,en,uk,build,будувати,[],2025-10-01 17:40:51.004,B1
+cmg89vo6w004xuxc6bgpgjump,en,uk,show,показувати,[],2025-10-01 17:40:51.129,B1
+cmg89voaq004yuxc6e7i9lame,en,uk,listen,слухати,[],2025-10-01 17:40:51.267,B1
+cmg89voen004zuxc6zzm4kaml,en,uk,hear,чути,[],2025-10-01 17:40:51.407,B1
+cmg89voig0050uxc6e085yr36,en,uk,smile,усміхатись,[],2025-10-01 17:40:51.544,B1
+cmg89vom80051uxc6y9rlef97,en,uk,laugh,сміятись,[],2025-10-01 17:40:51.68,B1
+cmg89voq70052uxc65h7uaaan,en,uk,cry,плакати,[],2025-10-01 17:40:51.823,B1
+cmg89votx0053uxc6m91knu4c,en,uk,sleep,спати,[],2025-10-01 17:40:51.957,B1
+cmg89voxp0054uxc6a4ybwf9v,en,uk,good,добрий,[],2025-10-01 17:40:52.094,B1
+cmg89vp1h0055uxc6vlml10lx,en,uk,bad,поганий,[],2025-10-01 17:40:52.228,B1
+cmg89vp5a0056uxc6r3rbliab,en,uk,new,новий,[],2025-10-01 17:40:52.366,B1
+cmg89vp930057uxc6kbxlm1d6,en,uk,old,старий,[],2025-10-01 17:40:52.504,B1
+cmg89vpcq0058uxc6qw3s0n9c,en,uk,big,великий,[],2025-10-01 17:40:52.635,B1
+cmg89vpgg0059uxc698jrg2mk,en,uk,small,маленький,[],2025-10-01 17:40:52.768,B1
+cmg89vpkj005auxc69lyw039v,en,uk,long,довгий,[],2025-10-01 17:40:52.916,B1
+cmg89vpo2005buxc6pe0i7kav,en,uk,short,короткий,[],2025-10-01 17:40:53.043,B1
+cmg89vprq005cuxc692knib7s,en,uk,fast,швидкий,[],2025-10-01 17:40:53.174,B1
+cmg89vpvi005duxc6p7xxj2u6,en,uk,slow,повільний,[],2025-10-01 17:40:53.311,B1
+cmg89vpz3005euxc6enncee6y,en,uk,hot,гарячий,[],2025-10-01 17:40:53.44,B1
+cmg89vq2u005fuxc6g8om0uio,en,uk,cold,холодний,[],2025-10-01 17:40:53.574,B1
+cmg89vq6r005guxc62n53vixc,en,uk,easy,легкий,[],2025-10-01 17:40:53.715,B1
+cmg89vqak005huxc6b4ujg824,en,uk,difficult,складний,[],2025-10-01 17:40:53.852,B1
+cmg89vqe8005iuxc6va5mmynw,en,uk,beautiful,красивий,[],2025-10-01 17:40:53.984,A2
+cmg89vqhu005juxc6kjtvii6n,en,uk,happy,щасливий,[],2025-10-01 17:40:54.114,B1
+cmg89vqlm005kuxc69azxls0a,en,uk,sad,сумний,[],2025-10-01 17:40:54.251,B1
+cmg89vqpm005luxc6lucat8hl,en,uk,clean,чистий,[],2025-10-01 17:40:54.395,B1
+cmg89vqtf005muxc6tgiyse5m,en,uk,dirty,брудний,[],2025-10-01 17:40:54.532,B1
+cmg89vqxc005nuxc6r4340dnn,en,uk,important,важливий,[],2025-10-01 17:40:54.672,B1
+cmg89vr0r005ouxc6yte3b14e,en,uk,interesting,цікавий,[],2025-10-01 17:40:54.796,B1
+cmgqwp9qd0000ux8lfmqnttfi,pl,uk,nieprawdopodobny,неймовірний,[],2025-10-14 18:39:34.79,B1
+cmgqwp9wl0001ux8lcpa25ak5,pl,uk,nieuchwytny,невловимий,[],2025-10-14 18:39:35.013,B1
+cmgqwpa0e0002ux8liyerh2nq,pl,uk,morze,море,[],2025-10-14 18:39:35.15,B1
+cmgqwpa3z0003ux8l6jfkkybx,pl,uk,ostateczny,остаточний,[],2025-10-14 18:39:35.279,C2
+cmgqwpa7j0004ux8l8fdldyov,pl,uk,nos,ніс,[],2025-10-14 18:39:35.408,B1
+cmgqwpaba0005ux8l8ohyaygp,pl,uk,zastanawiać się,замислюватися,[],2025-10-14 18:39:35.542,B1
+cmgqwpaey0006ux8ldbotsj1k,pl,uk,tani,дешевий,[],2025-10-14 18:39:35.674,A1
+cmgqwpaio0007ux8lj3wdj5s7,pl,uk,komputer,комп’ютер,[],2025-10-14 18:39:35.808,A1
+cmgqwpaml0008ux8lh7u1b5n5,pl,uk,koniec,кінець,[],2025-10-14 18:39:35.95,B1
+cmgqwpaq20009ux8lp31lizxw,pl,uk,piłka,м’яч,[],2025-10-14 18:39:36.075,B1
+cmgqwpau4000aux8l2jiy3wyb,pl,uk,syn,син,[],2025-10-14 18:39:36.221,B1
+cmgqwpay3000bux8ljevsezxq,pl,uk,internet,інтернет,[],2025-10-14 18:39:36.364,B1
+cmgqwpb1n000cux8lxm5bu9xo,pl,uk,chleb,хліб,[],2025-10-14 18:39:36.491,A1
+cmgqwpb59000dux8lijv2afoj,pl,uk,szkoła,школа,[],2025-10-14 18:39:36.621,A1
+cmgqwpb8s000eux8l2mwp21o3,pl,uk,punkt widzenia,точка зору,[],2025-10-14 18:39:36.748,B1
+cmgqwpbce000fux8lfs6knuy4,pl,uk,ważny,важливий,[],2025-10-14 18:39:36.879,C2
+cmgqwpbfu000gux8lfcaq6hgj,pl,uk,wyzwanie,виклик,[],2025-10-14 18:39:37.002,C1
+cmgqwpbjl000hux8lqiala09q,pl,uk,technologia,технологія,[],2025-10-14 18:39:37.137,B2
+cmgqwpbnf000iux8lq5fme8jt,pl,uk,powierzchowny,поверхневий,[],2025-10-14 18:39:37.275,B1
+cmgqwpbr7000jux8lydpwi9yq,pl,uk,odpowiedzialność,відповідальність,[],2025-10-14 18:39:37.411,C1
+cmgqwpbus000kux8lzhuzqf4k,pl,uk,sukces,успіх,[],2025-10-14 18:39:37.54,B1
+cmgqwpby9000lux8l1l93lv4x,pl,uk,szef,керівник,[],2025-10-14 18:39:37.665,B1
+cmgqwpc1p000mux8lgxdgx3up,pl,uk,porównywać,порівнювати,[],2025-10-14 18:39:37.789,A2
+cmgqwpc5g000nux8lagwlk446,pl,uk,nierozważny,необачний,[],2025-10-14 18:39:37.924,B1
+cmgqwpc9b000oux8lddzcqpek,pl,uk,niecierpliwy,нетерплячий,[],2025-10-14 18:39:38.064,B1
+cmgqwpccy000pux8l24aa8c8v,pl,uk,zadanie,завдання,[],2025-10-14 18:39:38.194,B1
+cmgqwpcgv000qux8l0c1g04f5,pl,uk,walizka,валіза,[],2025-10-14 18:39:38.336,B1
+cmgqwpcli000rux8l23cif11r,pl,uk,student,студент,[],2025-10-14 18:39:38.501,B1
+cmgqwpcpr000sux8l08w0izok,pl,uk,tata,тато,[],2025-10-14 18:39:38.655,B1
+cmgqwpcte000tux8l655f31qb,pl,uk,nauczyciel,викладач,[],2025-10-14 18:39:38.787,B1
+cmgqwpcx0000uux8l8862e4hh,pl,uk,kot,кіт,[],2025-10-14 18:39:38.916,A1
+cmgqwpd0n000vux8lr3v4d9lw,pl,uk,ziemia,земля,[],2025-10-14 18:39:39.047,B1
+cmgqwpd4a000wux8lyhwt2z8r,pl,uk,temperatura,температура,[],2025-10-14 18:39:39.179,B1
+cmgqwpd7y000xux8l0n5opbiy,pl,uk,muzyk,музикант,[],2025-10-14 18:39:39.31,B1
+cmgqwpdbi000yux8l4ew1wsfl,pl,uk,mleko,молоко,[],2025-10-14 18:39:39.438,B1
+cmgqwpdeu000zux8l6dq5qsc3,pl,uk,rozczarowany,розчарований,[],2025-10-14 18:39:39.558,B1
+cmgqwpdn10011ux8lxh8w2rcv,pl,uk,niezależność,незалежність,[],2025-10-14 18:39:39.853,B1
+cmgqwpdqm0012ux8l2lmlbd15,pl,uk,sprzeczny,суперечливий,[],2025-10-14 18:39:39.982,B1
+cmgqwpdua0013ux8luvstnf6p,pl,uk,tak,так,[],2025-10-14 18:39:40.114,A1
+cmgqwpdxt0014ux8lo4k1ytxh,pl,uk,łatwy,легкий,[],2025-10-14 18:39:40.241,A1
+cmgqwpe190015ux8loiskpswy,pl,uk,ocena,оцінка,[],2025-10-14 18:39:40.365,C1
+cmgqwpe4x0016ux8lpzrc2cfg,pl,uk,słowo,слово,[],2025-10-14 18:39:40.498,B1
+cmgqwpe8j0017ux8lzxk5vkxi,pl,uk,słaby,слабкий,[],2025-10-14 18:39:40.627,B1
+cmgqwpec90018ux8lydcvaau3,pl,uk,ubranie,одяг,[],2025-10-14 18:39:40.761,B1
+cmgqwpefu0019ux8ljktu7aze,pl,uk,do widzenia,до побачення,[],2025-10-14 18:39:40.89,A1
+cmgqwpejf001aux8lia5nb880,pl,uk,lotnisko,аеропорт,[],2025-10-14 18:39:41.017,A2
+cmgqwpen2001bux8lj0n210ow,pl,uk,trening,тренування,[],2025-10-14 18:39:41.15,B1
+cmgqwpequ001cux8lzq4zezt8,pl,uk,góra,гора,[],2025-10-14 18:39:41.286,B1
+cmgqwpeug001dux8lt0poxjzx,pl,uk,negocjacje,переговори,[],2025-10-14 18:39:41.417,B1
+cmgqwpey5001eux8lthjwlp9t,pl,uk,dokładny,точний,[],2025-10-14 18:39:41.55,C2
+cmgqwpf1v001fux8l1jdd70xx,pl,uk,udowadniać,доводити,[],2025-10-14 18:39:41.683,B1
+cmgqwpf5h001gux8l7lqre16x,pl,uk,trudny,важкий,[],2025-10-14 18:39:41.812,A1
+cmgqwpf91001hux8l4iyagmd6,pl,uk,świadomość,свідомість,[],2025-10-14 18:39:41.941,B1
+cmgqwpfcr001iux8lxg6jxfcv,pl,uk,śniadanie,сніданок,[],2025-10-14 18:39:42.075,B1
+cmgqwpfgh001jux8lwgj2g06p,pl,uk,podatny,схильний,[],2025-10-14 18:39:42.208,B1
+cmgqwpfk8001kux8lwg82n3o8,pl,uk,ręka,рука,[],2025-10-14 18:39:42.344,B1
+cmgqwpfnw001lux8lpcru8iz2,pl,uk,miłość,кохання,[],2025-10-14 18:39:42.476,B1
+cmgqwpfrc001mux8l6v8nqi7a,pl,uk,język,мова,[],2025-10-14 18:39:42.6,B1
+cmgqwpfv5001nux8l8b4jznla,pl,uk,rozwiązanie,вирішення,[],2025-10-14 18:39:42.737,B1
+cmgqwpfyv001oux8lhavc3k1f,pl,uk,drobiazgowy,дріб’язковий,[],2025-10-14 18:39:42.871,C2
+cmgqwpg2f001pux8ly9imp0cg,pl,uk,prawda,правда,[],2025-10-14 18:39:42.999,B1
+cmgqwpg67001qux8lnquam3gx,pl,uk,praca,робота,[],2025-10-14 18:39:43.136,B1
+cmgqwpg9y001rux8l7tvllmc6,pl,uk,oko,око,[],2025-10-14 18:39:43.271,B1
+cmgqwpgdk001sux8lbtshtf3v,pl,uk,pokój,кімната,[],2025-10-14 18:39:43.4,A1
+cmgqwpgh6001tux8lavd6zo8s,pl,uk,niewzruszony,незворушний,[],2025-10-14 18:39:43.53,B1
+cmgqwpgkp001uux8l6z43dlyt,pl,uk,ucho,вухо,[],2025-10-14 18:39:43.658,B1
+cmgqwpgoa001vux8lrrgtcr54,pl,uk,wiedza,знання,[],2025-10-14 18:39:43.786,B2
+cmgqwpgs7001wux8lg3m5ujqe,pl,uk,wyrafinowany,витончений,[],2025-10-14 18:39:43.925,B1
+cmgqwpgw1001xux8lxue6ayx0,pl,uk,film,фільм,[],2025-10-14 18:39:44.065,B1
+cmgqwpgzh001yux8lph2d6r4u,pl,uk,konsekwentny,послідовний,[],2025-10-14 18:39:44.19,C2
+cmgqwph3c001zux8l0k2tqcoj,pl,uk,szybki,швидкий,[],2025-10-14 18:39:44.328,A1
+cmgqwph710020ux8l1wu6zxol,pl,uk,odwaga,сміливість,[],2025-10-14 18:39:44.461,B1
+cmgqwphar0021ux8le665tk9v,pl,uk,stary,старий,[],2025-10-14 18:39:44.595,A1
+cmgqwpheh0022ux8ltwmu8wk4,pl,uk,kobieta,жінка,[],2025-10-14 18:39:44.729,B1
+cmgqwphi10023ux8l4dfs6wbu,pl,uk,dziękuję,дякую,[],2025-10-14 18:39:44.858,A1
+cmgqwphly0024ux8llocrmihx,pl,uk,sukienka,сукня,[],2025-10-14 18:39:44.996,B1
+cmgqwphpe0025ux8lpizwejln,pl,uk,telefon,телефон,[],2025-10-14 18:39:45.122,A1
+cmgqwphsy0026ux8l5mq8wtli,pl,uk,pomoc,допомога,[],2025-10-14 18:39:45.251,B1
+cmgqwphwq0027ux8lteykdyqr,pl,uk,rower,велосипед,[],2025-10-14 18:39:45.386,A1
+cmgqwpi0d0028ux8l6ji1lifc,pl,uk,implikacja,наслідок,[],2025-10-14 18:39:45.517,B1
+cmgqwpi440029ux8lnl2wzy9v,pl,uk,niezrozumiały,незрозумілий,[],2025-10-14 18:39:45.652,B1
+cmgqwpi7x002aux8lj38v1zcn,pl,uk,rozpatrywać,розглядати,[],2025-10-14 18:39:45.789,B1
+cmgqwpibf002bux8l0tm4fmqp,pl,uk,ciekawy,цікавий,[],2025-10-14 18:39:45.915,B1
+cmgqwpif3002cux8lstvn3ceq,pl,uk,bezwzględny,безжальний,[],2025-10-14 18:39:46.047,B1
+cmgqwpiij002dux8lfmdgwaho,pl,uk,dom,дім,[],2025-10-14 18:39:46.171,B1
+cmgqwpime002eux8lxvounf6i,pl,uk,buty,взуття,[],2025-10-14 18:39:46.31,B1
+cmgqwpiq8002fux8l6yfzmo0j,pl,uk,zaangażowanie,залученість,[],2025-10-14 18:39:46.448,B1
+cmgqwpitv002gux8logqlhp96,pl,uk,badać,досліджувати,[],2025-10-14 18:39:46.579,B1
+cmgqwpixc002hux8ly9hxjhti,pl,uk,przygnębiony,пригнічений,[],2025-10-14 18:39:46.704,B1
+cmgqwpj0u002iux8lw2emfxtu,pl,uk,zimny,холодний,[],2025-10-14 18:39:46.83,A1
+cmgqwpj4j002jux8lp9ynba1j,pl,uk,marzenie,мрія,[],2025-10-14 18:39:46.963,B1
+cmgqwpj7z002kux8lhfxg2bbn,pl,uk,smutek,смуток,[],2025-10-14 18:39:47.087,B1
+cmgqwpjbk002lux8lop7815wx,pl,uk,zdrowie,здоров’я,[],2025-10-14 18:39:47.216,B1
+cmgqwpjff002mux8lzrq4fwfb,pl,uk,umiejętność,навичка,[],2025-10-14 18:39:47.355,B2
+cmgqwpjj5002nux8lu7eyt0xb,pl,uk,muzyka,музика,[],2025-10-14 18:39:47.489,B1
+cmgqwpjmr002oux8lxrhd8ftl,pl,uk,argumentować,аргументувати,[],2025-10-14 18:39:47.619,B1
+cmgqwpjqd002pux8lyxhwj318,pl,uk,stół,стіл,[],2025-10-14 18:39:47.749,A1
+cmgqwpjtu002qux8lhuduzzfy,pl,uk,ból,біль,[],2025-10-14 18:39:47.874,B1
+cmgqwpjx8002rux8l96e89y0g,pl,uk,porażka,поразка,[],2025-10-14 18:39:47.996,B1
+cmgqwpk0s002sux8lqb6u0rrl,pl,uk,znakomity,блискучий,[],2025-10-14 18:39:48.124,B1
+cmgqwpk4f002tux8l61w3pcek,pl,uk,kultura,культура,[],2025-10-14 18:39:48.255,B2
+cmgqwpk80002uux8lc7cuxpyr,pl,uk,plan,план,[],2025-10-14 18:39:48.385,B1
+cmgqwpkbp002vux8lm6j4j4q2,pl,uk,zniewalający,захопливий,[],2025-10-14 18:39:48.518,B1
+cmgqwpkf3002wux8l65xzg7rh,pl,uk,kuchnia,кухня,[],2025-10-14 18:39:48.639,B1
+cmgqwpkir002xux8l741fb1pt,pl,uk,źle,погано,[],2025-10-14 18:39:48.771,B1
+cmgqwpkmb002yux8lkvyfi5vx,pl,uk,chwila,мить,[],2025-10-14 18:39:48.9,B1
+cmgqwpkq5002zux8lqvwki153,pl,uk,ogólny,загальний,[],2025-10-14 18:39:49.038,A2
+cmgqwpktu0030ux8ldc8ra7qx,pl,uk,choroba,хвороба,[],2025-10-14 18:39:49.17,A2
+cmgqwpkxb0031ux8loe07lgtt,pl,uk,kraj,країна,[],2025-10-14 18:39:49.295,B1
+cmgqwpl0x0032ux8l1tu06t3w,pl,uk,apteka,аптека,[],2025-10-14 18:39:49.425,A1
+cmgqwpl5d0033ux8lmzpmyg7d,pl,uk,uczeń,учень,[],2025-10-14 18:39:49.561,B1
+cmgqwpl8y0034ux8lr1oio9uu,pl,uk,mały,малий,[],2025-10-14 18:39:49.714,A1
+cmgqwplcx0035ux8lwokj9a68,pl,uk,projekt,проєкт,[],2025-10-14 18:39:49.857,B1
+cmgqwplgd0036ux8lzb40g7vz,pl,uk,rezerwacja,бронювання,[],2025-10-14 18:39:49.981,C1
+cmgqwpljw0037ux8lnkhfk867,pl,uk,konkluzja,висновок,[],2025-10-14 18:39:50.108,B1
+cmgqwplna0038ux8ls0qiujr5,pl,uk,chmura,хмара,[],2025-10-14 18:39:50.231,B1
+cmgqwplqr0039ux8lfc8hx7vr,pl,uk,poziom,рівень,[],2025-10-14 18:39:50.356,B1
+cmgqwpluh003aux8lf36un13s,pl,uk,wiadomość,повідомлення,[],2025-10-14 18:39:50.489,B1
+cmgqwply0003bux8luyupp7t5,pl,uk,arogancki,зарозумілий,[],2025-10-14 18:39:50.616,C2
+cmgqwpm1q003cux8l65gippro,pl,uk,niezawodny,надійний,[],2025-10-14 18:39:50.75,C1
+cmgqwpm5e003dux8l2400spnl,pl,uk,obserwować,спостерігати,[],2025-10-14 18:39:50.882,B1
+cmgqwpm93003eux8lyoc5jpl2,pl,uk,współpraca,співпраця,[],2025-10-14 18:39:51.015,B1
+cmgqwpmcp003fux8lk7uk0n6s,pl,uk,mężczyzna,чоловік,[],2025-10-14 18:39:51.145,B1
+cmgqwpmga003gux8l31jsh6gk,pl,uk,podejmować,піднімати (тему),[],2025-10-14 18:39:51.275,B1
+cmgqwpmjw003hux8ltvodjx0b,pl,uk,informacja,інформація,[],2025-10-14 18:39:51.404,B1
+cmgqwpmnm003iux8l8vwmro14,pl,uk,kwiat,квітка,[],2025-10-14 18:39:51.539,B1
+cmgqwpmra003jux8larr04wfa,pl,uk,pracowity,працьовитий,[],2025-10-14 18:39:51.67,B1
+cmgqwpmuz003kux8legxlfbsv,pl,uk,bezprecedensowy,безпрецедентний,[],2025-10-14 18:39:51.8,B1
+cmgqwpmyn003lux8ltc4eiv93,pl,uk,jezioro,озеро,[],2025-10-14 18:39:51.935,B1
+cmgqwpn2b003mux8lwho33opr,pl,uk,rzeka,річка,[],2025-10-14 18:39:52.068,B1
+cmgqwpn5t003nux8lpxjmdrep,pl,uk,córka,дочка,[],2025-10-14 18:39:52.193,B1
+cmgqwpn9e003oux8lktitd0sr,pl,uk,dzień dobry,доброго дня,[],2025-10-14 18:39:52.323,B1
+cmgqwpncv003pux8llv6khi3j,pl,uk,strach,страх,[],2025-10-14 18:39:52.448,B1
+cmgqwpngc003qux8l02p9dbrr,pl,uk,teatr,театр,[],2025-10-14 18:39:52.572,B1
+cmgqwpnjy003rux8lq13xj9g7,pl,uk,szczegółowy,детальний,[],2025-10-14 18:39:52.703,B1
+cmgqwpnnn003sux8ltb5zxic7,pl,uk,uczciwy,чесний,[],2025-10-14 18:39:52.835,C2
+cmgqwpnr0003tux8liz2x28pd,pl,uk,zaufanie,довіра,[],2025-10-14 18:39:52.957,B1
+cmgqwpnui003uux8lgi0eiqy0,pl,uk,biuro,офіс,[],2025-10-14 18:39:53.083,B1
+cmgqwpnxx003vux8l4w3rnxsa,pl,uk,granica,кордон,[],2025-10-14 18:39:53.206,B1
+cmgqwpo1b003wux8luiytsmi4,pl,uk,przeciętny,посередній,[],2025-10-14 18:39:53.327,B1
+cmgqwpo4r003xux8liavvppgw,pl,uk,deszcz,дощ,[],2025-10-14 18:39:53.451,B1
+cmgqwpo8b003yux8lzp2dbx9v,pl,uk,kawa,кава,[],2025-10-14 18:39:53.579,A1
+cmgqwpobq003zux8l9y74mdx1,pl,uk,skrupulatny,ретельний,[],2025-10-14 18:39:53.702,B1
+cmgqwpof70040ux8l98ou3vq3,pl,uk,radość,радість,[],2025-10-14 18:39:53.827,B1
+cmgqwpoim0041ux8lr14c85ik,pl,uk,podróż,подорож,[],2025-10-14 18:39:53.95,B1
+cmgqwpom30042ux8lx51wu6cq,pl,uk,zainteresowanie,зацікавленість,[],2025-10-14 18:39:54.076,B1
+cmgqwpopn0043ux8l31mcd07f,pl,uk,ciepły,теплий,[],2025-10-14 18:39:54.203,A1
+cmgqwpotn0044ux8l799asf9d,pl,uk,kolacja,вечеря,[],2025-10-14 18:39:54.348,B1
+cmgqwpox30045ux8lkutu96z9,pl,uk,dowód,доказ,[],2025-10-14 18:39:54.471,C1
+cmgqwpp0j0046ux8lp61ifa4e,pl,uk,zdanie,речення,[],2025-10-14 18:39:54.595,B1
+cmgqwpp450047ux8lckgw9q4l,pl,uk,bezradny,безпорадний,[],2025-10-14 18:39:54.725,B1
+cmgqwpp7i0048ux8l2n7wuzc4,pl,uk,powściągliwy,стриманий,[],2025-10-14 18:39:54.847,B1
+cmgqwppbm0049ux8l4a1rb71r,pl,uk,krzesło,стілець,[],2025-10-14 18:39:54.994,A1
+cmgqwppfb004aux8l9621bb2d,pl,uk,woda,вода,[],2025-10-14 18:39:55.128,A1
+cmgqwppiv004bux8llw0jfk81,pl,uk,drzewo,дерево,[],2025-10-14 18:39:55.256,B1
+cmgqwppme004cux8loe8kc9u7,pl,uk,fałsz,неправда,[],2025-10-14 18:39:55.383,B1
+cmgqwppq5004dux8l69yk1rle,pl,uk,bilet,квиток,[],2025-10-14 18:39:55.517,A1
+cmgqwppu2004eux8l90jxowgk,pl,uk,herbata,чай,[],2025-10-14 18:39:55.659,A1
+cmgqwppxn004fux8lmy26t1ky,pl,uk,noga,нога,[],2025-10-14 18:39:55.787,B1
+cmgqwpq1g004gux8l8899vjrt,pl,uk,tydzień,тиждень,[],2025-10-14 18:39:55.924,A1
+cmgqwpq57004hux8lveo8v3oe,pl,uk,lekarz,лікар,[],2025-10-14 18:39:56.059,A1
+cmgqwpq8v004iux8lzgpo5jw2,pl,uk,klasa,клас,[],2025-10-14 18:39:56.191,B1
+cmgqwpqcf004jux8lm5aau83k,pl,uk,okno,вікно,[],2025-10-14 18:39:56.319,A1
+cmgqwpqg3004kux8l470tt44k,pl,uk,rozsądny,розсудливий,[],2025-10-14 18:39:56.451,C2
+cmgqwpqjw004lux8lltf40eh0,pl,uk,zdezorientowany,розгублений,[],2025-10-14 18:39:56.588,B1
+cmgqwpqnh004mux8ly7ya9sgz,pl,uk,sumienny,сумлінний,[],2025-10-14 18:39:56.717,C1
+cmgqwpqr5004nux8lbuxfoy4m,pl,uk,nieistotny,несуттєвий,[],2025-10-14 18:39:56.849,B1
+cmgqwpqup004oux8ly69v5at2,pl,uk,złość,злість,[],2025-10-14 18:39:56.977,B1
+cmgqwpqy2004pux8lfk1u3r2c,pl,uk,koszula,сорочка,[],2025-10-14 18:39:57.098,B1
+cmgqwpr1m004qux8lq6o3r6oi,pl,uk,siostra,сестра,[],2025-10-14 18:39:57.226,A1
+cmgqwpr5k004rux8l5qoycav5,pl,uk,szczęście,щастя,[],2025-10-14 18:39:57.368,B1
+cmgqwpr9w004sux8ldrgt4uhc,pl,uk,niedościgniony,недосяжний,[],2025-10-14 18:39:57.525,B1
+cmgqwprdo004tux8lg7qctsob,pl,uk,bezpieczny,безпечний,[],2025-10-14 18:39:57.66,C2
+cmgqwprhg004uux8lxbvdkku7,pl,uk,nauczyciel,вчитель,[],2025-10-14 18:39:57.797,B1
+cmgqwprl2004vux8ll7na3jqx,pl,uk,sport,спорт,[],2025-10-14 18:39:57.926,B1
+cmgqwprol004wux8ljvchhkh7,pl,uk,urządzenie,пристрій,[],2025-10-14 18:39:58.053,B1
+cmgqwprs9004xux8l1qlrmjue,pl,uk,wnioskować,робити висновок,[],2025-10-14 18:39:58.185,B1
+cmgqwprw6004yux8l7sgjec4b,pl,uk,łazienka,ванна,[],2025-10-14 18:39:58.326,B1
+cmgqwprzt004zux8lg2im32ku,pl,uk,program,програма,[],2025-10-14 18:39:58.458,B1
+cmgqwps3i0050ux8l7m1cgjq6,pl,uk,pieniądze,гроші,[],2025-10-14 18:39:58.59,A1
+cmgqwps780051ux8li4tx1qir,pl,uk,podejście,підхід,[],2025-10-14 18:39:58.724,B1
+cmgqwpsay0052ux8limhfa4if,pl,uk,ulica,вулиця,[],2025-10-14 18:39:58.858,A1
+cmgqwpsep0053ux8lwh2nhils,pl,uk,wybitny,видатний,[],2025-10-14 18:39:58.994,C2
+cmgqwpsij0054ux8lwhmskk39,pl,uk,duży,великий,[],2025-10-14 18:39:59.131,A1
+cmgqwpsm70055ux8lfe62l35r,pl,uk,handel,торгівля,[],2025-10-14 18:39:59.264,B1
+cmgqwpspz0056ux8l93o2cv3m,pl,uk,mama,мама,[],2025-10-14 18:39:59.399,B1
+cmgqwpstn0057ux8lxwioiinr,pl,uk,niebezpieczny,небезпечний,[],2025-10-14 18:39:59.531,B1
+cmgqwpsx90058ux8ln1w8crfx,pl,uk,firma,фірма,[],2025-10-14 18:39:59.661,B1
+cmgqwpt0x0059ux8ld6e8p2k3,pl,uk,wiatr,вітер,[],2025-10-14 18:39:59.793,B1
+cmgqwpt4s005aux8lro7g4ytj,pl,uk,proszę,будь ласка,[],2025-10-14 18:39:59.932,A1
+cmgqwpt8q005bux8lg3fpkpiv,pl,uk,nauka,наука,[],2025-10-14 18:40:00.075,B2
+cmgqwptc2005cux8lwur3ll4i,pl,uk,może,можливо,[],2025-10-14 18:40:00.194,B1
+cmgqwptfo005dux8lytnd2o99,pl,uk,dwuznaczny,двозначний,[],2025-10-14 18:40:00.324,B1
+cmgqwptj9005eux8lfzanzl3a,pl,uk,miesiąc,місяць,[],2025-10-14 18:40:00.453,A1
+cmgqwptmm005fux8lbaf2i73v,pl,uk,ogród,сад,[],2025-10-14 18:40:00.574,B1
+cmgqwptq3005gux8ln8jt5i3s,pl,uk,śnieg,сніг,[],2025-10-14 18:40:00.699,B1
+cmgqwpttr005hux8lg7y42xm2,pl,uk,sformułować,сформулювати,[],2025-10-14 18:40:00.832,B1
+cmgqwptxk005iux8lw88kzngv,pl,uk,uzasadniać,обґрунтовувати,[],2025-10-14 18:40:00.968,C1
+cmgqwpu17005jux8l02esh53p,pl,uk,miasto,місто,[],2025-10-14 18:40:01.099,A1
+cmgqwpu50005kux8lyac7j8go,pl,uk,zmiana,зміна,[],2025-10-14 18:40:01.237,B1
+cmgqwpu8i005lux8l8s3nig1z,pl,uk,przenikliwy,проникливий,[],2025-10-14 18:40:01.362,C2
+cmgqwpuc6005mux8lokaj9g5k,pl,uk,łóżko,ліжко,[],2025-10-14 18:40:01.494,A1
+cmgqwpufy005nux8l21uiji9h,pl,uk,dziecko,дитина,[],2025-10-14 18:40:01.63,A1
+cmgqwpujq005oux8ljo7gs2hf,pl,uk,cel,мета,[],2025-10-14 18:40:01.766,B2
+cmgqwpunb005pux8lqki8mvwo,pl,uk,stwierdzać,констатувати,[],2025-10-14 18:40:01.895,B1
+cmgqwpuqw005qux8l3pfi3wh1,pl,uk,egzamin,іспит,[],2025-10-14 18:40:02.025,B1
+cmgqwpuur005rux8ls69s52zw,pl,uk,nieuchronny,неминучий,[],2025-10-14 18:40:02.163,B1
+cmgqwpuya005sux8l9xskp7aj,pl,uk,prawdopodobny,ймовірний,[],2025-10-14 18:40:02.29,B1
+cmgqwpv29005tux8lwoh7v2fr,pl,uk,przekonanie,переконання,[],2025-10-14 18:40:02.433,B1
+cmgqwpv6a005uux8l7oown42o,pl,uk,edukacja,освіта,[],2025-10-14 18:40:02.578,B2
+cmgqwpv9u005vux8lt0654k68,pl,uk,życzliwy,доброзичливий,[],2025-10-14 18:40:02.707,B1
+cmgqwpvd7005wux8lbh25rsvw,pl,uk,niebo,небо,[],2025-10-14 18:40:02.827,B1
+cmgqwpvgq005xux8lg4ddgybf,pl,uk,brat,брат,[],2025-10-14 18:40:02.954,A1
+cmgqwpvk6005yux8l80xt1xpn,pl,uk,problem,проблема,[],2025-10-14 18:40:03.079,B1
+cmgqwpvof005zux8l1uwl27a1,pl,uk,rozbieżny,розбіжний,[],2025-10-14 18:40:03.231,B1
+cmgqwpvs30060ux8lcn10y5f8,pl,uk,nieodporny,вразливий,[],2025-10-14 18:40:03.364,B1
+cmgqwpvvq0061ux8ll8ytdqh4,pl,uk,studia,навчання,[],2025-10-14 18:40:03.494,B1
+cmgqwpvzc0062ux8lwus2o2qo,pl,uk,obiad,обід,[],2025-10-14 18:40:03.624,B1
+cmgqwpw2r0063ux8lhq4nz3sf,pl,uk,uprzejmy,ввічливий,[],2025-10-14 18:40:03.747,B1
+cmgqwpw680064ux8lvimudzvg,pl,uk,społeczeństwo,суспільство,[],2025-10-14 18:40:03.872,B1
+cmgqwpw9n0065ux8l0t6nt9ww,pl,uk,leniwiec,ледар,[],2025-10-14 18:40:03.995,B1
+cmgqwpwd80066ux8lrl3mfpk5,pl,uk,dzień,день,[],2025-10-14 18:40:04.124,A1
+cmgqwpwh90067ux8lg7lo4izt,pl,uk,szpital,лікарня,[],2025-10-14 18:40:04.269,A1
+cmgqwpwkq0068ux8lid8ztrf9,pl,uk,interpretować,тлумачити,[],2025-10-14 18:40:04.395,B1
+cmgqwpwoc0069ux8lzpxx7tvl,pl,uk,wnosić,вносити,[],2025-10-14 18:40:04.524,B1
+cmgqwpwsn006aux8lmagimuam,pl,uk,brzydki,некрасивий,[],2025-10-14 18:40:04.654,A1
+cmgqwpww7006bux8lpbin6yzk,pl,uk,nieprzewidywalny,непередбачуваний,[],2025-10-14 18:40:04.807,C2
+cmgqwpwzr006cux8lf0bfl9bj,pl,uk,spójny,зв’язний,[],2025-10-14 18:40:04.936,B1
+cmgqwpx3a006dux8lcwiy8ess,pl,uk,nowy,новий,[],2025-10-14 18:40:05.062,A1
+cmgqwpx6q006eux8lump0owvb,pl,uk,potwierdzać,підтверджувати,[],2025-10-14 18:40:05.186,A2
+cmgqwpxa7006fux8lx97nsk20,pl,uk,trudny,складний,[],2025-10-14 18:40:05.311,C2
+cmgqwpxdo006gux8l54y37uur,pl,uk,paszport,паспорт,[],2025-10-14 18:40:05.436,A2
+cmgqwpxh3006hux8lw09rkv93,pl,uk,uczucie,почуття,[],2025-10-14 18:40:05.56,B1
+cmgqwpxki006iux8ltwnv8yj6,pl,uk,spodnie,штани,[],2025-10-14 18:40:05.682,B1
+cmgqwpxo1006jux8lhb7pljpe,pl,uk,wniosek,висновок,[],2025-10-14 18:40:05.81,C1
+cmgqwpxre006kux8lge7gkffa,pl,uk,serce,серце,[],2025-10-14 18:40:05.93,B1
+cmgqwpxut006lux8lbya5f5vp,pl,uk,leczenie,лікування,[],2025-10-14 18:40:06.054,B1
+cmgqwpxy6006mux8l6xvuzglu,pl,uk,nie,ні,[],2025-10-14 18:40:06.175,A1
+cmgqwpy23006nux8ljvoeh8cw,pl,uk,przerażający,жахливий,[],2025-10-14 18:40:06.315,B1
+cmgqwpy5j006oux8lhb8d3wjo,pl,uk,tymczasowy,тимчасовий,[],2025-10-14 18:40:06.44,A2
+cmgqwpy99006pux8l3n0jkwjv,pl,uk,artysta,артист,[],2025-10-14 18:40:06.572,B1
+cmgqwpycr006qux8llpnmmp4u,pl,uk,plaża,пляж,[],2025-10-14 18:40:06.699,B1
+cmgqwpyg8006rux8lyeuqika4,pl,uk,przepraszam,вибачте,[],2025-10-14 18:40:06.824,B1
+cmgqwpyjr006sux8lm3u8adhi,pl,uk,wymagać,вимагати,[],2025-10-14 18:40:06.952,B2
+cmgqwpyna006tux8lkgf7s3zb,pl,uk,noc,ніч,[],2025-10-14 18:40:07.078,B1
+cmgqwpyqq006uux8lb1garjmi,pl,uk,przyjaźń,дружба,[],2025-10-14 18:40:07.202,B1
+cmgqwpyu6006vux8l5pdmeido,pl,uk,piękny,гарний,[],2025-10-14 18:40:07.326,B1
+cmgqwpyxj006wux8lwxbije7k,pl,uk,jednoznaczny,однозначний,[],2025-10-14 18:40:07.448,B1
+cmgqwpz13006xux8l39tlmqzu,pl,uk,pies,пес,[],2025-10-14 18:40:07.575,A1
+cmgqwpz4i006yux8lhk0ecamk,pl,uk,rozmowa,розмова,[],2025-10-14 18:40:07.699,B1
+cmgqwpz82006zux8lk38klxa9,pl,uk,istotny,суттєвий,[],2025-10-14 18:40:07.826,C2
+cmgqwpzbu0070ux8lrk20v8ra,pl,uk,wnikliwy,глибокий,[],2025-10-14 18:40:07.963,B1
+cmgqwpzfc0071ux8l03a8hljz,pl,uk,analizować,аналізувати,[],2025-10-14 18:40:08.089,B2
+cmgqwpziw0072ux8lpzfog8ul,pl,uk,wolność,свобода,[],2025-10-14 18:40:08.217,B2
+cmgqwpzmi0073ux8l6jj98qzx,pl,uk,zaprzeczać,заперечувати,[],2025-10-14 18:40:08.346,B1
+cmgqwpzqd0074ux8lrc5h0jbi,pl,uk,hipoteza,гіпотеза,[],2025-10-14 18:40:08.485,B1
+cmgqwpzu30075ux8l9fe3m31b,pl,uk,osiągnięcie,досягнення,[],2025-10-14 18:40:08.619,B2
+cmgqwpzxt0076ux8lk5rnz97n,pl,uk,zaskakujący,несподіваний,[],2025-10-14 18:40:08.754,B1
+cmgqwq01n0077ux8ldnehe4uw,pl,uk,drogi,дорогий,[],2025-10-14 18:40:08.891,A1
+cmgqwq05j0078ux8lxu5fxj9m,pl,uk,doświadczenie,досвід,[],2025-10-14 18:40:09.031,B2
+cmgqwq09d0079ux8l6moolxqi,pl,uk,gazeta,газета,[],2025-10-14 18:40:09.169,B1
+cmgqwq0db007aux8l8m8zzqiw,pl,uk,ambitny,амбіційний,[],2025-10-14 18:40:09.311,B1
+cmgqwq0h5007bux8lq011mu0k,pl,uk,rozpoznawalność,впізнаваність,[],2025-10-14 18:40:09.448,B1
+cmgqwq0kq007cux8lb0s9ywll,pl,uk,przewidywać,передбачати,[],2025-10-14 18:40:09.578,B2
+cmgqwq0oe007dux8lhb6yj78q,pl,uk,oceniać,оцінювати,[],2025-10-14 18:40:09.71,B1
+cmgqwq0s8007eux8l5o90aq9l,pl,uk,rok,рік,[],2025-10-14 18:40:09.848,A1
+cmgqwq0vt007fux8lqp5l0g4r,pl,uk,pogoda,погода,[],2025-10-14 18:40:09.977,B1
+cmgqwq0zb007gux8lbg85dhb5,pl,uk,analiza,аналіз,[],2025-10-14 18:40:10.104,B1
+cmgqwq131007hux8ljuhws1e5,pl,uk,niewiarygodny,неймовірний,[],2025-10-14 18:40:10.237,B1
+cmgqwq170007iux8lwjgjry0m,pl,uk,uznać,визнати,[],2025-10-14 18:40:10.38,B1
+cmgqwq1at007jux8ll2smsjrb,pl,uk,nieuchronność,неминучість,[],2025-10-14 18:40:10.517,B1
+cmgqwq1em007kux8la2ytnvla,pl,uk,samochód,автомобіль,[],2025-10-14 18:40:10.655,A1
+cmgqwq1ib007lux8limkikldo,pl,uk,człowiek,людина,[],2025-10-14 18:40:10.787,B1
+cmgqwq1lr007mux8lx5pqgqw3,pl,uk,jedzenie,їжа,[],2025-10-14 18:40:10.911,A1
+cmgqwq1pg007nux8l4a45vgrx,pl,uk,powszechny,поширений,[],2025-10-14 18:40:11.044,C2
+cmgqwq1t5007oux8lj2v26yfr,pl,uk,książka,книга,[],2025-10-14 18:40:11.177,B1
+cmgqwq1wu007pux8lvqnceqov,pl,uk,drzwi,двері,[],2025-10-14 18:40:11.311,A1
+cmgqwq20l007qux8lxxuttc79,pl,uk,perspektywa,перспектива,[],2025-10-14 18:40:11.445,B1
+cmgqwq24d007rux8luj3u2oko,pl,uk,decyzja,рішення,[],2025-10-14 18:40:11.581,B1
+cmgqwq282007sux8lijop2ejn,pl,uk,usta,уста,[],2025-10-14 18:40:11.714,B1
+cmgqwq2bx007tux8l08qeb38q,pl,uk,wrażliwy,чутливий,[],2025-10-14 18:40:11.853,C2
+cmgqwq2fm007uux8l11s3t51n,pl,uk,złożony,складний,[],2025-10-14 18:40:11.987,C2
+cmgqwq2ji007vux8ldfm5fsf6,pl,uk,czas,час,[],2025-10-14 18:40:12.127,A1
+cmgqwq2n4007wux8ljkjaadbc,pl,uk,gospodarka,економіка,[],2025-10-14 18:40:12.256,B2
+cmgqwq2qz007xux8l3vxgvpgx,pl,uk,jabłko,яблуко,[],2025-10-14 18:40:12.395,B1
+cmgqwq2up007yux8lmhwncqx9,pl,uk,zespół,команда,[],2025-10-14 18:40:12.529,B1
+cmgqwq2yg007zux8lda92j8jn,pl,uk,dobrze,добре,[],2025-10-14 18:40:12.664,B1
+cmgqwq31y0080ux8lcysus21t,pl,uk,las,ліс,[],2025-10-14 18:40:12.79,B1
+cmgqwq35f0081ux8lmkwkaol8,pl,uk,lekcja,урок,[],2025-10-14 18:40:12.916,B1
+cmgqwq38y0082ux8lqhacakyz,pl,uk,początek,початок,[],2025-10-14 18:40:13.043,B1
+cmgqwq3cm0083ux8ldb2s1hok,pl,uk,piasek,пісок,[],2025-10-14 18:40:13.174,B1
+cmgqwq3g40084ux8lz3ala4u5,pl,uk,rodzina,родина,[],2025-10-14 18:40:13.3,A1
+cmgqwq3jn0085ux8li1rzbfec,pl,uk,wolny,повільний,[],2025-10-14 18:40:13.427,B1
+cmgs4y4we0000ux4vgox9ecsa,en,uk,hello,привіт,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf0001ux4vgqxnih1g,en,uk,goodbye,до побачення,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf0002ux4vngroleot,en,uk,yes,так,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf0003ux4vj5vwkaql,en,uk,no,ні,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf0004ux4vx26hl7sh,en,uk,please,будь ласка,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf0005ux4vhhyssflc,en,uk,thank you,дякую,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf0006ux4veqdxakvh,en,uk,sorry,вибачте,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf0007ux4vfh6lj8dh,en,uk,house,будинок,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf0008ux4vhoyc3ius,en,uk,bathroom,ванна кімната,[],2025-10-15 15:18:11.534,A2
+cmgs4y4wf0009ux4v6blzplr3,en,uk,train,поїзд,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000aux4v84ossofv,en,uk,bike,велосипед,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000bux4vdfzzk0yg,en,uk,teacher,вчитель,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000cux4vyvifu0ur,en,uk,student,учень,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000dux4vfmhixob5,en,uk,bag,сумка,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000fux4vvoxzylcg,en,uk,dog,собака,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000gux4vmg2vwga1,en,uk,cat,кіт,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000hux4vhvre14j4,en,uk,bird,птах,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000jux4vue75lxo2,en,uk,sugar,цукор,[],2025-10-15 15:18:11.534,A1
+cmgs4y4wf000kux4vsdmppg6b,en,uk,salt,сіль,[],2025-10-15 15:18:11.534,A1
+cmgs693yl0000uxl97vvsobrj,en,uk,angry,злий,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0001uxl9v8dmshd1,en,uk,apple pie,яблучний пиріг,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0002uxl9uewigflt,en,uk,art gallery,картинна галерея,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0003uxl9oxzxjbef,en,uk,bank account,банківський рахунок,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0004uxl9ugymdunt,en,uk,battery,батарея,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0005uxl9vlqli0ba,en,uk,beginning,початок,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0006uxl91x9zs24b,en,uk,bill,рахунок,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0007uxl9jqtm4gy6,en,uk,blanket,ковдра,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0008uxl97wg7qjn6,en,uk,boring,нудний,[],2025-10-15 15:54:43.149,A2
+cmgs693ym0009uxl9uk3tkqc9,en,uk,bright,яскравий,[],2025-10-15 15:54:43.149,A2
+cmgs693ym000auxl9ase51m8n,en,uk,bring,приносити,[],2025-10-15 15:54:43.149,A2
+cmgs693ym000buxl94j7pryjl,en,uk,brush,щітка,[],2025-10-15 15:54:43.149,A2
+cmgs693ym000cuxl9cftjg9nz,en,uk,building,будівля,[],2025-10-15 15:54:43.149,A2
+cmgs6kwrq0000uxqwv9f0b5m9,en,uk,bus stop,зупинка автобуса,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0001uxqwcs0w6s4j,en,uk,camera,фотоапарат,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0002uxqwmeclobyz,en,uk,camping,кемпінг,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0003uxqwbfn22yr1,en,uk,capital,столиця,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0004uxqwrsaue7zt,en,uk,carpet,килим,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0005uxqw4at84gxw,en,uk,carry,нести,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0006uxqw9qptsv9u,en,uk,celebrate,святкувати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0007uxqwm022wafr,en,uk,change,змінювати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0008uxqw81i4bezu,en,uk,cheap,дешевий,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0009uxqwo5bvij2n,en,uk,cinema,кінотеатр,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000auxqwa4wo4u8a,en,uk,climb,лізти,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000buxqwtbixcga2,en,uk,clothes,одяг,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000cuxqwcejuc8nj,en,uk,cloudy,хмарний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000duxqwxa919tjw,en,uk,coast,узбережжя,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000euxqwvh0i6vhw,en,uk,coffee shop,кавʼярня,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000fuxqwcqwfdhkj,en,uk,comfortable,зручний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000guxqw633j1k6b,en,uk,company,компанія,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000huxqwv5ecqb74,en,uk,concert,концерт,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000iuxqwodashr3z,en,uk,cook (verb),готувати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000juxqwzd9uxl2t,en,uk,corner,ріг,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000kuxqwvsbatau9,en,uk,corridor,коридор,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000luxqwpnrunhdr,en,uk,countryside,сільська місцевість,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000muxqw5huajl82,en,uk,cousin,двоюрідний брат/сестра,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000nuxqwfd198329,en,uk,cover,накривати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000ouxqwcktcj77y,en,uk,cream,вершки,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000puxqw51gvhca2,en,uk,credit card,кредитна картка,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000quxqwgf0e2zri,en,uk,culture,культура,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000ruxqwoq6btvu6,en,uk,currency,валюта,[],2025-10-15 16:03:53.702,C1
+cmgs6kwrq000suxqwi2advcl1,en,uk,curtain,штора,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000tuxqwchvlr95z,en,uk,customer,клієнт,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000uuxqw0cmubp35,en,uk,daily,щоденний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000vuxqw653gkrk1,en,uk,dangerous,небезпечний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000wuxqwbuvdhtyc,en,uk,dear,дорогий,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000xuxqwmqpel55z,en,uk,decide,вирішувати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000yuxqwtmt12hml,en,uk,delicious,смачний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq000zuxqw4ku0wxd3,en,uk,department store,універсам,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0010uxqwyv3qxd42,en,uk,dictionary,словник,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0011uxqwhx2l1jxg,en,uk,different,різний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0012uxqw5gd0xre8,en,uk,dining room,їдальня,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0013uxqw0q3598az,en,uk,dinner,вечеря,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0014uxqwwz7rlds4,en,uk,direction,напрямок,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0015uxqw6ud7n2mk,en,uk,discount,знижка,[],2025-10-15 16:03:53.702,B2
+cmgs6kwrq0016uxqwy1d3av09,en,uk,dishwasher,посудомийна машина,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0017uxqwv3mayfz7,en,uk,doctor,лікар,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0018uxqwhy61pdgm,en,uk,double room,двомісний номер,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq0019uxqwk1nvao9b,en,uk,downstairs,внизу,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq001auxqwgb5be7kx,en,uk,dream,мрія,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq001buxqwvu9lz28t,en,uk,dryer,сушарка,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrq001cuxqwy87wxoum,en,uk,earlier,раніше,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001duxqwxyvb4f1v,en,uk,east,схід,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001euxqwy4y3a1rl,en,uk,easily,легко,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001fuxqweh1dva99,en,uk,electricity,електрика,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001guxqwu01t5eqt,en,uk,elevator,ліфт,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001huxqwomdr80ky,en,uk,emergency,надзвичайна ситуація,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001iuxqwog60kplf,en,uk,enough,достатньо,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001juxqwcmoxo6ux,en,uk,entrance,вхід,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001kuxqwhso4eksa,en,uk,environment,довкілля,[],2025-10-15 16:03:53.702,B2
+cmgs6kwrr001luxqwlkeyig86,en,uk,everyday,щоденний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001muxqwlyt0ueic,en,uk,excellent,відмінний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001nuxqw2dh1xzbk,en,uk,explain,пояснювати,[],2025-10-15 16:03:53.702,B2
+cmgs6kwrr001ouxqwl47qa9n3,en,uk,factory,фабрика,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001puxqwikj7h600,en,uk,fail (exam),провалити,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001quxqwt87i15ru,en,uk,fall asleep,заснути,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001ruxqw3mps1by0,en,uk,fashion,мода,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001suxqw6aklakhk,en,uk,fasten seatbelt,пристібнути ремінь,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001tuxqw0tvxlfd2,en,uk,favourite,улюблений,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001uuxqwbclt2mbj,en,uk,feel better,почуватися краще,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001vuxqwf934w80a,en,uk,festival,фестиваль,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001wuxqwiaocjmls,en,uk,finally,нарешті,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001xuxqw1v9pq2pz,en,uk,first aid,перша допомога,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001yuxqwzlj0kwlz,en,uk,fishing,риболовля,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr001zuxqwacbqb8z1,en,uk,flood,повінь,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0020uxqwcttl506q,en,uk,flower shop,квітковий магазин,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0021uxqw5r2veqq3,en,uk,follow,стежити/дотримуватися,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0022uxqwub3sp2k6,en,uk,foreign,іноземний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0023uxqwajeenirq,en,uk,forest,ліс,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0024uxqwam0687rt,en,uk,free time,вільний час,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0025uxqw3rek8i1z,en,uk,fresh,свіжий,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0026uxqwascvme3h,en,uk,fridge,холодильник,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0027uxqw4csig4u0,en,uk,front door,парадні двері,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0028uxqwxozfbx3o,en,uk,furniture,меблі,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0029uxqwn7gmdmu0,en,uk,gallery,галерея,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002auxqwu9g9nadq,en,uk,garage,гараж,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002buxqwcsgexylh,en,uk,get dressed,одягатися,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002cuxqw765p6ehk,en,uk,gift,подарунок,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002duxqwhj2sugw9,en,uk,gloves,рукавички,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002euxqwz6bm8l2w,en,uk,grass,трава,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002fuxqwlyu97v73,en,uk,grocery store,продуктовий магазин,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002guxqwx23xqj67,en,uk,guest,гість,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002huxqwqf0v7zjv,en,uk,half price,півціни,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002iuxqwpyrezqy2,en,uk,handbag,сумочка,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002juxqwzc1lbq38,en,uk,happen,траплятися,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002kuxqwx3oo606q,en,uk,hardworking,працьовитий,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002luxqwwvvqmvfg,en,uk,health,здоровʼя,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002muxqwfjsleera,en,uk,heater,обігрівач,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002nuxqwxyoigf0e,en,uk,heavy,важкий,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002ouxqwdydxyphq,en,uk,helpful,корисний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002puxqw7p0t2cma,en,uk,hire (rent),орендувати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002quxqw08z198z3,en,uk,history,історія,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002ruxqwz63bnubu,en,uk,holiday,свято/відпустка,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002suxqwcm2a0h3j,en,uk,homework,домашнє завдання,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002tuxqwh55ychd5,en,uk,hope,сподіватися,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002uuxqwngse5fqy,en,uk,hotel reservation,бронювання готелю,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002vuxqw0n68a16z,en,uk,houseplant,кімнатна рослина,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002wuxqw3n2rq5xz,en,uk,how often,як часто,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002xuxqwmqj9ssmq,en,uk,however,однак,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002yuxqw2s1xiyib,en,uk,hungry,голодний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr002zuxqw7vy2f8it,en,uk,ice cream,морозиво,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0030uxqwm8g9um1e,en,uk,improve,покращувати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0031uxqw0o6vduc0,en,uk,include,включати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0032uxqwwjv51njj,en,uk,indoors,у приміщенні,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0033uxqwjize55by,en,uk,information desk,довідка,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0034uxqw8dsfhstp,en,uk,injury,травма,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0035uxqwk7f6xw8n,en,uk,ink,чорнило,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0036uxqwue6kro30,en,uk,instruction,інструкція,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0037uxqwjg6dd44v,en,uk,interest,інтерес,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0038uxqws8xgcvis,en,uk,international,міжнародний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0039uxqw046jbvwl,en,uk,interview,співбесіда/інтервʼю,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003auxqwmliytnvc,en,uk,introduce,представляти,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003buxqwkj2nj7um,en,uk,island,острів,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003cuxqwko5pmf3l,en,uk,jam,варення,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003duxqwlejknefz,en,uk,jewellery,ювелірні вироби,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003euxqw0o4ufjhc,en,uk,join,приєднуватися,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003fuxqw2f9w17wf,en,uk,journey,подорож,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003guxqwd2ko4dd9,en,uk,judge (verb),судити,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003huxqw62w5dbzg,en,uk,juice,сік,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003iuxqwpdpnaqk0,en,uk,kettle,чайник,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003juxqw4b43b37w,en,uk,keyboard,клавіатура,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003kuxqwob6bsl4j,en,uk,kilometre,кілометр,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003luxqwmhl020ac,en,uk,kitchen sink,кухонна мийка,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003muxqwi8edepr0,en,uk,knife,ніж,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003nuxqweqmi9k7d,en,uk,lake,озеро,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003ouxqwawf4e6pw,en,uk,laundry,прання,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003puxqwj8agjg7y,en,uk,lawyer,юрист,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003quxqwar3eh4yu,en,uk,leaf,листок,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003ruxqw7qasnre2,en,uk,left (direction),ліворуч,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003suxqw59gopmee,en,uk,lemonade,лимонад,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003tuxqwh0rfhab8,en,uk,lend,позичати (комусь),[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003uuxqwm2ycklk1,en,uk,library card,читацький квиток,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003vuxqwvy7y9o3y,en,uk,lift (give a lift),підвезти,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003wuxqwfabed4aw,en,uk,light (weight),легкий,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003xuxqwyfyk79t3,en,uk,local,місцевий,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr003yuxqwt8ke281m,en,uk,lonely,самотній,[],2025-10-15 16:03:53.702,C2
+cmgs6kwrr003zuxqw6ukirifv,en,uk,lose weight,схуднути,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0040uxqweh0beiia,en,uk,luggage,багаж,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0041uxqww17uhby1,en,uk,lunch break,обідня перерва,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0042uxqw9j8qyxau,en,uk,mail,пошта,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0043uxqwtqul0xgk,en,uk,main course,основна страва,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0044uxqwnzpreosr,en,uk,manager,менеджер,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0045uxqw8twv7uoy,en,uk,married,одружений/заміжня,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0046uxqwzqfa7p8a,en,uk,medicine,ліки,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0047uxqwt5udvdqs,en,uk,memory,памʼять,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0048uxqw0xcfp7qw,en,uk,message,повідомлення,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr0049uxqw58nofe1h,en,uk,midnight,північ,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004auxqwb31f94iz,en,uk,mirror,дзеркало,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004buxqw2gfrvrxv,en,uk,modern,сучасний,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004cuxqwdy88fkpv,en,uk,monthly,щомісячно,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004duxqw7dn8q8uo,en,uk,mosquito,комар,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004euxqwecydirlw,en,uk,mountain,гора,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004fuxqwu0hizuzq,en,uk,museum,музей,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004guxqw4ucxwcvu,en,uk,nearby,поблизу,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004huxqwybf1woht,en,uk,neighbourhood,район (де живеш),[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004iuxqwwrkblqtr,en,uk,network,мережа,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004juxqw8pl1ek3j,en,uk,newsagent,кіоск преси,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004kuxqwnfuswz0e,en,uk,noisy,галасливий,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004luxqwyle6sq5r,en,uk,north,північ,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004muxqw7valroii,en,uk,note,нотатка,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004nuxqww8ikc52p,en,uk,oil,олія,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004ouxqwynsrmjtj,en,uk,online order,онлайн‑замовлення,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004puxqw1edfa7ba,en,uk,outdoors,на вулиці,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004quxqwg7om97z3,en,uk,oven,духовка,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004ruxqwinh9rbji,en,uk,pack,пакувати,[],2025-10-15 16:03:53.702,A2
+cmgs6kwrr004suxqw8wo83usi,en,uk,painkiller,знеболювальне,[],2025-10-15 16:03:53.702,A2
+cmgs6uix60000uxum8y35max5,en,uk,accommodation,житло,[],2025-10-15 16:11:22.314,B1
+cmgs6uix60001uxumrupeqg5v,en,uk,achievement,досягнення,[],2025-10-15 16:11:22.314,B1
+cmgs6uix60002uxumfh3ccig3,en,uk,adjust,налаштовувати/пристосовуватися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix60003uxumpzf0zpbv,en,uk,adult,дорослий,[],2025-10-15 16:11:22.314,B1
+cmgs6uix60004uxumtnq4p3ek,en,uk,advice,порада,[],2025-10-15 16:11:22.314,B1
+cmgs6uix60005uxummtjr6iuu,en,uk,afford,дозволити собі (фінансово),[],2025-10-15 16:11:22.314,B1
+cmgs6uix60006uxum5j82r195,en,uk,agreement,угода/погодження,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70007uxum6fhvpagm,en,uk,almost,майже,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70008uxumbz6ah5kx,en,uk,ambulance,швидка допомога,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70009uxum6ftbva78,en,uk,announcement,оголошення,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000auxumo9j1x5r7,en,uk,apology,вибачення,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000buxum83pvysn8,en,uk,apply for,подавати заявку на,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000cuxumpfhoip2p,en,uk,appointment,зустріч/запис,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000duxumjhwos8bl,en,uk,argue,сваритися/доводити,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000euxum7k6yx337,en,uk,arrangement,домовленість,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000fuxumnpj61ic1,en,uk,attend,відвідувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000guxum5cd13n6h,en,uk,attention,увага,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000huxumr1ke9iy9,en,uk,available,доступний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000iuxum5854lcfj,en,uk,average,середній,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000juxummjbcl5d7,en,uk,avoid,уникати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000kuxumo88hmi3s,en,uk,balance,баланс/урівноважувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000luxum1wxwzbxs,en,uk,behaviour,поведінка,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000muxum1izjnxnd,en,uk,benefit,користь/вигода,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000nuxum08ma1aop,en,uk,"bill (phone, gas)",рахунок,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000ouxum66yhw21q,en,uk,borrow,позичати (в когось),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000puxumc775z2xo,en,uk,breathe,дихати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000quxum9krfny1k,en,uk,cancel,скасовувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000ruxum7ch6u390,en,uk,careful,обережний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000suxumsyaqg2s0,en,uk,carry on,продовжувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000tuxumumg56c2o,en,uk,case (situation),випадок/ситуація,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000uuxumu0kd4opu,en,uk,cause (verb),спричиняти,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000vuxumncjtvmgp,en,uk,celebration,святкування,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000wuxum0tal3v63,en,uk,certain,певний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000xuxumi684ve74,en,uk,challenge,виклик/складність,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000yuxum5zeoxkoa,en,uk,charge (for),брати плату (за),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7000zuxume9j62fs4,en,uk,check-in,реєстрація (в готелі/аеропорту),[],2025-10-15 16:11:22.314,B1
+cmgs6uix70010uxumw1uyx4k1,en,uk,colleague,колега,[],2025-10-15 16:11:22.314,C1
+cmgs6uix70011uxumziyzshvy,en,uk,comfortable with,комфортно з,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70012uxumk3kk2fsi,en,uk,communicate,спілкуватися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70013uxum2qxedl3q,en,uk,community,спільнота,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70014uxumsxoxa8wv,en,uk,compare,порівнювати,[],2025-10-15 16:11:22.314,B2
+cmgs6uix70015uxumbyff5d6o,en,uk,complain,скаржитися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70016uxumygkgu9dp,en,uk,complete (verb),завершувати/заповнювати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70017uxumw4yw3u5s,en,uk,concentrate,зосереджуватися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70018uxum0rz78uxw,en,uk,confirm,підтверджувати,[],2025-10-15 16:11:22.314,B2
+cmgs6uix70019uxumdk69tn1t,en,uk,congratulations,вітання,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001auxumm4dy076d,en,uk,connect to,під’єднувати до,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001buxumfu9tb81w,en,uk,consider,вважати/розглядати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001cuxumnnfuzpa9,en,uk,contact,контакт/зв’язатися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001duxum7snk3wrf,en,uk,convenient,зручний,[],2025-10-15 16:11:22.314,B2
+cmgs6uix7001euxumfw4k6k3i,en,uk,conversation,розмова,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001fuxumyfjnhhrq,en,uk,cooking course,кухарський курс,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001guxumt1mchg8k,en,uk,copy (verb),копіювати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001huxumpqgjf24r,en,uk,correct (adj),правильний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001iuxumm4omay8g,en,uk,cost of living,вартість життя,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001juxumfre2di9w,en,uk,cough,кашляти,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001kuxumjax7chh8,en,uk,council,рада (міська тощо),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001luxumy2ad8g0z,en,uk,courage,сміливість,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001muxumse7fprbm,en,uk,cover (topic),охоплювати (тему),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001nuxumcrufvcar,en,uk,create,створювати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001ouxumiknudzls,en,uk,crowded,переповнений,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001puxum1f5psux2,en,uk,culture shock,культурний шок,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001quxumpeib9hpt,en,uk,customer service,служба підтримки,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001ruxumfi6v14ec,en,uk,deadline,кінцевий термін,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001suxummrrl9ixd,en,uk,deal with,мати справу з,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001tuxum3aktf20i,en,uk,decision,рішення,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001uuxumh7kft3zs,en,uk,decrease,зменшувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001vuxum3b8607f7,en,uk,deliver,доставляти,[],2025-10-15 16:11:22.314,B2
+cmgs6uix7001wuxume43kakqc,en,uk,delivery,доставка,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001xuxumwwi250xp,en,uk,demand (noun),попит/вимога,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001yuxumsar208kw,en,uk,depend on,залежати від,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7001zuxumhvqxy7ev,en,uk,describe,описувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70020uxum2ckd62rh,en,uk,despite,попри,[],2025-10-15 16:11:22.314,B2
+cmgs6uix70021uxum8stg60cl,en,uk,develop,розвивати,[],2025-10-15 16:11:22.314,B2
+cmgs6uix70022uxumk1y4vkpj,en,uk,development,розвиток,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70023uxum9i8hk7bu,en,uk,difference,різниця,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70024uxumrl84vanw,en,uk,difficulties,труднощі,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70025uxumafyp8cfs,en,uk,directly,безпосередньо,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70026uxum1uet2iy5,en,uk,discount code,код знижки,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70027uxump1eu04tx,en,uk,discuss,обговорювати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70028uxuml7nranpt,en,uk,district,район,[],2025-10-15 16:11:22.314,B2
+cmgs6uix70029uxumkgv8cqib,en,uk,donate,пожертвувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002auxumib0kijaq,en,uk,double-check,перепровіряти,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002buxum2eamemh9,en,uk,doubt,сумнів,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002cuxumw4zunvng,en,uk,download,завантажити,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002duxum9d6izfza,en,uk,dressing room,роздягальня,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002euxumte53nubt,en,uk,earplugs,беруші,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002fuxumiqogf7yv,en,uk,earn,заробляти,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002guxumwnxkkj9h,en,uk,education,освіта,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002huxumpjr54zwf,en,uk,efficient,ефективний,[],2025-10-15 16:11:22.314,B2
+cmgs6uix7002iuxumtccq23yf,en,uk,employ,наймати,[],2025-10-15 16:11:22.314,B2
+cmgs6uix7002juxumvuyvkiwx,en,uk,employee,працівник,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002kuxumw1dspkct,en,uk,employer,роботодавець,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002luxumkngvdunp,en,uk,encourage,заохочувати,[],2025-10-15 16:11:22.314,B2
+cmgs6uix7002muxum5gfennag,en,uk,energy bill,рахунок за енергію,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002nuxumcdy8sny1,en,uk,enjoyable,приємний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002ouxumbxixyhr1,en,uk,environmentally friendly,екологічний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002puxuminn9djz3,en,uk,essay,твір/есе,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002quxummtu2c7gt,en,uk,eventually,зрештою,[],2025-10-15 16:11:22.314,C1
+cmgs6uix7002ruxump739zv17,en,uk,exact,точний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002suxumflpu06kp,en,uk,exchange rate,обмінний курс,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002tuxumkzpkf5sa,en,uk,experience (noun),досвід,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002uuxumm3sscsux,en,uk,experienced,досвідчений,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002vuxum9kb3w6s0,en,uk,explain clearly,пояснити чітко,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002wuxumthihi69l,en,uk,explore,досліджувати,[],2025-10-15 16:11:22.314,B2
+cmgs6uix7002xuxumi1k9qirx,en,uk,extend (a booking),продовжити (бронювання),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002yuxumoc12xs7x,en,uk,face (a problem),зіткнутися (з проблемою),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7002zuxumcz8n1gpv,en,uk,fail to,не вдатися/не змогти,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70030uxuml8ffzusm,en,uk,fair,справедливий,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70031uxum9wro26iv,en,uk,familiar with,знайомий з,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70032uxum6749zkt8,en,uk,fare (bus/train),проїзд/вартість квитка,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70033uxumj6mfygqc,en,uk,fault,помилка/провина,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70034uxumq46s8lzb,en,uk,fever,висока температура,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70035uxumnt3jl968,en,uk,figure out,з’ясувати/зрозуміти,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70036uxumubdd42pl,en,uk,fit (verb),підходити за розміром,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70037uxumyiuxp38o,en,uk,flatmate,сусід по квартирі,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70038uxumzgnpg3i8,en,uk,flu,грип,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70039uxumzwdp550q,en,uk,focus on,зосереджуватися на,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003auxumj5smvl33,en,uk,fold,складати (речі),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003buxumgkkozifa,en,uk,following (adj),наступний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003cuxumovtt51fl,en,uk,for instance,наприклад,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003duxumd1yx75vn,en,uk,forecast,прогноз,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003euxumaykujuy1,en,uk,forgive,пробачати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003fuxumsknyr959,en,uk,fortunately,на щастя,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003guxumxvs5emcn,en,uk,frustrated,роздратований/засмучений,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003huxum0izqozhz,en,uk,furniture assembly,збірка меблів,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003iuxum5jxrb4fa,en,uk,further information,додаткова інформація,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003juxumpbx3md6r,en,uk,fusion cuisine,фʼюжн-кухня,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003kuxumz7jq6uiy,en,uk,gain weight,набирати вагу,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003luxumovyfopgz,en,uk,garage sale,розпродаж у дворі,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003muxum94co2c66,en,uk,get used to,звикати до,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003nuxumk9jdey5a,en,uk,give up,здаватися/кинути,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003ouxumwc68oa8t,en,uk,goods,товари,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003puxumo2g245dk,en,uk,government,уряд,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003quxumlj96vyek,en,uk,graduate,випускатися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003ruxumgbog72nj,en,uk,handle (verb),опрацьовувати/даватись раду,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003suxum5y0i5mdj,en,uk,hardly ever,майже ніколи,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003tuxum3nut7pug,en,uk,healthcare,медична допомога,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003uuxumf0n9ggc6,en,uk,heatwave,спека/хвиля тепла,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003vuxuml53vgbdk,en,uk,helmet,шолом,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003wuxumigjeflhx,en,uk,hesitate,вагатися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003xuxums6co9vpb,en,uk,hire (employee),наймати (працівника),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003yuxumgj8pj3f2,en,uk,household chores,домашні обов’язки,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7003zuxumen7kvy7i,en,uk,household waste,побутові відходи,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70040uxumti23tdhl,en,uk,how much does it cost,скільки це коштує,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70041uxumghu44a89,en,uk,identity,особистість/ідентичність,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70042uxum01vkehox,en,uk,ignore,ігнорувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70043uxumhpu1prsb,en,uk,immediately,негайно,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70044uxumxxhh2o8d,en,uk,improve skills,покращувати навички,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70045uxumguj8l4t6,en,uk,in advance,заздалегідь,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70046uxumxubhn27b,en,uk,in case of,у разі,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70047uxumde3v7dik,en,uk,in charge of,відповідальний за,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70048uxumd503v80o,en,uk,in common,спільного,[],2025-10-15 16:11:22.314,B1
+cmgs6uix70049uxumfcyzquz8,en,uk,increase,збільшувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004auxum6ld5ptyv,en,uk,independent,незалежний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004buxum8rkoqb9u,en,uk,influence (verb),впливати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004cuxum7emctw08,en,uk,inform,повідомляти,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004duxumj4xrajno,en,uk,ingredients,інгредієнти,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004euxum379lfhu6,en,uk,injured,поранений/травмований,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004fuxum7x844uqg,en,uk,insurance,страхування,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004guxum6gubzb9q,en,uk,introduce yourself,представитися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004huxumx2jchkrn,en,uk,invoice,рахунок-фактура,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004iuxum648bqjgj,en,uk,issue (problem),питання/проблема,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004juxum7pmhko4z,en,uk,jeans,джинси,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004kuxumjutawf6k,en,uk,keep in touch,залишатися на зв’язку,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004luxumur04bhs2,en,uk,knowledge,знання,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004muxumhdv8fper,en,uk,label,етикетка,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004nuxumqh3wm0d1,en,uk,lack of,нестача,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004ouxum9nc4d81w,en,uk,laundry service,послуга прання,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004puxumzssva479,en,uk,lead to,призводити до,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004quxumef2mrvzf,en,uk,lease,оренда (договір),[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004ruxumrn2yxyuk,en,uk,leisure time,дозвілля,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004suxumn2go1yn0,en,uk,liable for,відповідальний за,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004tuxumr5nni8id,en,uk,lift (noun),ліфт,[],2025-10-15 16:11:22.314,B1
+cmgs6uix7004uuxumtj9wqdu5,en,uk,limited,обмежений,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8004vuxum0ke704m5,en,uk,link (verb),пов’язувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8004wuxum5q9w4cp7,en,uk,loan,пози́ка,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8004xuxumh8h6jatn,en,uk,local authorities,місцева влада,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8004yuxum6llo9g7c,en,uk,lockdown,локдаун/обмеження,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8004zuxum7y0hqoj5,en,uk,look after,доглядати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80050uxumruoy8f7w,en,uk,look forward to,з нетерпінням чекати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80051uxumi5joexpi,en,uk,loyalty card,картка лояльності,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80052uxumz7ll52mp,en,uk,maintain,підтримувати,[],2025-10-15 16:11:22.314,C1
+cmgs6uix80053uxumbabnzb7z,en,uk,make a complaint,подати скаргу,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80054uxumxhx6o7qe,en,uk,make an effort,докласти зусиль,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80055uxumvy2wm9l6,en,uk,manage to,вдалося/справлятися,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80056uxumtywxzqo4,en,uk,manual,інструкція/посібник,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80057uxum5u9pk653,en,uk,maximum,максимальний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80058uxumaugolx9m,en,uk,meal plan,план харчування,[],2025-10-15 16:11:22.314,B1
+cmgs6uix80059uxum76qjcgjr,en,uk,medicine cabinet,аптечка,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005auxumvhnkp5pe,en,uk,membership,членство,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005buxumjrtcko8a,en,uk,mental health,психічне здоров’я,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005cuxumnje1cspi,en,uk,mention,згадувати,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005duxumbu78b4eo,en,uk,messy,безладний,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005euxumwhmhu70t,en,uk,minor issue,незначна проблема,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005fuxumhbg7poo1,en,uk,missing,відсутній/загублений,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005guxumfhuo26ms,en,uk,mobile data,мобільні дані,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005huxumkde1uuam,en,uk,monthly fee,щомісячна оплата,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005iuxumynll5cpw,en,uk,mostly,переважно,[],2025-10-15 16:11:22.314,B1
+cmgs6uix8005juxump4rks4y8,en,uk,motivation,мотивація,[],2025-10-15 16:11:22.314,B1
+cmgs7wdmc0000uxfdun3ijuyr,en,uk,ability,здібність,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0001uxfd012i1kmh,en,uk,access,доступ,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0002uxfdqb9hoks3,en,uk,accurate,точний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0003uxfdbrvk5lcm,en,uk,achieve,досягати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0004uxfdoc622pk7,en,uk,acknowledge,визнавати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0005uxfddg84pq9l,en,uk,acquire,"здобувати, отримувати",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0006uxfd8evslv0l,en,uk,adapt,пристосовуватись,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0007uxfdt39fgn5s,en,uk,adjust,коригувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0008uxfdwoamsd42,en,uk,affect,впливати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0009uxfd6avu3utt,en,uk,agency,агентство,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000auxfduo3bgor3,en,uk,agreement,"угода, домовленість",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000buxfdefh9top7,en,uk,aid,допомога,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000cuxfdssj8uiph,en,uk,aim,мета,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000duxfdj1s3p01y,en,uk,alarm,"тривога, сигналізація",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000euxfdg869wn17,en,uk,alter,змінювати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000fuxfdfzgcwbqe,en,uk,analyse,аналізувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000guxfdq9ce6lc7,en,uk,annual,щорічний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000huxfdwushavn2,en,uk,appeal,"звернення, привабливість",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000iuxfdtzck05d9,en,uk,approach,підхід,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000juxfd4m6zbm5x,en,uk,approve,схвалювати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000kuxfddthzcwgx,en,uk,argue,сперечатись,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000luxfdtzkkslnl,en,uk,arise,виникати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000muxfdmd3a5k2l,en,uk,aspect,аспект,[],2025-10-15 16:40:48.372,C1
+cmgs7wdmd000nuxfdx57duvpq,en,uk,assess,оцінювати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000ouxfdqtlfdxq2,en,uk,assign,призначати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdmd000puxfdxof4w8w0,en,uk,assist,допомагати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000quxfdupo670bm,en,uk,assume,припускати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000ruxfdtbecd1n8,en,uk,attach,прикріплювати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000suxfdw3crmtda,en,uk,attempt,спроба,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000tuxfdc4fjvj57,en,uk,attitude,ставлення,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000uuxfdzs7yt3s3,en,uk,authority,"влада, повноваження",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000vuxfdac3iuoud,en,uk,aware,обізнаний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000wuxfdexy6r13d,en,uk,balance,баланс,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000xuxfdr95yv9h0,en,uk,barrier,перешкода,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000yuxfd8uvo803e,en,uk,benefit,"користь, вигода",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd000zuxfdjwb677e4,en,uk,bias,упередження,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0010uxfdkpe4btrx,en,uk,border,кордон,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0011uxfd5a43iitf,en,uk,brief,короткий,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0012uxfdussqi8u5,en,uk,budget,бюджет,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0013uxfdzbt5m2va,en,uk,candidate,кандидат,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0014uxfdw3y5b5c0,en,uk,capacity,"потужність, місткість",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0015uxfdv7zhqkmr,en,uk,category,категорія,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0016uxfdzazl5h2g,en,uk,challenge,виклик,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0017uxfd0e1f19l5,en,uk,circumstance,обставина,[],2025-10-15 16:40:48.372,C1
+cmgs7wdmd0018uxfdo00ipoa4,en,uk,citizen,громадянин,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0019uxfdwzvtcodz,en,uk,civil,цивільний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001auxfdhjn1j9e5,en,uk,claim,"вимога, претензія",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001buxfdugqohfr5,en,uk,client,клієнт,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001cuxfdjxesmsme,en,uk,collapse,"крах, обвал",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001duxfdc7y10s33,en,uk,combine,поєднувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001euxfd0pt4rgvd,en,uk,comfort,комфорт,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001fuxfdw0mt9ieb,en,uk,command,"команда, наказ",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001guxfdl0k6eh5i,en,uk,comment,коментар,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001huxfdm8u2yecc,en,uk,commit,вчиняти,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001iuxfdj5ash0br,en,uk,committee,комітет,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001juxfdi7ak2fsu,en,uk,common,"загальний, поширений",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001kuxfdtvhv9gy8,en,uk,compete,конкурувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001luxfdphpnrn9y,en,uk,complex,складний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001muxfd1e0rfkxw,en,uk,component,"компонент, складова",[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001nuxfdjoj2g756,en,uk,compose,складати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001ouxfda9fk5on5,en,uk,conclude,робити висновок,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001puxfd54wa1zar,en,uk,concrete,конкретний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001quxfd4rtg6k1c,en,uk,conduct,проводити,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001ruxfd1b8r4zny,en,uk,conference,конференція,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001suxfdqnnyll22,en,uk,conflict,конфлікт,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001tuxfdx5v570ak,en,uk,confuse,плутати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001uuxfd5iij367d,en,uk,consequence,наслідок,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001vuxfdfaoojmja,en,uk,considerable,значний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001wuxfdn2qxnyrb,en,uk,construct,будувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001xuxfdsatfgdfd,en,uk,consume,споживати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdmd001yuxfd7uxv2nt5,en,uk,contact,контакт,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd001zuxfdyojwjopm,en,uk,container,контейнер,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0020uxfdwbipqfcy,en,uk,context,контекст,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0021uxfdhuzzkhqd,en,uk,contract,договір,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0022uxfdwf7bmf9s,en,uk,contrast,контраст,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0023uxfd5ipyz21k,en,uk,contribute,вносити вклад,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0024uxfd9dbofdk9,en,uk,convince,переконувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0025uxfd68nci4jp,en,uk,corporate,корпоративний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0026uxfdgwxdpuql,en,uk,critic,критик,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0027uxfdjaatmi2r,en,uk,crucial,вирішальний,[],2025-10-15 16:40:48.372,C2
+cmgs7wdmd0028uxfd2ak2z7gd,en,uk,current,поточний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdmd0029uxfd0j5fgvck,en,uk,debate,дискусія,[],2025-10-15 16:40:48.372,C1
+cmgs7wdmd002auxfdy9zp9wds,en,uk,debt,борг,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002buxfd16cktl32,en,uk,decade,десятиліття,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002cuxfd5urzre35,en,uk,declare,оголошувати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme002duxfd3axz1g0i,en,uk,decline,зменшуватись,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002euxfd749ch65f,en,uk,define,визначати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme002fuxfdakmoibb3,en,uk,demand,"попит, вимагати",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002guxfd6vn77o87,en,uk,demonstrate,демонструвати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002huxfdidp6sr5i,en,uk,deny,заперечувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002iuxfd63oe2kkn,en,uk,depend,залежати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002juxfd0kpqfjn0,en,uk,derive,походити від,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme002kuxfdntgqpm5o,en,uk,deserve,заслуговувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002luxfdwx2b4bby,en,uk,detect,виявляти,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme002muxfdwfrchowd,en,uk,determine,визначати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002nuxfddywbwrku,en,uk,device,пристрій,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002ouxfddsbpm3o5,en,uk,differ,відрізнятись,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002puxfddks00xos,en,uk,dimension,"розмір, вимір",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002quxfdxopu49jf,en,uk,direct,спрямовувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002ruxfd4qx086uj,en,uk,disappear,зникати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002suxfdl2muxes6,en,uk,disaster,катастрофа,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002tuxfdkvr5l2zm,en,uk,discipline,дисципліна,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002uuxfdqnfgxldr,en,uk,discover,відкривати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002vuxfd1pvmewq5,en,uk,disease,хвороба,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002wuxfdirqtupem,en,uk,dismiss,звільняти,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002xuxfd5h8fmjeo,en,uk,display,"показувати, відображати",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002yuxfddueaq1as,en,uk,distinguish,розрізняти,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme002zuxfdqeae0esu,en,uk,diversity,різноманіття,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0030uxfde1z4g8xt,en,uk,domestic,"внутрішній, домашній",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0031uxfd0n26qnb5,en,uk,dominate,домінувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0032uxfda8iqswz6,en,uk,draft,чернетка,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0033uxfdldqohsh8,en,uk,dramatic,вражаючий,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0034uxfdsf2anizb,en,uk,due,"через, належний",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0035uxfdjnj2lxmq,en,uk,duty,обов’язок,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0036uxfdvihirpvu,en,uk,ease,полегшувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0037uxfdyyr4p2eh,en,uk,economy,економіка,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0038uxfd6b1gniv9,en,uk,effort,зусилля,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0039uxfdq8orcp26,en,uk,elect,обирати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003auxfdxd0vq7d5,en,uk,element,елемент,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003buxfdesk7o3v7,en,uk,eliminate,усувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003cuxfdyslruk7e,en,uk,emerge,з’являтись,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme003duxfdrfcagksc,en,uk,emphasis,"наголос, акцент",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003euxfdpsd545fg,en,uk,enable,давати змогу,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003fuxfdgsr908l5,en,uk,encounter,"зустрічати, зіштовхуватись",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003guxfd7va6v98b,en,uk,engage,залучати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003huxfdogqrftr6,en,uk,enhance,покращувати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme003iuxfdg68g0mhn,en,uk,ensure,забезпечувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003juxfdtu74ifln,en,uk,enterprise,підприємство,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003kuxfdjhdoexzn,en,uk,entertain,розважати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003luxfd8i3mkmda,en,uk,entire,"повний, увесь",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003muxfdfgwqi8go,en,uk,equivalent,еквівалент,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003nuxfdnlkn0iun,en,uk,error,помилка,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003ouxfdg9x2hvsv,en,uk,escape,втеча,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003puxfds6uj26lj,en,uk,establish,засновувати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme003quxfdyoh4w4m2,en,uk,estimate,оцінювати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003ruxfdcq6n7ywg,en,uk,evaluate,оцінювати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme003suxfdb2hk5lep,en,uk,evidence,доказ,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003tuxfdqqwqqcze,en,uk,evolve,розвиватись,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003uuxfds5fuwi7o,en,uk,exceed,перевищувати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme003vuxfdpuempvyz,en,uk,exchange,обмін,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003wuxfd9g6c1w32,en,uk,exclude,виключати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme003xuxfdg3hamc89,en,uk,expand,розширювати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme003yuxfdjxajcv8r,en,uk,expectation,очікування,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme003zuxfdlqfkqr31,en,uk,expense,витрата,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0040uxfd3vh8sstq,en,uk,expert,експерт,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0041uxfdq40jtsur,en,uk,expose,викривати,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme0042uxfd3vrtw4y7,en,uk,extend,"розширювати, продовжувати",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0043uxfd6jvt5y0z,en,uk,extent,"ступінь, масштаб",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0044uxfd6bexeuqy,en,uk,external,зовнішній,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0045uxfdfebhn5jp,en,uk,extraordinary,надзвичайний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0046uxfdj855gaa8,en,uk,facility,"заклад, об’єкт",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0047uxfde8rmsy9f,en,uk,factor,фактор,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0048uxfdv4r6veod,en,uk,faith,віра,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme0049uxfd35vin1yd,en,uk,feature,особливість,[],2025-10-15 16:40:48.372,C1
+cmgs7wdme004auxfd0whu0bcb,en,uk,feedback,зворотний зв’язок,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004buxfdloj2f5b8,en,uk,figure,"цифра, фігура",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004cuxfd5n7d3t9z,en,uk,finance,фінанси,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004duxfdiuecrnyz,en,uk,firm,фірма,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004euxfdc4qhml6s,en,uk,flexible,гнучкий,[],2025-10-15 16:40:48.372,C2
+cmgs7wdme004fuxfdk9p6h89m,en,uk,focus,зосереджуватись,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004guxfd00ne19e4,en,uk,force,сила,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004huxfddjskvqye,en,uk,formal,формальний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004iuxfdrz2x8h67,en,uk,former,колишній,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004juxfd5k5xfgui,en,uk,fortune,"удача, статок",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004kuxfd4ou0s1yw,en,uk,found,засновувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004luxfdzxzu9wjd,en,uk,foundation,фундамент,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004muxfd6px9dkcn,en,uk,frame,рамка,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004nuxfdbkll6jrg,en,uk,function,функція,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004ouxfdwtc31yjw,en,uk,fund,фонд,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004puxfdf5bokhqv,en,uk,gain,"отримувати, здобуток",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004quxfd1v036y9b,en,uk,gender,стать,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004ruxfdi0ec5khy,en,uk,generate,генерувати,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004suxfdczhp2e2f,en,uk,global,глобальний,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004tuxfd1ssw8kdu,en,uk,gradually,поступово,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004uuxfdmrklov5o,en,uk,grant,"грант, надавати",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004vuxfda5t7262o,en,uk,guarantee,гарантія,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004wuxfduu2tysnd,en,uk,handle,"керувати, справлятись",[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004xuxfda02q0joa,en,uk,harm,шкода,[],2025-10-15 16:40:48.372,B2
+cmgs7wdme004yuxfdfb2meseb,en,uk,hire,наймати,[],2025-10-15 16:40:48.372,B2
+cmgs83gii0000uxhwpcprvdyg,en,uk,abandon,"покидати, відмовлятись",[],2025-10-15 16:46:18.714,C1
+cmgs83gij0001uxhwpj172bpg,en,uk,abstract,абстрактний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0002uxhw6x9bs3br,en,uk,academic,академічний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0003uxhwa4biy4d6,en,uk,accelerate,прискорювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0004uxhwec9dtv42,en,uk,accomplish,"виконувати, досягати",[],2025-10-15 16:46:18.714,C1
+cmgs83gij0005uxhw4f4lupjf,en,uk,accountable,відповідальний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0006uxhwv88er4ph,en,uk,accumulate,накопичувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0007uxhwbi8s7i8n,en,uk,accurately,точно,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0008uxhwikyadcwz,en,uk,acknowledgement,"визнання, підтвердження",[],2025-10-15 16:46:18.714,C1
+cmgs83gij0009uxhwjsnawjzi,en,uk,adaptation,адаптація,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000auxhwo21hcv2g,en,uk,adequately,належним чином,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000buxhwaduu39wc,en,uk,adjacent,сусідній,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000cuxhwzjcyfkdn,en,uk,advocate,"захисник, відстоювати",[],2025-10-15 16:46:18.714,C1
+cmgs83gij000duxhww0xxy8xy,en,uk,aesthetic,естетичний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000euxhw355v9ve6,en,uk,affection,прихильність,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000fuxhwwgt46cwr,en,uk,agriculture,сільське господарство,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000guxhwzzkau52u,en,uk,allocate,розподіляти,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000huxhwdzxs37z6,en,uk,alteration,зміна,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000iuxhw1v2wvpra,en,uk,ambiguous,неоднозначний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000juxhwmu73y6qk,en,uk,amend,"виправляти, змінювати",[],2025-10-15 16:46:18.714,C1
+cmgs83gij000kuxhw08ojbjtu,en,uk,analogy,аналогія,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000luxhwo0473fe4,en,uk,anticipate,передбачати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000muxhww2rl8192,en,uk,apparent,очевидний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000nuxhwok5ouegb,en,uk,applicable,застосовний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000ouxhw94fn2v76,en,uk,approximate,приблизний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000puxhwsfmcp9xs,en,uk,arbitrary,довільний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000quxhwnwemzug3,en,uk,articulate,чітко висловлювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000ruxhwl2phbmn3,en,uk,assemble,збирати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000suxhwkckgo97p,en,uk,assert,стверджувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000tuxhw40yv3ptk,en,uk,assessment,оцінювання,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000uuxhwmcweq72c,en,uk,assumption,припущення,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000vuxhwnecfnghy,en,uk,attain,досягати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000wuxhw0q72k1k9,en,uk,authorize,санкціонувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000xuxhwyv33ngfs,en,uk,awareness,усвідомлення,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000yuxhw0198f6rd,en,uk,beneficial,корисний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij000zuxhwlzdpuv0i,en,uk,bias,упередженість,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0010uxhwvjapbs9o,en,uk,bond,"зв’язок, облігація",[],2025-10-15 16:46:18.714,C1
+cmgs83gij0011uxhws4qbmx3g,en,uk,boundary,межа,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0012uxhwo9tqf8wy,en,uk,briefly,коротко,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0013uxhwad53rr6x,en,uk,capability,здатність,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0014uxhw6golzbjb,en,uk,capacity,"місткість, потужність",[],2025-10-15 16:46:18.714,C1
+cmgs83gij0015uxhw741jvfgm,en,uk,cease,припиняти,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0016uxhwgnxeomi0,en,uk,clarity,чіткість,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0017uxhwk22pj5sq,en,uk,coherent,"послідовний, логічний",[],2025-10-15 16:46:18.714,C1
+cmgs83gij0018uxhw9t4zor4u,en,uk,coincide,співпадати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij0019uxhwvhsgck0k,en,uk,collapse,"крах, руйнуватись",[],2025-10-15 16:46:18.714,C1
+cmgs83gij001auxhw2gip6531,en,uk,commence,починати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij001buxhw92fk8vdq,en,uk,commodity,товар,[],2025-10-15 16:46:18.714,C1
+cmgs83gij001cuxhwr7vcul7y,en,uk,comparable,порівнянний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij001duxhw8mopt0hq,en,uk,compensate,компенсувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij001euxhw9307d8xf,en,uk,competent,компетентний,[],2025-10-15 16:46:18.714,C1
+cmgs83gij001fuxhw7989cicy,en,uk,compile,"укладати, компілювати",[],2025-10-15 16:46:18.714,C1
+cmgs83gij001guxhw1l9bad9v,en,uk,complement,доповнювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gij001huxhw2q267946,en,uk,comprehensive,всебічний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001iuxhwdfc7lx5g,en,uk,comprise,складатися з,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001juxhwcluf2qu4,en,uk,conceive,"задумати, уявляти",[],2025-10-15 16:46:18.714,C1
+cmgs83gik001kuxhw5e2521rj,en,uk,concentrate,зосереджуватись,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001luxhw182qi5n1,en,uk,concurrent,одночасний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001muxhwxeyw4tvx,en,uk,conduct,"проводити, поведінка",[],2025-10-15 16:46:18.714,C1
+cmgs83gik001nuxhw8gki8ouj,en,uk,confer,радитись,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001ouxhwb15eupvk,en,uk,confine,обмежувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001puxhwn3795gz0,en,uk,conform,пристосовуватись,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001quxhwokbzq7n9,en,uk,confront,протистояти,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001ruxhwiqlnnh07,en,uk,consequently,внаслідок цього,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001suxhwv7bn8gdu,en,uk,conscious,свідомий,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001tuxhwyv2wqhq9,en,uk,consent,згода,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001uuxhw1klkpvtl,en,uk,considerably,значно,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001vuxhwe8acae29,en,uk,consistently,послідовно,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001wuxhwemhlj4ro,en,uk,constitute,становити,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001xuxhwcm3kdtd4,en,uk,constraint,обмеження,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001yuxhw41rrzze6,en,uk,consult,консультувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik001zuxhw28pc8p2e,en,uk,controversial,суперечливий,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0020uxhwy8el5qry,en,uk,convention,"угода, з’їзд",[],2025-10-15 16:46:18.714,C1
+cmgs83gik0021uxhwriqiheh4,en,uk,conversely,навпаки,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0022uxhwox6bn72g,en,uk,convey,передавати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0023uxhw4rjxkzdl,en,uk,conviction,"переконання, вирок",[],2025-10-15 16:46:18.714,C1
+cmgs83gik0024uxhwf5hiqkrm,en,uk,cooperate,співпрацювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0025uxhwtm9zia1c,en,uk,coordinate,координувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0026uxhwdu9rm93v,en,uk,correspond,"відповідати, листуватись",[],2025-10-15 16:46:18.714,C1
+cmgs83gik0027uxhwhu3bz7mt,en,uk,credible,достовірний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0028uxhwnioqkxzi,en,uk,crucially,вирішально,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0029uxhwoxyver30,en,uk,cultivate,"вирощувати, розвивати",[],2025-10-15 16:46:18.714,C1
+cmgs83gik002auxhwqwywpmrf,en,uk,data,дані,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002buxhwztyvrnn9,en,uk,decent,пристойний,[],2025-10-15 16:46:18.714,C2
+cmgs83gik002cuxhwv5tqry0p,en,uk,dedicate,присвячувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002duxhw0z3dcsv1,en,uk,deficiency,"дефіцит, нестача",[],2025-10-15 16:46:18.714,C1
+cmgs83gik002euxhwwkl6iwq4,en,uk,definite,чіткий,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002fuxhw5b88l3ot,en,uk,deliberate,навмисний,[],2025-10-15 16:46:18.714,C2
+cmgs83gik002guxhw7389rcwe,en,uk,demanding,вимогливий,[],2025-10-15 16:46:18.714,C2
+cmgs83gik002huxhwk3bne2p9,en,uk,denote,позначати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002iuxhwvgljf5me,en,uk,desirable,бажаний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002juxhw5npoyrab,en,uk,differentiation,розрізнення,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002kuxhw34k4nmu8,en,uk,diminish,зменшуватись,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002luxhwd5rppjzk,en,uk,discretion,розсудливість,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002muxhwekt70uwt,en,uk,displace,витісняти,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002nuxhwzsytvrjg,en,uk,distinct,"окремий, чіткий",[],2025-10-15 16:46:18.714,C1
+cmgs83gik002ouxhwdui7km96,en,uk,distinction,відмінність,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002puxhwfqehp23a,en,uk,distort,спотворювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002quxhwi6dd71ff,en,uk,diverse,різноманітний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002ruxhw45kvx37v,en,uk,domain,сфера,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002suxhwu5efhwbi,en,uk,dominate,панувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002tuxhwrsibprll,en,uk,drastic,радикальний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002uuxhw4huwont5,en,uk,duration,тривалість,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002vuxhw5mlkvdwj,en,uk,dynamic,динамічний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002wuxhwu23yw1is,en,uk,economical,економний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002xuxhwulxx87hr,en,uk,elaborate,детальний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002yuxhwcszr96lv,en,uk,elementary,базовий,[],2025-10-15 16:46:18.714,C1
+cmgs83gik002zuxhw3awn7s9i,en,uk,emphasis,наголос,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0030uxhwa4nahj41,en,uk,empirical,емпіричний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0031uxhwml28khk6,en,uk,enable,"дозволяти, надавати можливість",[],2025-10-15 16:46:18.714,C1
+cmgs83gik0032uxhwe440xh7v,en,uk,encounter,зіткнення,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0033uxhw9370xhmn,en,uk,enforce,змушувати виконувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0034uxhw1r53p000,en,uk,enormous,величезний,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0035uxhwaxupbsjc,en,uk,ensure,гарантувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0036uxhw5frjbs5p,en,uk,entail,"передбачати, тягти за собою",[],2025-10-15 16:46:18.714,C1
+cmgs83gik0037uxhwuaq139ok,en,uk,entity,сутність,[],2025-10-15 16:46:18.714,C1
+cmgs83gik0038uxhwxvuiew74,en,uk,equation,рівняння,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0039uxhwifhykspf,en,uk,equivalent,еквівалентний,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003auxhw3zr46fwx,en,uk,erode,"роз’їдати, руйнувати",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003buxhwwp13xgrj,en,uk,estate,"власність, нерухомість",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003cuxhwttsxgjqz,en,uk,ethical,етичний,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003duxhw9n3a2e5k,en,uk,evidence,докази,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003euxhwrmyff47q,en,uk,evolve,еволюціонувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003fuxhwx9oss623,en,uk,exhibit,демонструвати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003guxhwqelss2os,en,uk,expertise,"експертиза, досвід",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003huxhwfuvf7ueo,en,uk,explicit,"чіткий, однозначний",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003iuxhwbrjembkg,en,uk,exploitation,експлуатація,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003juxhwho6lfkn0,en,uk,extent,ступінь,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003kuxhw0kk6ivf7,en,uk,extract,"витяг, добувати",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003luxhwbnqabnwm,en,uk,facilitate,"сприяти, полегшувати",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003muxhw7aoymz68,en,uk,feasible,здійсненний,[],2025-10-15 16:46:18.714,C2
+cmgs83gil003nuxhwc2rh88dm,en,uk,federal,федеральний,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003ouxhweac0f4m9,en,uk,fluctuate,коливатись,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003puxhwhdr3tt1s,en,uk,forthcoming,майбутній,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003quxhwengrvpxu,en,uk,framework,"структура, рамки",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003ruxhwnb3tbii3,en,uk,fundamental,фундаментальний,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003suxhwodtz2se2,en,uk,generate,створювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003tuxhwkmp4lhpx,en,uk,govern,керувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003uuxhwgyi0u3rt,en,uk,highlight,"підсвічувати, наголошувати",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003vuxhwwe4z8h25,en,uk,hypothesis,гіпотеза,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003wuxhwb22bcmyk,en,uk,identical,тотожний,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003xuxhw41vw3zt7,en,uk,ideological,ідеологічний,[],2025-10-15 16:46:18.714,C1
+cmgs83gil003yuxhwvmfqlapr,en,uk,illustrate,"пояснювати, ілюструвати",[],2025-10-15 16:46:18.714,C1
+cmgs83gil003zuxhwhn9l2h1n,en,uk,immense,величезний,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0040uxhwdqaxnvr8,en,uk,implementation,впровадження,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0041uxhw700ep1qg,en,uk,implication,наслідок,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0042uxhwxl0irs9l,en,uk,imply,натякати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0043uxhw69ooq43s,en,uk,incentive,стимул,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0044uxhw44apo6j5,en,uk,incorporate,включати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0045uxhwor34ckz6,en,uk,indicate,вказувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0046uxhwmcrxra9e,en,uk,inevitable,неминучий,[],2025-10-15 16:46:18.714,C2
+cmgs83gil0047uxhwveqpr7pg,en,uk,infer,робити висновок,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0048uxhwtz23d6xe,en,uk,inhibit,стримувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil0049uxhwch5z00vu,en,uk,initially,спочатку,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004auxhwyn835qrf,en,uk,initiative,ініціатива,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004buxhw36cd78v8,en,uk,innovation,інновація,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004cuxhwm74zp3vq,en,uk,insight,розуміння,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004duxhw9udlvqis,en,uk,inspect,оглядати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004euxhwwl3bqsf5,en,uk,instance,приклад,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004fuxhw96v9dldt,en,uk,institute,інститут,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004guxhwy3t8bbc6,en,uk,integrate,об’єднувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004huxhwy0p90hpu,en,uk,integrity,цілісність,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004iuxhwu5qn6b6b,en,uk,intense,інтенсивний,[],2025-10-15 16:46:18.714,C2
+cmgs83gil004juxhwaoc7ad4w,en,uk,interpret,тлумачити,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004kuxhwaj08zpi1,en,uk,intervene,втручатись,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004luxhwosovy2sv,en,uk,involve,залучати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004muxhwi81p4fgm,en,uk,isolate,ізолювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004nuxhwj16iw1lo,en,uk,justify,виправдовувати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004ouxhwiqyh209m,en,uk,legislation,законодавство,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004puxhwsayg325t,en,uk,likewise,так само,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004quxhw13iuoqs8,en,uk,maturity,зрілість,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004ruxhw0nq4146e,en,uk,mechanism,механізм,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004suxhwr3a7hvuy,en,uk,minimize,зменшувати до мінімуму,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004tuxhwjj3q7yie,en,uk,modify,змінювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004uuxhwmeyxw88a,en,uk,monitor,контролювати,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004vuxhw20pv8jai,en,uk,mutual,взаємний,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004wuxhw89g8cgkw,en,uk,notion,поняття,[],2025-10-15 16:46:18.714,C1
+cmgs83gil004xuxhwsz1qzb8m,en,uk,objective,мета,[],2025-10-15 16:46:18.714,C1
+cmgs87c950000uxjzfvara2yg,en,uk,acquaintance,"знайомство, знайомий",[],2025-10-15 16:49:19.817,C2
+cmgs87c960001uxjzbaw5lp6v,en,uk,adolescent,підліток,[],2025-10-15 16:49:19.817,C2
+cmgs87c960002uxjzp312nid4,en,uk,affectionate,"ласкавий, ніжний",[],2025-10-15 16:49:19.817,C2
+cmgs87c960003uxjz1x1u9obj,en,uk,agitated,схвильований,[],2025-10-15 16:49:19.817,C2
+cmgs87c960004uxjz1f4i5syv,en,uk,allege,стверджувати без доказів,[],2025-10-15 16:49:19.817,C2
+cmgs87c960005uxjz5toxhakn,en,uk,alleviate,полегшувати,[],2025-10-15 16:49:19.817,C2
+cmgs87c960006uxjzuuqsdzqh,en,uk,ambiguity,неоднозначність,[],2025-10-15 16:49:19.817,C2
+cmgs87c960007uxjzog36hlu4,en,uk,ample,"достатній, широкий",[],2025-10-15 16:49:19.817,C2
+cmgs87c960008uxjzb4osabij,en,uk,anxious,стурбований,[],2025-10-15 16:49:19.817,C2
+cmgs87c960009uxjzcg7y2fvt,en,uk,appealing,привабливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000auxjz2r0fefjn,en,uk,apprehensive,стривожений,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000buxjzr342zyxj,en,uk,arrogant,зарозумілий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000cuxjz9egy1dr9,en,uk,astonished,здивований,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000duxjz4v9kiga6,en,uk,authentic,справжній,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000euxjz5hfjf5ad,en,uk,awkward,"незграбний, незручний",[],2025-10-15 16:49:19.817,C2
+cmgs87c96000fuxjzmkgxsgx6,en,uk,baffled,збентежений,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000guxjzsk4izd8y,en,uk,bargain,вигідна угода,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000huxjzpfg6ejn5,en,uk,bashful,сором’язливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000iuxjzirya9w1n,en,uk,benevolent,доброзичливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000juxjzyqwf07vz,en,uk,blissful,блаженний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000kuxjzy0462sgr,en,uk,boast,хвалитися,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000luxjzdkde2i9n,en,uk,bold,сміливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000muxjz34bmazpz,en,uk,brag,вихвалятися,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000nuxjzxv0pi342,en,uk,brisk,жвавий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000ouxjz0cndi929,en,uk,brittle,крихкий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000puxjzmbjvcixf,en,uk,broad-minded,толерантний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000quxjz8nqmefkc,en,uk,brutal,жорстокий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000ruxjz46z35991,en,uk,candid,щирий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000suxjzb1iw7hm6,en,uk,capable,здатний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000tuxjzwjjx3b02,en,uk,carefree,безтурботний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000uuxjzdcybagbh,en,uk,cautious,обережний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000vuxjz9dwwgjup,en,uk,chaotic,хаотичний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000wuxjzxslphlrm,en,uk,charming,чарівний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000xuxjzwji6i8uc,en,uk,cheerful,веселий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000yuxjz72i2518x,en,uk,cling,чіплятися,[],2025-10-15 16:49:19.817,C2
+cmgs87c96000zuxjzoxssfcct,en,uk,coherent,"логічний, зв’язний",[],2025-10-15 16:49:19.817,C2
+cmgs87c960010uxjzvjk34s1s,en,uk,collaborate,співпрацювати,[],2025-10-15 16:49:19.817,C2
+cmgs87c960011uxjz0gubdii0,en,uk,compassionate,співчутливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c960012uxjzobe8d3xk,en,uk,complacent,самозадоволений,[],2025-10-15 16:49:19.817,C2
+cmgs87c960013uxjze27sos1d,en,uk,comprehensive,"повний, всебічний",[],2025-10-15 16:49:19.817,C2
+cmgs87c960014uxjzvii1io11,en,uk,contemplate,обмірковувати,[],2025-10-15 16:49:19.817,C2
+cmgs87c960015uxjzoa5eytig,en,uk,content,задоволений,[],2025-10-15 16:49:19.817,C2
+cmgs87c960016uxjzy0toujmi,en,uk,contradict,суперечити,[],2025-10-15 16:49:19.817,C2
+cmgs87c960017uxjz9sgklpnk,en,uk,contribute,сприяти,[],2025-10-15 16:49:19.817,C2
+cmgs87c960018uxjzft7q95ih,en,uk,conversational,розмовний,[],2025-10-15 16:49:19.817,C2
+cmgs87c960019uxjzfxixetic,en,uk,cordial,сердечний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001auxjzwgz0xwzh,en,uk,courteous,ввічливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001buxjz1pfceqad,en,uk,credible,правдоподібний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001cuxjz2rfr6qaj,en,uk,cynical,цинічний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001duxjzqfocz120,en,uk,dazzling,вражаючий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001euxjzkphkndx6,en,uk,dedicated,відданий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001fuxjztjjc734n,en,uk,delicate,"ніжний, делікатний",[],2025-10-15 16:49:19.817,C2
+cmgs87c96001guxjzho8fc48f,en,uk,delighted,"задоволений, щасливий",[],2025-10-15 16:49:19.817,C2
+cmgs87c96001huxjzl6aplrdb,en,uk,dense,густий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001iuxjzzo3odbvk,en,uk,dependable,надійний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001juxjzetzhhkpc,en,uk,desperate,відчайдушний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001kuxjzm2r7b2oq,en,uk,dignified,гідний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001luxjzk9to16hp,en,uk,diligent,старанний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001muxjzk03br42g,en,uk,discreet,"обережний, тактовний",[],2025-10-15 16:49:19.817,C2
+cmgs87c96001nuxjzgsla8hzt,en,uk,distinctive,"відмінний, характерний",[],2025-10-15 16:49:19.817,C2
+cmgs87c96001ouxjztiolluwt,en,uk,distracted,розсіяний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001puxjz0jlzo20v,en,uk,divine,божественний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001quxjz6dx295a1,en,uk,dominant,домінуючий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001ruxjzxi52m2me,en,uk,down-to-earth,практичний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001suxjzkpvk9852,en,uk,dreary,похмурий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001tuxjzkiobbsl8,en,uk,durable,"міцний, довговічний",[],2025-10-15 16:49:19.817,C2
+cmgs87c96001uuxjz0txqik8d,en,uk,eccentric,ексцентричний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001vuxjzq9jp0hqa,en,uk,elated,"захоплений, у піднесеному настрої",[],2025-10-15 16:49:19.817,C2
+cmgs87c96001wuxjzwa4jabcv,en,uk,eloquent,красномовний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001xuxjz6p7k1wmx,en,uk,embrace,"приймати, обіймати",[],2025-10-15 16:49:19.817,C2
+cmgs87c96001yuxjzx10rua3o,en,uk,emphasize,підкреслювати,[],2025-10-15 16:49:19.817,C2
+cmgs87c96001zuxjzer6cmuy3,en,uk,empathetic,емпатичний,[],2025-10-15 16:49:19.817,C2
+cmgs87c960020uxjzod9p0yg1,en,uk,endure,витримувати,[],2025-10-15 16:49:19.817,C2
+cmgs87c960021uxjz5ouor7j1,en,uk,enrich,збагачувати,[],2025-10-15 16:49:19.817,C2
+cmgs87c960022uxjz0x30t4aw,en,uk,enthusiastic,ентузіазмований,[],2025-10-15 16:49:19.817,C2
+cmgs87c960023uxjzpjiq1mob,en,uk,essential,необхідний,[],2025-10-15 16:49:19.817,C2
+cmgs87c960024uxjz2jy0ttzg,en,uk,established,"відомий, усталений",[],2025-10-15 16:49:19.817,C2
+cmgs87c960025uxjz6b043wvz,en,uk,exceptional,винятковий,[],2025-10-15 16:49:19.817,C2
+cmgs87c960026uxjz673qz7om,en,uk,exhausted,виснажений,[],2025-10-15 16:49:19.817,C2
+cmgs87c960027uxjzswae1vew,en,uk,exhilarated,піднесений,[],2025-10-15 16:49:19.817,C2
+cmgs87c960028uxjzsaopdtla,en,uk,explicit,чіткий,[],2025-10-15 16:49:19.817,C2
+cmgs87c960029uxjzc9qcsrha,en,uk,fascinated,зачарований,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002auxjz2cqkt4k1,en,uk,flustered,схвильований,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002buxjzvjuysvv8,en,uk,fortunate,щасливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002cuxjz23vkhn61,en,uk,fragile,крихкий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002duxjzn4j74xes,en,uk,frank,відвертий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002euxjz77s29mx8,en,uk,frantic,шалений,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002fuxjzvqx3yvqh,en,uk,furious,розлючений,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002guxjzzihmcw1r,en,uk,genuine,справжній,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002huxjzhckv0zi5,en,uk,gloomy,похмурий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002iuxjzexh10cpq,en,uk,graceful,витончений,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002juxjzpojj4det,en,uk,grateful,вдячний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002kuxjzywsp74bd,en,uk,greedy,жадібний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002luxjzs6q8y6a6,en,uk,guilty,винний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002muxjzhp7k8k98,en,uk,handy,зручний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002nuxjze8nbcrrq,en,uk,harsh,"різкий, суворий",[],2025-10-15 16:49:19.817,C2
+cmgs87c96002ouxjztgb1y2sv,en,uk,hassle,"морока, клопіт",[],2025-10-15 16:49:19.817,C2
+cmgs87c96002puxjzoc2hukr8,en,uk,hazardous,небезпечний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002quxjzm1g4lg6i,en,uk,hesitant,нерішучий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002ruxjzcje83zus,en,uk,hostile,ворожий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002suxjzfh0d7y8n,en,uk,humble,скромний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002tuxjz7339q3m8,en,uk,hysterical,істеричний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002uuxjzw60qn3bd,en,uk,ignorant,неосвічений,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002vuxjzy7ctfa5b,en,uk,imminent,неминучий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002wuxjzd4erxsa0,en,uk,impartial,неупереджений,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002xuxjz60lcclz8,en,uk,impeccable,бездоганний,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002yuxjzaxxlxug2,en,uk,impressive,вражаючий,[],2025-10-15 16:49:19.817,C2
+cmgs87c96002zuxjzjdpi6b6t,en,uk,incredible,неймовірний,[],2025-10-15 16:49:19.817,C2
+cmgs87c960030uxjz1c617rr9,en,uk,indifferent,байдужий,[],2025-10-15 16:49:19.817,C2
+cmgs87c960031uxjzlixxjiuy,en,uk,indignant,обурений,[],2025-10-15 16:49:19.817,C2
+cmgs87c960032uxjz03pc9pgq,en,uk,indispensable,незамінний,[],2025-10-15 16:49:19.817,C2
+cmgs87c960033uxjzszd8si5b,en,uk,ingenious,винахідливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c960034uxjza87hy1x6,en,uk,inquisitive,допитливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970035uxjzyo4tuh0j,en,uk,insightful,проникливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970036uxjzyouej6kn,en,uk,insistent,наполегливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970037uxjzutevdghj,en,uk,inspiring,надихаючий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970038uxjzxgce4iia,en,uk,intriguing,захопливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970039uxjzr69pt9au,en,uk,intuitive,інтуїтивний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003auxjzw3z155uj,en,uk,irritable,дратівливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003buxjzuhf3ft43,en,uk,jealous,"заздрісний, ревнивий",[],2025-10-15 16:49:19.817,C2
+cmgs87c97003cuxjzm1zsw6x2,en,uk,joyful,радісний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003duxjz13eof59t,en,uk,keen,"захоплений, проникливий",[],2025-10-15 16:49:19.817,C2
+cmgs87c97003euxjzl4r46k3d,en,uk,lenient,поблажливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003fuxjzf2g0dopr,en,uk,liberate,звільняти,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003guxjzd9phqpce,en,uk,lifeless,безжиттєвий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003huxjzcgar1hlr,en,uk,loyal,вірний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003iuxjz5rwmmq4l,en,uk,magnificent,величний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003juxjzmzlzuc4b,en,uk,mature,зрілий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003kuxjzxavcjf99,en,uk,meaningful,змістовний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003luxjzyqp0djlr,en,uk,meticulous,ретельний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003muxjzft2wbb0c,en,uk,miserable,нещасний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003nuxjz5r9b9cd9,en,uk,modest,скромний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003ouxjzrruejqx8,en,uk,moody,мінливий у настрої,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003puxjzn9mgbtl6,en,uk,motivated,вмотивований,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003quxjzvyeu2o97,en,uk,naive,наївний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003ruxjzx509w04w,en,uk,negligent,недбалий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003suxjz58k9axr4,en,uk,nostalgic,ностальгічний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003tuxjzew66vj3s,en,uk,notorious,сумнозвісний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003uuxjz6q2an2yv,en,uk,obedient,слухняний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003vuxjzvelsd4sm,en,uk,oblivious,неуважний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003wuxjzbmslkv8z,en,uk,obscure,незрозумілий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003xuxjzop1dwn4c,en,uk,odd,дивний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003yuxjzspd6k1gk,en,uk,offensive,образливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97003zuxjz9v09k6yi,en,uk,optimistic,оптимістичний,[],2025-10-15 16:49:19.817,C2
+cmgs87c970040uxjzhfnhqtlw,en,uk,outgoing,комунікабельний,[],2025-10-15 16:49:19.817,C2
+cmgs87c970041uxjz28z3paea,en,uk,outspoken,"щирий, прямий",[],2025-10-15 16:49:19.817,C2
+cmgs87c970042uxjz7cr1ymzw,en,uk,overwhelmed,пригнічений,[],2025-10-15 16:49:19.817,C2
+cmgs87c970043uxjzi6ebg4tc,en,uk,painstaking,старанний,[],2025-10-15 16:49:19.817,C2
+cmgs87c970044uxjzhyog8qj5,en,uk,passionate,палкий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970045uxjzmipr6k1v,en,uk,peculiar,"дивний, своєрідний",[],2025-10-15 16:49:19.817,C2
+cmgs87c970046uxjzvfufxf45,en,uk,perceptive,проникливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970047uxjzju50kjfs,en,uk,persistent,наполегливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970048uxjz6e0nkjox,en,uk,persuasive,переконливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c970049uxjztigs6saj,en,uk,plausible,ймовірний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004auxjz8okc35ug,en,uk,pleasant,приємний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004buxjz0kzisx60,en,uk,poised,врівноважений,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004cuxjzr5ay758c,en,uk,polished,вишуканий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004duxjzqkjiwx7q,en,uk,precious,дорогоцінний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004euxjzz7fxtx96,en,uk,predictable,передбачуваний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004fuxjzqb1r851p,en,uk,prestigious,престижний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004guxjz8cdv5dv7,en,uk,priceless,безцінний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004huxjzy0h9v1vn,en,uk,profound,глибокий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004iuxjz3co24ljl,en,uk,prosperous,заможний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004juxjzajanjh6a,en,uk,punctual,пунктуальний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004kuxjzc6da4mxb,en,uk,rational,раціональний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004luxjzz7vuk32m,en,uk,reckless,безрозсудний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004muxjzhixh3cne,en,uk,reluctant,неохочий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004nuxjzm8fxjkat,en,uk,reliable,надійний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004ouxjzewrg1pxj,en,uk,resilient,стійкий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004puxjz4ksk9aw8,en,uk,respectful,шанобливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004quxjz5z7r83we,en,uk,resourceful,винахідливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004ruxjz8tspcxyw,en,uk,ruthless,безжалісний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004suxjzayovjqb9,en,uk,sarcastic,саркастичний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004tuxjz3p1fjys3,en,uk,satisfied,задоволений,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004uuxjzz9j6y54e,en,uk,sceptical,скептичний,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004vuxjz9wbid3vd,en,uk,sincere,щирий,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004wuxjzgkjrli79,en,uk,sophisticated,витончений,[],2025-10-15 16:49:19.817,C2
+cmgs87c97004xuxjz3i58qjth,en,uk,spontaneous,спонтанний,[],2025-10-15 16:49:19.817,C2
+cmgs87c98004yuxjzekiqywbm,en,uk,stubborn,впертий,[],2025-10-15 16:49:19.817,C2
+cmgs87c98004zuxjzopfvuiqn,en,uk,stunning,приголомшливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c980050uxjzzz17hjd3,en,uk,subtle,"тонкий, витончений",[],2025-10-15 16:49:19.817,C2
+cmgs87c980051uxjzwhbk9gz9,en,uk,superb,чудовий,[],2025-10-15 16:49:19.817,C2
+cmgs87c980052uxjzu5uondt3,en,uk,supportive,підтримуючий,[],2025-10-15 16:49:19.817,C2
+cmgs87c980053uxjzjc4j8que,en,uk,suspicious,підозрілий,[],2025-10-15 16:49:19.817,C2
+cmgs87c980054uxjz7hgzi0dm,en,uk,tactful,тактовний,[],2025-10-15 16:49:19.817,C2
+cmgs87c980055uxjzpdfiqwmk,en,uk,tedious,нудний,[],2025-10-15 16:49:19.817,C2
+cmgs87c980056uxjzeicz5qcx,en,uk,tense,напружений,[],2025-10-15 16:49:19.817,C2
+cmgs87c980057uxjzrwh4mhaq,en,uk,thrifty,ощадливий,[],2025-10-15 16:49:19.817,C2
+cmgs87c980058uxjz9eknrir2,en,uk,timid,боязкий,[],2025-10-15 16:49:19.817,C2
+cmgs87c980059uxjzncr18ijk,en,uk,tolerant,толерантний,[],2025-10-15 16:49:19.817,C2
+cmgs87c98005auxjzu17f1hig,en,uk,tremendous,величезний,[],2025-10-15 16:49:19.817,C2
+cmgs8giio0000uxqaylcvztzh,pl,uk,ja,я,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0001uxqa6tu7r56i,pl,uk,ty,ти,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0002uxqa96svyv5r,pl,uk,on,він,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0003uxqak71xfb0w,pl,uk,ona,вона,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0004uxqaqzxbgcbf,pl,uk,ono,воно,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0005uxqab9uejrz8,pl,uk,my,ми,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0006uxqai6lzigip,pl,uk,wy,ви,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0007uxqaj6j61azy,pl,uk,oni,вони,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0008uxqa539uc6uy,pl,uk,one,вони,[],2025-10-15 16:56:27.839,A1
+cmgs8giio0009uxqagstofo1t,pl,uk,mój,мій,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000auxqa64epgbwj,pl,uk,moja,моя,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000buxqa1s830wnm,pl,uk,moje,моє,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000cuxqaojhm6l2m,pl,uk,twój,твій,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000duxqaq2cin1e0,pl,uk,twoja,твоя,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000euxqa98tbqnyv,pl,uk,twoje,твоє,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000fuxqat7vz81ux,pl,uk,jego,його,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000guxqasw6rq3yl,pl,uk,jej,її,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000huxqazedcxq12,pl,uk,nasz,наш,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000iuxqa43avpwrq,pl,uk,wasz,ваш,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000juxqaap6xkbyu,pl,uk,być,бути,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000kuxqaz52znjdc,pl,uk,mieć,мати,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000luxqa70pg616s,pl,uk,robić,робити,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000muxqab4zbycyi,pl,uk,iść,йти,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000nuxqacsh047ef,pl,uk,jeść,їсти,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000ouxqangytwlsh,pl,uk,pić,пити,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000puxqaprlvixr5,pl,uk,mówić,говорити,[],2025-10-15 16:56:27.839,A1
+cmgs8giio000quxqa2ied3nkh,pl,uk,rozumieć,розуміти,[],2025-10-15 16:56:27.839,A1
+cmgs8giip000ruxqa6i1583eh,pl,uk,czytać,читати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip000suxqatrg4arvx,pl,uk,pisać,писати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip000tuxqaaau19dv3,pl,uk,słuchać,слухати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip000uuxqaftqfh7pi,pl,uk,oglądać,дивитися,[],2025-10-15 16:56:27.839,A1
+cmgs8giip000vuxqa44yaiyfq,pl,uk,spać,спати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip000wuxqajfx8wp8e,pl,uk,wiedzieć,знати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip000xuxqaxy39vry3,pl,uk,znać,знати (когось),[],2025-10-15 16:56:27.839,A1
+cmgs8giip000yuxqaxgmpb03t,pl,uk,chcieć,хотіти,[],2025-10-15 16:56:27.839,A1
+cmgs8giip000zuxqak5lnua1p,pl,uk,móc,могти,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0010uxqax7lsr6yo,pl,uk,musieć,мусити,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0011uxqa0kmt6abc,pl,uk,kochać,кохати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0012uxqamijezohu,pl,uk,lubić,"подобатися, любити",[],2025-10-15 16:56:27.839,A1
+cmgs8giip0013uxqaw0mz5thx,pl,uk,pytać,питати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0014uxqan5uut4ja,pl,uk,odpowiadać,відповідати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0015uxqalp2bg1am,pl,uk,pracować,працювати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0016uxqaqp9tzioc,pl,uk,uczyć się,вчитися,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0017uxqalzpw51nu,pl,uk,kupić,купити,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0018uxqafrduclza,pl,uk,sprzedać,продати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0019uxqaw53q2u67,pl,uk,płacić,платити,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001auxqah74ba6jg,pl,uk,prosić,просити,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001buxqaa5ar6dtj,pl,uk,dziękować,дякувати,[],2025-10-15 16:56:27.839,B1
+cmgs8giip001cuxqaays2btzm,pl,uk,pomagać,допомагати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001duxqavsg09kx6,pl,uk,jechać,їхати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001euxqaqvcrnjii,pl,uk,wracać,повертатися,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001fuxqa7lynph8j,pl,uk,wchodzić,заходити,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001guxqaasl1nyam,pl,uk,wychodzić,виходити,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001huxqaujv13flo,pl,uk,otwierać,відкривати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001iuxqarhdktcms,pl,uk,zamykać,закривати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001juxqaaxvx22j7,pl,uk,brać,брати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001kuxqadldr13i8,pl,uk,dać,дати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001luxqa649z0s10,pl,uk,dostawać,отримувати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001muxqajv1b6xon,pl,uk,dom,будинок,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001nuxqa74eo02w8,pl,uk,mieszkanie,квартира,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001ouxqaqhnzf2of,pl,uk,lodówka,холодильник,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001puxqal33pf8q6,pl,uk,sklep,крамниця,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001quxqanti3wdbq,pl,uk,autobus,автобус,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001ruxqaog4fu9zi,pl,uk,pociąg,поїзд,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001suxqam7om86fl,pl,uk,matka,мати,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001tuxqaedn4pdep,pl,uk,ojciec,батько,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001uuxqaitrrs0wl,pl,uk,masło,масло,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001vuxqaq1r2vwcm,pl,uk,ser,сир,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001wuxqarlpu7axz,pl,uk,mięso,м’ясо,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001xuxqa1u27ebbm,pl,uk,owoc,фрукт,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001yuxqasxo2get5,pl,uk,warzywo,овоч,[],2025-10-15 16:56:27.839,A1
+cmgs8giip001zuxqam5407rof,pl,uk,ryż,рис,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0020uxqa2w18hfks,pl,uk,zupa,суп,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0021uxqa1t03vzky,pl,uk,sklepikarz,продавець,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0022uxqa1a20wjy4,pl,uk,dobry,добрий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0023uxqas4hf4d6x,pl,uk,zły,поганий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0024uxqacqojtgog,pl,uk,ładny,гарний,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0025uxqaxkppw2ir,pl,uk,wolny,"повільний, вільний",[],2025-10-15 16:56:27.839,A1
+cmgs8giip0026uxqahw9r7g3m,pl,uk,bliski,близький,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0027uxqakeew1y2k,pl,uk,daleki,далекий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0028uxqawgpc7re3,pl,uk,poniedziałek,понеділок,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0029uxqak9wc8lcj,pl,uk,wtorek,вівторок,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002auxqavqvfk4i8,pl,uk,środa,середа,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002buxqacl8dod0e,pl,uk,czwartek,четвер,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002cuxqaeslweulg,pl,uk,piątek,п’ятниця,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002duxqa2oa4k3rn,pl,uk,sobota,субота,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002euxqa84ifmzlk,pl,uk,niedziela,неділя,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002fuxqaqxhyftmz,pl,uk,styczeń,січень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002guxqa5pcir816,pl,uk,luty,лютий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002huxqau2y6of35,pl,uk,marzec,березень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002iuxqawtefi1g2,pl,uk,kwiecień,квітень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002juxqahbw4cm8d,pl,uk,maj,травень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002kuxqab0ddx2d8,pl,uk,czerwiec,червень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002luxqak0ptrtiy,pl,uk,lipiec,липень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002muxqaz2m4iuev,pl,uk,sierpień,серпень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002nuxqadmw1zdsj,pl,uk,wrzesień,вересень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002ouxqahqb07e9a,pl,uk,październik,жовтень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002puxqadr7oepxc,pl,uk,listopad,листопад,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002quxqat6wbj6e0,pl,uk,grudzień,грудень,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002ruxqaf5dx9cje,pl,uk,biały,білий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002suxqa2jk9db0d,pl,uk,czarny,чорний,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002tuxqalsjr1dq0,pl,uk,czerwony,червоний,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002uuxqawfawjuvl,pl,uk,zielony,зелений,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002vuxqa021gw6jf,pl,uk,niebieski,синій,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002wuxqa8qrqoqkb,pl,uk,żółty,жовтий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002xuxqa4lrudery,pl,uk,pomarańczowy,помаранчевий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002yuxqach8mr7ek,pl,uk,fioletowy,фіолетовий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip002zuxqa3a7tahf2,pl,uk,brązowy,коричневий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0030uxqazz239k3g,pl,uk,szary,сірий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0031uxqa68vnikio,pl,uk,różowy,рожевий,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0032uxqattfxu45p,pl,uk,zero,нуль,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0033uxqatvpple40,pl,uk,jeden,один,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0034uxqaj3mw5unm,pl,uk,dwa,два,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0035uxqamwccty69,pl,uk,trzy,три,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0036uxqaawzuebm9,pl,uk,cztery,чотири,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0037uxqanugfw3ky,pl,uk,pięć,п’ять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0038uxqakuuqwr5l,pl,uk,sześć,шість,[],2025-10-15 16:56:27.839,A1
+cmgs8giip0039uxqat5eie72q,pl,uk,siedem,сім,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003auxqaxwvmr3yc,pl,uk,osiem,вісім,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003buxqae90kh5g6,pl,uk,dziewięć,дев’ять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003cuxqarkl4mkym,pl,uk,dziesięć,десять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003duxqaowlqgd2f,pl,uk,jedenaście,одинадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003euxqanndy41cx,pl,uk,dwanaście,дванадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003fuxqal5dv1hcl,pl,uk,trzynaście,тринадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003guxqauvypi47i,pl,uk,czternaście,чотирнадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003huxqal9sg7e4e,pl,uk,piętnaście,п’ятнадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003iuxqav483oz03,pl,uk,szesnaście,шістнадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003juxqaq6vjfdq0,pl,uk,siedemnaście,сімнадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003kuxqagz764250,pl,uk,osiemnaście,вісімнадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003luxqa4r1fde4b,pl,uk,dziewiętnaście,дев’ятнадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003muxqadt0mpzb7,pl,uk,dwadzieścia,двадцять,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003nuxqa1kke2dck,pl,uk,cześć,привіт,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003ouxqatautyxsy,pl,uk,dzień dobry,добрий день,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003puxqaunbxjy6n,pl,uk,dobry wieczór,добрий вечір,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003quxqa249hehnn,pl,uk,przepraszam,перепрошую,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003ruxqaqn5sewly,pl,uk,ile to kosztuje?,скільки це коштує?,[],2025-10-15 16:56:27.839,A1
+cmgs8giip003suxqa3p7iwpqx,pl,uk,gdzie jest toaleta?,де туалет?,[],2025-10-15 16:56:27.839,A1
+cmgs8giiq003tuxqao32my72l,pl,uk,pomocy!,допоможіть!,[],2025-10-15 16:56:27.839,A1
+cmgs8giiq003uuxqaa6lstbwr,pl,uk,na zdrowie,будьте здорові,[],2025-10-15 16:56:27.839,A1
+cmgs8giiq003vuxqaafq6nesl,pl,uk,smacznego,смачного,[],2025-10-15 16:56:27.839,A1
+cmgs8ha3i0000uxrbyavst8qh,pl,uk,odwiedzać,відвідувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3i0001uxrbmotfhd23,pl,uk,zwiedzać,оглядати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3i0002uxrbzw5tr711,pl,uk,wynajmować,орендувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3i0003uxrbnq7ckrgf,pl,uk,rezerwować,бронювати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3i0004uxrbadhj2g5n,pl,uk,planować,планувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0005uxrbp2gq2nrl,pl,uk,gotować,готувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0006uxrbuj2i45wl,pl,uk,sprzątać,прибирати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0007uxrb1pvf5y1y,pl,uk,prasować,прасувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0008uxrbpsgl9pg3,pl,uk,prać,прати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0009uxrbqia4rnzo,pl,uk,naprawiać,ремонтувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000auxrb2gvo8g2z,pl,uk,zmieniać,змінювати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000buxrbxu6pj5bu,pl,uk,zatrudniać,наймати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000cuxrbt7t11hx5,pl,uk,zarabiać,заробляти,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000duxrb3drs6atk,pl,uk,oszczędzać,заощаджувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000euxrb05h8uu6w,pl,uk,pożyczać,позичати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000fuxrbus70gv9x,pl,uk,wysyłać,надсилати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000guxrb2q5vjtbz,pl,uk,odbierać,забирати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000huxrb7tgq7ylq,pl,uk,spotykać,зустрічати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000iuxrbsjlrdeqc,pl,uk,organizować,організовувати,[],2025-10-15 16:57:03.582,B1
+cmgs8ha3j000juxrb6y0ekech,pl,uk,wynosić,становити (коштувати),[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000kuxrbpllfezfu,pl,uk,zamawiać,замовляти,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000luxrb8erh6b7r,pl,uk,reklamować,"рекламувати, скаржитись",[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000muxrbux4dc8lw,pl,uk,korzystać,користуватися,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000nuxrb6j9rtq9e,pl,uk,ładować,заряджати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000ouxrbkc99017c,pl,uk,drukować,друкувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000puxrbkaizlfk2,pl,uk,nagrywać,записувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000quxrbod08k4p7,pl,uk,sprawdzać,перевіряти,[],2025-10-15 16:57:03.582,B1
+cmgs8ha3j000ruxrbj9405bt7,pl,uk,odwoływać,скасовувати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000suxrb2vcc1ktv,pl,uk,wynajem,оренда,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000tuxrboo154mly,pl,uk,rachunek,рахунок,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000uuxrbdu1jgtwb,pl,uk,faktura,фактура,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000vuxrby4ocyc63,pl,uk,umowa,договір,[],2025-10-15 16:57:03.582,B1
+cmgs8ha3j000wuxrb2gnrg5ai,pl,uk,przesyłka,посилка,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000xuxrbip2jdls4,pl,uk,poczta,пошта,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j000yuxrbut6mkfby,pl,uk,spotkanie,зустріч,[],2025-10-15 16:57:03.582,B1
+cmgs8ha3j000zuxrbm0b0xz93,pl,uk,zaproszenie,запрошення,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0010uxrbbfon8462,pl,uk,uroczystość,урочистість,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0011uxrb61lh0gdw,pl,uk,kierowca,водій,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0012uxrb1qxzhbdy,pl,uk,pasażer,пасажир,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0013uxrbg838h2j5,pl,uk,bagaż,багаж,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0014uxrbmzxwdc76,pl,uk,lot,рейс,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0015uxrbsgfpdfh2,pl,uk,recepcja,рецепція,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0016uxrbsorxwbpk,pl,uk,nocleg,ночівля,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0017uxrbaffpb40f,pl,uk,pokwitowanie,квитанція,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0018uxrbq48fikhv,pl,uk,przejazd,проїзд,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0019uxrby8emz03h,pl,uk,trasa,маршрут,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001auxrbhj4go1kl,pl,uk,przystanek,зупинка,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001buxrbq0i7kgt8,pl,uk,karta,картка,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001cuxrbcqo80wxi,pl,uk,gotówka,готівка,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001duxrbivja9hcu,pl,uk,zawód,професія,[],2025-10-15 16:57:03.582,B1
+cmgs8ha3j001euxrbgov129n1,pl,uk,stanowisko,посада,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001fuxrb64pl0su7,pl,uk,godziny otwarcia,години роботи,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001guxrb81ae4bg1,pl,uk,termin,термін,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001huxrbmb860i1l,pl,uk,zabieg,процедура,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001iuxrbrzihqij9,pl,uk,opłata,оплата,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001juxrbdao8ax2o,pl,uk,zysk,прибуток,[],2025-10-15 16:57:03.582,C1
+cmgs8ha3j001kuxrbwyhpgd9m,pl,uk,strata,збиток,[],2025-10-15 16:57:03.582,C1
+cmgs8ha3j001luxrbpxwenhdj,pl,uk,szansa,шанс,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001muxrb0865mrkv,pl,uk,ryzyko,ризик,[],2025-10-15 16:57:03.582,C1
+cmgs8ha3j001nuxrbx7rbxle8,pl,uk,dowód osobisty,посвідчення особи,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001ouxrbvm90d27h,pl,uk,prawo jazdy,водійські права,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001puxrbiajlpkcs,pl,uk,ubezpieczenie,страхування,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001quxrbbesab1a2,pl,uk,objaw,симптом,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001ruxrbs7s3dqp4,pl,uk,badanie,обстеження,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001suxrbqqi73w39,pl,uk,recepta,рецепт,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001tuxrb1gyqbnwh,pl,uk,apteczka,аптечка,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001uuxrb2xjc1bhr,pl,uk,warunek,умова,[],2025-10-15 16:57:03.582,C1
+cmgs8ha3j001vuxrbpszuav0h,pl,uk,zasada,правило,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001wuxrbk8fibxgk,pl,uk,zgoda,згода,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j001xuxrb8r34aiqz,pl,uk,sprzęt,обладнання,[],2025-10-15 16:57:03.582,C1
+cmgs8ha3j001yuxrb06vmboy9,pl,uk,oprogramowanie,програмне забезпечення,[],2025-10-15 16:57:03.582,C1
+cmgs8ha3j001zuxrb8bwd8m1v,pl,uk,hasło,пароль,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0020uxrb0xlzs02q,pl,uk,konto,обліковий запис,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0021uxrbwt1gt55o,pl,uk,wygodny,зручний,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0022uxrbo37mvmnw,pl,uk,sprawny,справний,[],2025-10-15 16:57:03.582,C1
+cmgs8ha3j0023uxrb5mgxznj3,pl,uk,uszkodzony,пошкоджений,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0024uxrb4upe4596,pl,uk,pilny,терміновий,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0025uxrb3zqa2ai8,pl,uk,dostępny,доступний,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0026uxrb4oyum2i3,pl,uk,zajęty,зайнятий,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0027uxrbadwvpcef,pl,uk,wolny,вільний,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0028uxrbe4xpt0ag,pl,uk,prawidłowy,правильний,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j0029uxrb690pwtko,pl,uk,błędny,помилковий,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j002auxrbkzk2wlsn,pl,uk,szczególny,особливий,[],2025-10-15 16:57:03.582,C2
+cmgs8ha3j002buxrbz1f6m5u7,pl,uk,zwykły,звичайний,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3j002cuxrbu3dllkzr,pl,uk,stały,постійний,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002duxrbudu667ne,pl,uk,niezbędny,необхідний,[],2025-10-15 16:57:03.582,C2
+cmgs8ha3k002euxrbwyq1pp7i,pl,uk,czy mogę prosić o...?,чи можу попросити ...?,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002fuxrb5bcgyi96,pl,uk,to nie działa,це не працює,[],2025-10-15 16:57:03.582,C1
+cmgs8ha3k002guxrbyxd4nz3p,pl,uk,mam problem z...,маю проблему з ...,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002huxrbkrjd4rvn,pl,uk,czy jest dostępne?,чи доступно?,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002iuxrba3jw76vb,pl,uk,chciałbym zarezerwować,хотів би забронювати,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002juxrb0hnrytv4,pl,uk,ile czasu to zajmie?,скільки часу це займе?,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002kuxrbf1cjjnuc,pl,uk,czy akceptujecie karty?,ви приймаєте картки?,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002luxrbty5dpcqs,pl,uk,proszę o potwierdzenie,"будь ласка, підтвердіть",[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002muxrb07elv65j,pl,uk,czy mogę otrzymać fakturę?,чи можу отримати фактуру?,[],2025-10-15 16:57:03.582,A2
+cmgs8ha3k002nuxrbrd3r7eqh,pl,uk,gdzie mogę odebrać?,де можу забрати?,[],2025-10-15 16:57:03.582,A2
+cmgs8lq3h0000uxujotmqeayi,pl,uk,dyskutować,дискутувати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0001uxujlgcid0ne,pl,uk,decydować,вирішувати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0002uxujszpml3t1,pl,uk,zgadzać się,погоджуватись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0003uxujk2gtvxxk,pl,uk,sprzeczać się,сперечатись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0004uxujjfwz81tr,pl,uk,zachowywać się,поводитись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0005uxuj7qgoviyk,pl,uk,wspominać,згадувати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0006uxuj5vtyizd4,pl,uk,narzekać,скаржитись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0007uxuj8gvef61o,pl,uk,tłumaczyć,"пояснювати, перекладати",[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0008uxujcjr9ms78,pl,uk,żartować,жартувати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h0009uxujr6ulxm6q,pl,uk,wyobrażać sobie,уявляти собі,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h000auxujyr6n5eqd,pl,uk,odkładać,відкладати,[],2025-10-15 17:00:30.941,C1
+cmgs8lq3h000buxuj724q5cwh,pl,uk,pojawiać się,з’являтись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h000cuxujk5d9lr3l,pl,uk,zauważać,помічати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h000duxujct27j78h,pl,uk,udawać,удавати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h000euxujxyfwuab1,pl,uk,ufać,довіряти,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h000fuxujaq4v2160,pl,uk,podejmować,"піднімати, приймати",[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h000guxujr526vody,pl,uk,dotyczyć,стосуватись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h000huxuj8zixvni6,pl,uk,działać,діяти,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3h000iuxuj3x66ju7e,pl,uk,zajmować się,займатись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000juxujlbgjyxvr,pl,uk,starać się,намагатись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000kuxujnio24na4,pl,uk,podobać się,подобатись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000luxuj208ylxti,pl,uk,martwić się,хвилюватись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000muxuj5ss7vg3n,pl,uk,cieszyć się,радіти,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000nuxujt55d7zvi,pl,uk,nudzić się,нудьгувати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000ouxuje8b0d35c,pl,uk,bać się,боятись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000puxujki25eu2e,pl,uk,cieszyć kogoś,тішити когось,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000quxujbzhk7hcy,pl,uk,denerwować,дратувати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000ruxujqx5q8bu7,pl,uk,zaskakiwać,дивувати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000suxujchuzchzl,pl,uk,kłamać,брехати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000tuxujd5suzhqd,pl,uk,żegnać się,прощатись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000uuxuj1yrphjm0,pl,uk,palić,курити,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000vuxuj1m5dsbfx,pl,uk,dbać,піклуватись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000wuxujwed7m66i,pl,uk,korzystać,користуватись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000xuxuj1jswl36n,pl,uk,dotrzymywać,дотримуватись,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000yuxujjj9flak4,pl,uk,przyzwyczajać się,звикати,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i000zuxuj7563fjbs,pl,uk,wątpić,сумніватись,[],2025-10-15 17:00:30.941,B2
+cmgs8lq3i0010uxuju2vcyy02,pl,uk,sztuka,мистецтво,[],2025-10-15 17:00:30.941,B2
+cmgs8lq3i0011uxujbchy2dpf,pl,uk,wystawa,виставка,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0012uxujok5h4qw7,pl,uk,kino,кіно,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0013uxuj2lsml158,pl,uk,piosenka,пісня,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0014uxuj6f93jpep,pl,uk,wiadomość,новина,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0015uxujjbg4ahbe,pl,uk,artykuł,стаття,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0016uxujtd99rtyo,pl,uk,czasopismo,журнал,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0017uxujnfliow62,pl,uk,wiadomości,новини,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0018uxuj3dlfna0w,pl,uk,przyjaciel,друг,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0019uxujjgutukie,pl,uk,znajomy,знайомий,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001auxujc8vnwz3u,pl,uk,relacja,стосунки,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001buxuj8vsdbrjw,pl,uk,nadzieja,надія,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001cuxujd2doojfm,pl,uk,miłość,любов,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001duxuja454brc1,pl,uk,nienawiść,ненависть,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001euxuj601spm36,pl,uk,kariera,кар’єра,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001fuxuje09vpbid,pl,uk,zarobki,заробіток,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001guxuj1rb5mwex,pl,uk,firma,компанія,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001huxujxlkwyhe9,pl,uk,kolega z pracy,колега по роботі,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001iuxujd6d7rs2a,pl,uk,obowiązek,обов’язок,[],2025-10-15 17:00:30.941,B2
+cmgs8lq3i001juxujxymi2oqj,pl,uk,szef,шеф,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001kuxujwxy5b2wk,pl,uk,projekt,проект,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001luxuj4zs7r8sh,pl,uk,rezultat,результат,[],2025-10-15 17:00:30.941,B2
+cmgs8lq3i001muxuj9efk7moe,pl,uk,czas wolny,вільний час,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001nuxujvy35zut9,pl,uk,przygoda,пригода,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001ouxujyj693ppz,pl,uk,rozrywka,розвага,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001puxujnj16hjwo,pl,uk,wycieczka,екскурсія,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001quxuj2b6u99v4,pl,uk,wakacje,відпустка,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001ruxuja0e4thbz,pl,uk,zabawa,забава,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001suxujzjf53ai7,pl,uk,leniwy,ледачий,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001tuxujo74y4lz9,pl,uk,energiczny,енергійний,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i001uuxuj1d63na1s,pl,uk,odpowiedzialny,відповідальний,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001vuxuj7u3ynfo2,pl,uk,nieśmiały,сором’язливий,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001wuxuj2f2egli3,pl,uk,odważny,сміливий,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i001xuxuj9lno3hz3,pl,uk,spokojny,спокійний,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i001yuxujibhn48ni,pl,uk,nerwowy,нервовий,[],2025-10-15 17:00:30.941,C1
+cmgs8lq3i001zuxuj6rf0mq6i,pl,uk,zadowolony,задоволений,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0020uxujzpd6q5x0,pl,uk,szczery,щирий,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i0021uxujcbm914l0,pl,uk,wesoły,веселий,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0022uxuj8syyghz4,pl,uk,smutny,сумний,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i0023uxujq5z8rx4v,pl,uk,ambitny,амбітний,[],2025-10-15 17:00:30.941,C1
+cmgs8lq3i0024uxujgba80n9s,pl,uk,pewny siebie,впевнений у собі,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i0025uxujdajhewdh,pl,uk,zorganizowany,організований,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i0026uxujkpq8t479,pl,uk,lojalny,вірний,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i0027uxujbon3ekpt,pl,uk,życzliwy,доброжичливий,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i0028uxujbg3j0j71,pl,uk,niezależny,незалежний,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i0029uxujmdaju2xu,pl,uk,punktualny,пунктуальний,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002auxujxve0rmbc,pl,uk,zdolny,здібний,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i002buxujrwisriwv,pl,uk,cierpliwy,терплячий,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i002cuxujwwru0shx,pl,uk,jak uważasz?,як ти вважаєш?,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002duxujtaeubqnr,pl,uk,moim zdaniem,на мою думку,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002euxujbxmhirwx,pl,uk,masz rację,ти маєш рацію,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002fuxujdhimppwr,pl,uk,nie zgadzam się,я не згоден,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002guxuj4mn5rtmv,pl,uk,nie mam pojęcia,не маю уявлення,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002huxujrtgpj37j,pl,uk,to zależy,це залежить,[],2025-10-15 17:00:30.941,C2
+cmgs8lq3i002iuxujoqf3yohd,pl,uk,na pewno,напевно,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002juxuj3bjrzsu7,pl,uk,bez wątpienia,без сумніву,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002kuxujnl0dnvuu,pl,uk,w porządku,гаразд,[],2025-10-15 17:00:30.941,B1
+cmgs8lq3i002luxujj41mcm84,pl,uk,zgadzam się z tobą,згоден з тобою,[],2025-10-15 17:00:30.941,B1
+cmgs8me1g0000uxvhwchdnhej,pl,uk,rozwiązywać,вирішувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0001uxvh26unv32b,pl,uk,doświadczać,досвідчувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0002uxvhxtvnaw6s,pl,uk,negocjować,вести переговори,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0003uxvhkklayw7a,pl,uk,realizować,реалізовувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0004uxvh6i1rgwbl,pl,uk,uwzględniać,враховувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0005uxvh5ikiy6at,pl,uk,przyznać,визнати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0006uxvhpot5eza6,pl,uk,oszacować,оцінити,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0007uxvhlh8tdzcx,pl,uk,posiadać,володіти,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0008uxvhnpcqbxyj,pl,uk,obejmować,охоплювати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0009uxvh0c0s2ipp,pl,uk,ograniczać,обмежувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000auxvhrssez1i2,pl,uk,odnosić się,стосуватись,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000buxvhuleh8xku,pl,uk,pochodzić,походити,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000cuxvh80l8vbyk,pl,uk,składać się,складатися,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000duxvhwcjlnnxa,pl,uk,uzależniać,залежати від,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000euxvh03bqhd5y,pl,uk,zależeć,залежати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000fuxvhlayl4d9h,pl,uk,wyjaśniać,пояснювати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000guxvhczx921xh,pl,uk,tworzyć,створювати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000huxvhcjj5ie3j,pl,uk,dążyć,прагнути,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000iuxvhhhsozdhr,pl,uk,poradzić sobie,впоратися,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000juxvhdbbo99uv,pl,uk,oszczędzać,економити,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000kuxvhvx7gj8pd,pl,uk,opanować,оволодіти,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000luxvh1jfpd668,pl,uk,doceniać,цінувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000muxvh8lf5xee7,pl,uk,wspierać,підтримувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000nuxvhdqpyt1xe,pl,uk,zrezygnować,відмовитись,[],2025-10-15 17:01:01.973,C1
+cmgs8me1h000ouxvhehlusnuu,pl,uk,zaufać,довіритись,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000puxvhi7gqgnw3,pl,uk,podkreślać,підкреслювати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000quxvhhqry32vw,pl,uk,przyznać się,зізнатись,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000ruxvhwxfrnb76,pl,uk,zasugerować,"запропонувати, натякнути",[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000suxvhpzmu473o,pl,uk,wykonywać,виконувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000tuxvhh8wsm7sb,pl,uk,udzielać,надавати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000uuxvhlpeagpvx,pl,uk,zwiększać,збільшувати,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000vuxvhce7mnthq,pl,uk,społeczność,спільнота,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000wuxvh9w8sw8fn,pl,uk,dziedzina,галузь,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000xuxvhzc6niyiu,pl,uk,rozwój,розвиток,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000yuxvhv9ifrq66,pl,uk,pewność,впевненість,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h000zuxvhpkgccjbk,pl,uk,motywacja,мотивація,[],2025-10-15 17:01:01.973,C1
+cmgs8me1h0010uxvhzhqgl37e,pl,uk,postawa,ставлення,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0011uxvh4ucv4wj3,pl,uk,wpływ,вплив,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0012uxvh69stphrr,pl,uk,wartość,цінність,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0013uxvh9nbkmlvl,pl,uk,bezpieczeństwo,безпека,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0014uxvho0it4s1q,pl,uk,zagrożenie,загроза,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0015uxvhnlwhr4wb,pl,uk,zjawisko,явище,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0016uxvhzi4ynobr,pl,uk,skutek,наслідок,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0017uxvhmellbvnw,pl,uk,sytuacja,ситуація,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0018uxvhdtoapcvg,pl,uk,okoliczność,обставина,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0019uxvhddltnbux,pl,uk,fakt,факт,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001auxvhw7g0xd7t,pl,uk,argument,аргумент,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001buxvhe6qy3pz8,pl,uk,porównanie,порівняння,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001cuxvh6bbu21uf,pl,uk,postęp,прогрес,[],2025-10-15 17:01:01.973,C1
+cmgs8me1h001duxvhk00gic5b,pl,uk,prawo,право,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001euxvhysfd2yc6,pl,uk,sprawiedliwość,справедливість,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001fuxvhsseqzn3i,pl,uk,społeczność lokalna,місцева спільнота,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001guxvhe0eh40k0,pl,uk,rynek pracy,ринок праці,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001huxvhmtvp2jvz,pl,uk,środowisko,середовище,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001iuxvhwaxjvhep,pl,uk,przyroda,природа,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001juxvhk4cz68vn,pl,uk,energia,енергія,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001kuxvh5jfezzxx,pl,uk,religia,релігія,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001luxvhhx2qhx2c,pl,uk,świadomy,свідомий,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001muxvhmf49zz39,pl,uk,aktywny,активний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001nuxvhgxcssx49,pl,uk,bierny,пасивний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001ouxvhph2ujjsd,pl,uk,doświadczony,досвідчений,[],2025-10-15 17:01:01.973,C2
+cmgs8me1h001puxvhkppmtlcz,pl,uk,inteligentny,розумний,[],2025-10-15 17:01:01.973,C2
+cmgs8me1h001quxvh22u8lvpd,pl,uk,racjonalny,раціональний,[],2025-10-15 17:01:01.973,C2
+cmgs8me1h001ruxvhwb1q1am1,pl,uk,emocjonalny,емоційний,[],2025-10-15 17:01:01.973,C2
+cmgs8me1h001suxvh36g705vi,pl,uk,twórczy,творчий,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001tuxvhfydjkf0c,pl,uk,samodzielny,самостійний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001uuxvh5kyz80uz,pl,uk,odpowiedni,відповідний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001vuxvhz9vk6ojo,pl,uk,współczesny,сучасний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001wuxvhchb2jjq0,pl,uk,sprawiedliwy,справедливий,[],2025-10-15 17:01:01.973,C2
+cmgs8me1h001xuxvhfc504pzv,pl,uk,konieczny,необхідний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001yuxvhqz43427z,pl,uk,niewinny,невинний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h001zuxvhxs0o7d2o,pl,uk,zależny,залежний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0020uxvhp5xowme2,pl,uk,zadowalający,задовільний,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0021uxvhcvf19tpa,pl,uk,moim zdaniem to zależy od sytuacji,"на мою думку, це залежить від ситуації",[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0022uxvhii8x5v0d,pl,uk,"nie jestem pewien, ale...","я не впевнений, але...",[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0023uxvhsm930pep,pl,uk,z jednej strony... z drugiej strony...,з одного боку... з іншого боку...,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0024uxvhfe9p19ms,pl,uk,"trzeba przyznać, że...","треба визнати, що...",[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0025uxvh0przqazt,pl,uk,"wydaje mi się, że...","мені здається, що...",[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0026uxvhhcd2q33f,pl,uk,"muszę przyznać, że...","мусив визнати, що...",[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0027uxvhuiu5349n,pl,uk,nie mam nic przeciwko temu,не маю нічого проти цього,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0028uxvhdoppj9ay,pl,uk,nie do końca się zgadzam,не зовсім згоден,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h0029uxvh21adeoo7,pl,uk,jeśli dobrze rozumiem...,якщо я правильно розумію...,[],2025-10-15 17:01:01.973,B2
+cmgs8me1h002auxvhtu8qi6ns,pl,uk,na dłuższą metę,в довгостроковій перспективі,[],2025-10-15 17:01:01.973,B2
+cmgs906kd0000ux1l8iospz1i,pl,uk,mam ochotę na kawę,маю охоту на каву,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0001ux1lzw0vz6rr,pl,uk,nie chce mi się,не хочеться мені,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0002ux1ldogvrrx9,pl,uk,coś poszło nie tak,щось пішло не так,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0003ux1lm0scw291,pl,uk,nie mam pojęcia,не маю поняття,[],2025-10-15 17:11:45.469,C2
+cmgs906ke0004ux1lv7x7b08q,pl,uk,jestem pewien,я є певен,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0005ux1lpolh7k0c,pl,uk,to zależy od ciebie,це залежить від тебе,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0006ux1lloq0373b,pl,uk,nie jestem pewien,не є певен,[],2025-10-15 17:11:45.469,C2
+cmgs906ke0007ux1lonxniwa7,pl,uk,mam nadzieję,маю надію,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0008ux1lsx12t9kf,pl,uk,nie ma sprawy,нема справи,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0009ux1l9yvgfn81,pl,uk,wszystko w porządku,все в порядку,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000aux1lljfa0x5n,pl,uk,mam dość,маю досить,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000bux1l2n5ktvl8,pl,uk,daj spokój,дай спокій,[],2025-10-15 17:11:45.469,C2
+cmgs906ke000cux1lduvyxyw2,pl,uk,nic nie szkodzi,ніч не шкодить,[],2025-10-15 17:11:45.469,C2
+cmgs906ke000dux1lqvvtq7u8,pl,uk,nie mam czasu,не маю часу,[],2025-10-15 17:11:45.469,C1
+cmgs906ke000eux1lofmf6ref,pl,uk,czy mogę spróbować,чи можу спробувати,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000fux1l6zisp915,pl,uk,muszę się zastanowić,мушу себе замислити,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000gux1l3zbt2lmp,pl,uk,to nie ma sensu,це не має сенсу,[],2025-10-15 17:11:45.469,C2
+cmgs906ke000hux1lwsdlasi1,pl,uk,to jest możliwe,це є можливе,[],2025-10-15 17:11:45.469,C2
+cmgs906ke000iux1l0bew3qfs,pl,uk,zobaczymy jutro,побачимо завтра,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000jux1lg4062beu,pl,uk,masz rację,маєш рацію,[],2025-10-15 17:11:45.469,C1
+cmgs906ke000kux1lozpxsn8j,pl,uk,nie zgadzam się,не погоджуюся,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000lux1lz23dqz0l,pl,uk,mam pytanie,маю питання,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000mux1lt4jaqz5y,pl,uk,to nie jest ważne,це не є важливе,[],2025-10-15 17:11:45.469,C2
+cmgs906ke000nux1lztg7id91,pl,uk,czuję się dobrze,почуваюся добре,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000oux1l6hocgweg,pl,uk,czuję się źle,почуваюся погано,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000pux1lus0gz8a2,pl,uk,idę spać,йду спати,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000qux1lek7pzo7i,pl,uk,wstaję rano,встаю рано,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000rux1l1hyumqz1,pl,uk,idę do pracy,йду до роботи,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000sux1l2m67w6lo,pl,uk,wracam do domu,повертаюся до дому,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000tux1lxuoq3752,pl,uk,robię zakupy,роблю покупки,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000uux1ls2642l3q,pl,uk,sprzątam mieszkanie,прибираю квартиру,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000vux1lbt9pysqr,pl,uk,gotuję obiad,готую обід,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000wux1l3vcqoqyd,pl,uk,oglądam film,дивлюся фільм,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000xux1lj1miam8x,pl,uk,czytam książkę,читаю книжку,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000yux1lagazx6fw,pl,uk,uczę się polskiego,вчуся польської,[],2025-10-15 17:11:45.469,B1
+cmgs906ke000zux1l5k6d955o,pl,uk,piszę e-mail,пишу електронну пошту,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0010ux1ld7b3c72m,pl,uk,dzwonię do mamy,дзвоню до мами,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0011ux1llv11llpr,pl,uk,czekam na autobus,чекаю на автобус,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0012ux1l7os9s48c,pl,uk,jadę do miasta,їду до міста,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0013ux1lznmeb4jw,pl,uk,chodzę na siłownię,ходжу на тренажерку,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0014ux1lbpqr3die,pl,uk,spędzam czas z rodziną,проводжу час з родиною,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0015ux1lgysgoeja,pl,uk,spotykam się z przyjaciółmi,зустрічаюся з друзями,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0016ux1l8pj9fx8a,pl,uk,odpoczywam w domu,відпочиваю вдома,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0017ux1luxurodg4,pl,uk,biorę prysznic,беру душ,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0018ux1lpi0ovpx2,pl,uk,myję zęby,мию зуби,[],2025-10-15 17:11:45.469,B1
+cmgs906ke0019ux1l4lsknliw,pl,uk,robię śniadanie,роблю сніданок,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001aux1lvnywvn8g,pl,uk,idę na spacer,йду на прогулянку,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001bux1lto2eqmid,pl,uk,chodzę do sklepu,ходжу до магазину,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001cux1liwjkk7cj,pl,uk,robię pranie,роблю прання,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001dux1lranmokh5,pl,uk,oglądam wiadomości,дивлюся новини,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001eux1ldcvc2gs0,pl,uk,piszę wiadomość,пишу повідомлення,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001fux1lbqn6d3g3,pl,uk,czy mogę pomóc,чи можу допомогти,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001gux1l88nxa8m7,pl,uk,czy wszystko dobrze,чи все добре,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001hux1lo1ycuo8r,pl,uk,nie rozumiem,не розумію,[],2025-10-15 17:11:45.469,B1
+cmgs906ke001iux1lvzxziakj,pl,uk,powtórz proszę,повтори будь ласка,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001jux1lnheazrwe,pl,uk,proszę mówić wolniej,будь ласка говорити повільніше,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001kux1llh67c0c0,pl,uk,gdzie jest toaleta,де є туалет,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001lux1lnr0ps986,pl,uk,ile to kosztuje,скільки це коштує,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001mux1l5z82nq0g,pl,uk,czy to jest daleko,чи це є далеко,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001nux1lc9jbpg1r,pl,uk,czy mogę zapłacić kartą,чи можу заплатити карткою,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001oux1ltrog2wlh,pl,uk,czy mogę usiąść,чи можу сісти,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001pux1l43srdzkt,pl,uk,wszystko jasne,все ясне,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001qux1l3i6gbtz2,pl,uk,mam problem,маю проблему,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001rux1l8shtlaq7,pl,uk,jestem zajęty,я є зайнятий,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001sux1lyme1psew,pl,uk,czy mogę zadzwonić później,чи можу подзвонити пізніше,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001tux1ly16e1vbj,pl,uk,zaraz wracam,зараз повертаюсь,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001uux1lboi8m2bt,pl,uk,nie wiem,не знаю,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001vux1lrwbaytrt,pl,uk,to jest dobre,це є добре,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001wux1ldql88xaq,pl,uk,to jest złe,це є погане,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001xux1lpv5z5num,pl,uk,to jest drogie,це є дороге,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001yux1ljqin7lqn,pl,uk,to jest tanie,це є дешеве,[],2025-10-15 17:11:45.469,B1
+cmgs906kf001zux1l7u7zw7tg,pl,uk,jestem głodny,я є голодний,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0020ux1ln1wt0g37,pl,uk,jestem spragniony,я є спраглий,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0021ux1lvzcmpreg,pl,uk,jestem zmęczony,я є втомлений,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0022ux1loyifnven,pl,uk,jestem chory,я є хворий,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0023ux1l881h1oi6,pl,uk,jestem szczęśliwy,я є щасливий,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0024ux1lbspptngc,pl,uk,jestem smutny,я є сумний,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0025ux1ljmimaie6,pl,uk,mam wolny czas,маю вільний час,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0026ux1lt98iel6u,pl,uk,nie mam ochoty,не маю охоти,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0027ux1lja1m98dx,pl,uk,mam pomysł,маю ідею,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0028ux1l4fx3030i,pl,uk,nie pamiętam,не пам’ятаю,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0029ux1lrnzpb0lu,pl,uk,zapomniałem,забув,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002aux1l7zi8zhdh,pl,uk,spieszę się,поспішаюся,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002bux1lketzb2x3,pl,uk,nie mogę teraz,не можу зараз,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002cux1l90tkh40e,pl,uk,jestem gotowy,я є готовий,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002dux1lxrri9eq7,pl,uk,czy jesteś gotowy,чи є ти готовий,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002eux1lw608eet3,pl,uk,zaczynam pracę,починаю роботу,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002fux1l73eyp5sv,pl,uk,kończę pracę,закінчую роботу,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002gux1laus97wd4,pl,uk,mam spotkanie,маю зустріч,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002hux1lrfkdzeoe,pl,uk,muszę iść,мушу йти,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002iux1l37opvkqy,pl,uk,chodź ze mną,ходи зі мною,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002jux1lburhb8ph,pl,uk,co się stało,що сталося,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002kux1l30nyjyz1,pl,uk,czy wszystko w porządku,чи все в порядку,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002lux1l622f9u1u,pl,uk,nie przejmuj się,не переймайся,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002mux1lk4n9n79c,pl,uk,nic się nie stało,ніч не сталося,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002nux1lvslz0cd5,pl,uk,cieszę się,радію,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002oux1liwfymzqn,pl,uk,boję się,боюся,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002pux1l6fl9uddj,pl,uk,nudzę się,нудьгую,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002qux1lc8kqoue5,pl,uk,czekaj chwilę,почекай хвилю,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002rux1lzpkz8sqc,pl,uk,zaraz będę,зараз буду,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002sux1ldoinr5if,pl,uk,jestem w drodze,я є в дорозі,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002tux1l6tmimp8f,pl,uk,nie mogę znaleźć,не можу знайти,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002uux1ls0w7uz8o,pl,uk,czy mogę wejść,чи можу увійти,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002vux1lc86t2vhv,pl,uk,proszę chwilę poczekać,будь ласка хвилю почекати,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002wux1lgui9vw4y,pl,uk,mam pytanie do ciebie,маю питання до тебе,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002xux1lok6kg8cc,pl,uk,czy możesz mi pomóc,чи можеш мені допомогти,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002yux1l7iyd73j3,pl,uk,nie wiem jak to zrobić,не знаю як це зробити,[],2025-10-15 17:11:45.469,B1
+cmgs906kf002zux1lpzxcc8tj,pl,uk,co to znaczy,що це значить,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0030ux1l2udywnuv,pl,uk,czy możesz powtórzyć,чи можеш повторити,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0031ux1luotouwa4,pl,uk,czy to jest trudne,чи це є складне,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0032ux1lf3v3fyej,pl,uk,czy to jest łatwe,чи це є легке,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0033ux1l6pdkvl3s,pl,uk,to jest ciekawe,це є цікаве,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0034ux1ldyyfnc8b,pl,uk,to jest nudne,це є нудне,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0035ux1lhs4r0v7h,pl,uk,to jest śmieszne,це є смішне,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0036ux1l7vgjfi0x,pl,uk,to jest poważne,це є серйозне,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0037ux1lpobpvfw4,pl,uk,mam problem z komputerem,маю проблему з комп’ютером,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0038ux1l04ekkj8y,pl,uk,nie działa internet,не працює інтернет,[],2025-10-15 17:11:45.469,B1
+cmgs906kf0039ux1llsml55nh,pl,uk,zgubiłem klucz,загубив ключ,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003aux1lowy57w7k,pl,uk,potrzebuję pomocy,потребую допомоги,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003bux1lqryp11et,pl,uk,czy możesz poczekać chwilę,чи можеш почекати хвилю,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003cux1ll8bqizim,pl,uk,mam pytanie techniczne,маю питання технічне,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003dux1l9ozmm92m,pl,uk,czy wszystko działa,чи все працює,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003eux1luqtjpykv,pl,uk,to jest nowy projekt,це є новий проєкт,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003fux1loeb8o3vb,pl,uk,idziemy do kina,йдемо до кіно,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003gux1l7plxki6n,pl,uk,idziemy na spacer,йдемо на прогулянку,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003hux1lvncrehiy,pl,uk,idziemy na zakupy,йдемо на покупки,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003iux1l7y4s0ib3,pl,uk,idziemy na obiad,йдемо на обід,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003jux1l6bxucw6u,pl,uk,idziemy na kawę,йдемо на каву,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003kux1ld05yi9w9,pl,uk,idziemy spać,йдемо спати,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003lux1l54v96ec1,pl,uk,co robisz wieczorem,що робиш вечором,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003mux1lcgfd0bpi,pl,uk,spotkajmy się jutro,зустріньмося завтра,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003nux1ly3csb9e0,pl,uk,będę później,буду пізніше,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003oux1l66nx8ibl,pl,uk,do zobaczenia jutro,до побачення завтра,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003pux1l75bcez6o,pl,uk,dziękuję bardzo,дякую дуже,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003qux1l3epnjbe5,pl,uk,bardzo mi przykro,дуже мені прикро,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003sux1low20rdzd,pl,uk,czuję się lepiej,почуваюся краще,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003tux1liqyi7n2u,pl,uk,czuję się gorzej,почуваюся гірше,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003uux1lkg0fsjcj,pl,uk,jest mi zimno,мені є холодно,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003vux1ljyz3bby6,pl,uk,jest mi gorąco,мені є гаряче,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003wux1lwitn91e8,pl,uk,jest mi przykro,мені є прикро,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003xux1lcvzegd1s,pl,uk,jest mi wstyd,мені є соромно,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003yux1lplypw1sj,pl,uk,mam nadzieję że tak,маю надію що так,[],2025-10-15 17:11:45.469,B1
+cmgs906kf003zux1lkwxr6q6a,pl,uk,mam nadzieję że nie,маю надію що ні,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0040ux1lnntfwlvf,pl,uk,to brzmi dobrze,це звучить добре,[],2025-10-15 17:11:45.469,C2
+cmgs906kg0041ux1l0pcrg0ke,pl,uk,to brzmi źle,це звучить погано,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0042ux1la4d04rdw,pl,uk,to mi się podoba,це мені подобається,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0043ux1lbnef7sky,pl,uk,to mi się nie podoba,це мені не подобається,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0044ux1l6af7tsac,pl,uk,czy mogę to zobaczyć,чи можу це побачити,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0045ux1l2pt3fcpz,pl,uk,czy mogę to kupić,чи можу це купити,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0046ux1lk7hkaai4,pl,uk,czy mogę to spróbować,чи можу це спробувати,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0047ux1lokd4buul,pl,uk,czy mogę to zatrzymać,чи можу це залишити,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0048ux1ls3o2oqqw,pl,uk,to jest świetne,це є чудове,[],2025-10-15 17:11:45.469,B1
+cmgs906kg0049ux1lry9b4soz,pl,uk,to jest wspaniałe,це є прекрасне,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004aux1lozx67rfm,pl,uk,to jest niesamowite,це є неймовірне,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004bux1lh6gizzic,pl,uk,to jest dziwne,це є дивне,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004cux1lr3fl18rk,pl,uk,to jest niemożliwe,це є неможливе,[],2025-10-15 17:11:45.469,C2
+cmgs906kg004dux1lirywpm51,pl,uk,to jest wystarczające,це є достатнє,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004eux1lixrfzdk7,pl,uk,to jest trudne do zrobienia,це є складне для зроблення,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004fux1lijgm35mi,pl,uk,czy możesz to wytłumaczyć,чи можеш це пояснити,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004gux1luphiv6ga,pl,uk,czy mogę coś zapytać,чи можу щось запитати,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004hux1ludlul21i,pl,uk,czy możesz mi pokazać,чи можеш мені показати,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004iux1liervatss,pl,uk,czy mogę użyć twojego telefonu,чи можу використати твій телефон,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004jux1l582fr0np,pl,uk,czy to działa,чи це працює,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004kux1lrbficfme,pl,uk,czy to jest nowe,чи це є нове,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004lux1ln5d82sio,pl,uk,czy to jest twoje,чи це є твоє,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004mux1l5w0qxhd4,pl,uk,czy to jest możliwe,чи це є можливе,[],2025-10-15 17:11:45.469,B1
+cmgs906kg004nux1lj7wtxinz,pl,uk,czy to jest potrzebne,чи це є потрібне,[],2025-10-15 17:11:45.469,B1
+cmgsbihmz0000uxag0kb905my,pl,uk,skromny,скромний,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00001uxagekv6k2a4,pl,uk,ostrożny,обережний,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00002uxaguu6lk55e,pl,uk,zaradny,кмітливий,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00003uxag00gdwzct,pl,uk,wytrwały,витривалий,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00004uxagv2mzreqv,pl,uk,rzetelny,добросовісний,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00005uxagydnqbzmx,pl,uk,uprzejmy,учтивий,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00006uxag573mr9wb,pl,uk,stanowczy,рішучий,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00007uxagx0c49njy,pl,uk,swobodny,вільний,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00008uxagbujgw0vt,pl,uk,bezpośredni,безпосередній,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00009uxag9t9s46vn,pl,uk,wrogi,ворожий,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000auxagmq3f2c12,pl,uk,lojalny,лояльний,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000buxaghd47fut0,pl,uk,obojętny,байдужий,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000cuxag4wg7g877,pl,uk,spięty,зажатий,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000duxaga6n1f57j,pl,uk,zdecydowany,рішучий,[],2025-10-15 18:21:58.859,C2
+cmgsbihn0000euxag6z5m5w7c,pl,uk,porządny,порядний,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000fuxagf8shwe1d,pl,uk,pewny,певний,[],2025-10-15 18:21:58.859,C2
+cmgsbihn0000guxag15cu1vg7,pl,uk,przyjazny,дружній,[],2025-10-15 18:21:58.859,C2
+cmgsbihn0000huxagmvp794yg,pl,uk,konkretny,конкретний,[],2025-10-15 18:21:58.859,C2
+cmgsbihn0000iuxagonqberxe,pl,uk,pomocny,корисний,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000juxaggw9btgsh,pl,uk,wylewny,відвертий,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000kuxagw8zuzmpz,pl,uk,negocjować,перемовлятись,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000luxagpx0kzfxm,pl,uk,zastosować,застосувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000muxagmwkk803k,pl,uk,wdrażać,впроваджувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000nuxag5d7smss8,pl,uk,przełożyć,перенести,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000ouxag116f3u4f,pl,uk,odwołać,скасувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000puxag06ptag1j,pl,uk,doprecyzować,уточнити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000quxagd7ffjs5e,pl,uk,nadzorować,наглядати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000ruxagmfdmgvyi,pl,uk,zabezpieczyć,забезпечити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000suxagsccbj7ay,pl,uk,zlekceważyć,знехтувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000tuxage7n5or12,pl,uk,wykluczyć,виключити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000uuxagsujxmatw,pl,uk,uwzględnić,врахувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000vuxagbteadi4t,pl,uk,przestrzegać,дотримуватись,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000wuxagh7ecwrs3,pl,uk,ocenić,оцінити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000xuxagr3hlwzt3,pl,uk,porównać,порівняти,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000yuxagoevaenjz,pl,uk,przewidzieć,передбачити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0000zuxagzjeq32oy,pl,uk,wyjaśnić,пояснити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00010uxag61vlgyjs,pl,uk,zidentyfikować,ідентифікувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00011uxag1pk103k1,pl,uk,założyć,припустити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00012uxag3m5i8f1h,pl,uk,ustalić,встановити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00013uxagza1jajrt,pl,uk,przekonać,переконати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00014uxagljhiy0p6,pl,uk,wznowić,відновити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00015uxagtujjmavt,pl,uk,przyspieszyć,прискорити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00016uxag8u159phs,pl,uk,spowolnić,сповільнити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00017uxagi0sgcnz6,pl,uk,ograniczyć,обмежити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00018uxagqghynjqi,pl,uk,poszerzyć,розширити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00019uxagoyxp4vme,pl,uk,sprostować,спростувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001auxaguev5m286,pl,uk,zaktualizować,оновити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001buxagfetpbn2w,pl,uk,wykazać,показати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001cuxagg62b8006,pl,uk,pochwalić,похвалити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001duxagalqpy8kz,pl,uk,uprzedzić,попередити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001euxagw1datzvw,pl,uk,zawahać się,заперечуватись,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001fuxagqpcehfsq,pl,uk,zaakceptować,прийняти,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001guxag4s7bq94b,pl,uk,odrzucić,відхилити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001huxagetxjfxqq,pl,uk,zaproponować,запропонувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001iuxag188un1vj,pl,uk,odpowiedzieć,відповісти,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001juxagti0xmues,pl,uk,przypuszczać,припускати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001kuxag1aourat8,pl,uk,namawiać,намовляти,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001luxagxmdgdscy,pl,uk,dostosować,пристосувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001muxagfzxtpvst,pl,uk,rozwiązać,розв’язати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001nuxagmze1vi1o,pl,uk,zabezpieczać,забезпечувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001ouxag81zpwxwk,pl,uk,rozważać,розмірковувати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001puxagbszouaow,pl,uk,dopilnować,додивитись,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001quxagzded9m3y,pl,uk,uzgodnić,узгодити,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001ruxagjeje6gv1,pl,uk,wahać się,вагатись,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001suxagq520xcec,pl,uk,zapobiegać,запобігати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001tuxag0mnt4jlq,pl,uk,wątpliwość,сумнів,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001uuxag5li2np48,pl,uk,sprzeczność,суперечність,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001vuxagej3edrbr,pl,uk,uzasadnienie,обґрунтування,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001wuxagnbqdfhib,pl,uk,porozumienie,порозуміння,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001xuxagq1n3fcgh,pl,uk,przyzwyczajenie,звичка,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001yuxagcofsle9k,pl,uk,przydział,розподіл,[],2025-10-15 18:21:58.859,C1
+cmgsbihn0001zuxagaug9mr5q,pl,uk,terminarz,розклад,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00020uxagubqn1d6t,pl,uk,potwierdzenie,підтвердження,[],2025-10-15 18:21:58.859,C1
+cmgsbihn00021uxags2scbhdm,pl,uk,dostęp,доступ,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10022uxaghcvyf99w,pl,uk,uprawnienia,повноваження,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10023uxagvbdxqw63,pl,uk,zależność,залежність,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10024uxagq1oqexlm,pl,uk,ustalenie,встановлення,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10025uxagmhy7579o,pl,uk,przepis,правило,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10026uxagzr9ey7im,pl,uk,ograniczenie,обмеження,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10027uxagyjmokt2h,pl,uk,rozszerzenie,розширення,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10028uxagpzxa1yhs,pl,uk,szczegół,деталь,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10029uxag9oy6bcc7,pl,uk,wersja,версія,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002auxag7ett1dob,pl,uk,konsultacja,консультація,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002buxagp9m79ehu,pl,uk,uwaga,увага,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002cuxagrtsjuurv,pl,uk,trudność,трудність,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002duxagtbxxfqb1,pl,uk,usterka,несправність,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002euxagji0d5iyw,pl,uk,awaria,поломка,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002fuxagekjbjpox,pl,uk,naprawa,ремонт,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002guxag7udxtl8g,pl,uk,wymiana,заміна,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002huxagqye4vcwi,pl,uk,oszczędność,економія,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002iuxag3vcyfzyo,pl,uk,wydatki,видатки,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002juxagv7q8wj1e,pl,uk,umowa,угода,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002kuxag9zofwebs,pl,uk,zobowiązanie,зобов’язання,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002luxaghswoq2zn,pl,uk,rozliczenie,розрахунок,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002muxag3gdsik6w,pl,uk,przelew,переказ,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002nuxagq5efb7f2,pl,uk,saldo,сальдо,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002ouxagyrbc4q7p,pl,uk,potrącenie,вирахування,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002puxagsj67gc6l,pl,uk,świadczenie,виплата,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002quxagz0ahb449,pl,uk,zapasy,запаси,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002ruxagg8ow54uy,pl,uk,harmonogram,графік,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002suxagdd77gdqd,pl,uk,priorytet,пріоритет,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002tuxagte61xyz7,pl,uk,pomiar,вимір,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002uuxag3ndqn62l,pl,uk,korzyść,користь,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002vuxagwu251k11,pl,uk,konflikt,конфлікт,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002wuxagajdh687b,pl,uk,porada,порада,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002xuxag207kipmw,pl,uk,nawyk,звичка,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002yuxagrq7198m3,pl,uk,napięcie,напруга,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1002zuxagjznmi14x,pl,uk,komfort,комфорт,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10030uxagqz1dtpmg,pl,uk,przeciążenie,перевантаження,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10031uxage1h2a65o,pl,uk,odporność,стійкість,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10032uxag9s6qea8f,pl,uk,równowaga,рівновага,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10033uxag4m8zdvhs,pl,uk,rozwiązanie,рішення,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10034uxagx9zoee8w,pl,uk,wskazówka,підказка,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10035uxagru9b885f,pl,uk,mam mieszane uczucia,маю змішані почуття,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10036uxag29peebw9,pl,uk,trudno powiedzieć,важко сказати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10037uxage7ffnv0g,pl,uk,jestem pod presją,я є під тиском,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10038uxaggv4ari2p,pl,uk,z całym szacunkiem,з усією повагою,[],2025-10-15 18:21:58.859,C2
+cmgsbihn10039uxagv5l3brce,pl,uk,muszę przyznać,мушу визнати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003auxagq7gm017m,pl,uk,nie mam wątpliwości,не маю сумнівів,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003buxagaznz9zyl,pl,uk,to nie wystarczy,це не вистачить,[],2025-10-15 18:21:58.859,C2
+cmgsbihn1003cuxagylzwjupr,pl,uk,to ma sens,це має сенс,[],2025-10-15 18:21:58.859,C2
+cmgsbihn1003duxagu1h9npkc,pl,uk,co proponujesz,що пропонуєш,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003euxagqkr2p59o,pl,uk,co sugerujesz,що пропонуєш,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003fuxagyqjjntho,pl,uk,na wszelki wypadek,на всякий випадок,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003guxagwjnuyidk,pl,uk,na dłuższą metę,на довшу мету,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003huxaggjn2vkot,pl,uk,w grę wchodzi,в гру входить,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003iuxag7tkr0yhm,pl,uk,weź pod uwagę,візьми до уваги,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003juxagph3znta0,pl,uk,biorę to pod uwagę,беру це до уваги,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003kuxagkb62re7m,pl,uk,dla świętego spokoju,для святого спокою,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003luxaggpsh4512,pl,uk,do rzeczy,до речі,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003muxagsian5yca,pl,uk,bez dwóch zdań,без двох слів,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003nuxag00hvcs2q,pl,uk,nie wykluczam,не виключаю,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003ouxagqnnh6vvl,pl,uk,po pierwsze,по-перше,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003puxagetbzoej3,pl,uk,po drugie,по-друге,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003quxagzht81p0y,pl,uk,jestem przekonany,я є переконаний,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003ruxagbywf5w46,pl,uk,zgadzam się częściowo,погоджуюся частково,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003suxagsg7ka4c7,pl,uk,to brzmi rozsądnie,це звучить розсудливо,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003tuxagb90a6ecv,pl,uk,sprawa jest pilna,справа є термінова,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003uuxagti13t9ra,pl,uk,bez pośpiechu,без поспіху,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003vuxag5jcai6rn,pl,uk,daj znać,дай знати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003wuxag8ulo8twg,pl,uk,od razu,відразу,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003xuxagrsne0j8e,pl,uk,nie teraz,не зараз,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003yuxag7k7tjfxx,pl,uk,za chwilę,за мить,[],2025-10-15 18:21:58.859,C1
+cmgsbihn1003zuxagtb22k69l,pl,uk,jak najszybciej,якнайшвидше,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10040uxag8upl6ijh,pl,uk,w miarę możliwości,в міру можливостей,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10041uxagwfllc97s,pl,uk,nie widzę problemu,не бачу проблеми,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10042uxagno9xki60,pl,uk,to wymaga czasu,це вимагає часу,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10043uxagxpbp5puh,pl,uk,to jest priorytet,це є пріоритет,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10044uxagbhnbxawk,pl,uk,to jest ryzyko,це є ризик,[],2025-10-15 18:21:58.859,C1
+cmgsbihn10045uxagcogm02z1,pl,uk,to się opłaca,це окупається,[],2025-10-15 18:21:58.859,C2
+cmgsbihn10046uxag0ri23u5d,pl,uk,to nie opłaca się,це не окупається,[],2025-10-15 18:21:58.859,C2
+cmgsbihn10047uxag6b0ovzy1,pl,uk,daj mi znać,дай мені знати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn20048uxagctk2gk3q,pl,uk,daj proszę znać,дай прошу знати,[],2025-10-15 18:21:58.859,C1
+cmgsbihn20049uxagwu3zaos3,pl,uk,mam propozycję,маю пропозицію,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004auxageiadwkx1,pl,uk,dobra robota,добра робота,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004buxagbzaogcq4,pl,uk,biorę odpowiedzialność,беру відповідальність,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004cuxag80573wth,pl,uk,mam zobowiązanie,маю зобов’язання,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004duxagf5j2by39,pl,uk,nie mam pewności,не маю певності,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004euxag3vpmo6yr,pl,uk,nie wykluczam tego,не виключаю цього,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004fuxag0ml6xm5b,pl,uk,nie zapominaj,не забувай,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004guxagv6170bbq,pl,uk,to priorytet teraz,це пріоритет зараз,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004huxagmvu9xc24,pl,uk,sprawdzę to,перевірю це,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004iuxag0c8qy531,pl,uk,zaktualizuję jutro,оновлю завтра,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004juxag58edbour,pl,uk,potrzebuję potwierdzenia,потребую підтвердження,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004kuxag8sja3qwa,pl,uk,brakuje szczegółów,бракує деталей,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004luxag8nlzgvio,pl,uk,przejdźmy dalej,перейдемо далі,[],2025-10-15 18:21:58.859,C1
+cmgsbihn2004muxag6fdix2lp,pl,uk,to moja decyzja,це моє рішення,[],2025-10-15 18:21:58.859,C1
+cmgsbkysm0000uxcu2uqqx4uq,pl,uk,bezbłędny,бездоганний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0001uxcu0ehljirt,pl,uk,bezkompromisowy,безкомпромісний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0002uxcuriryh232,pl,uk,bezstronny,неупереджений,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0003uxcuje9187i0,pl,uk,błyskotliwy,блискучий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0004uxcufuhhm206,pl,uk,chaotyczny,хаотичний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0005uxcuxbuv1v3i,pl,uk,ciekawski,допитливий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0006uxcuhn42arsb,pl,uk,dominujący,домінуючий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0007uxcuu3x13sue,pl,uk,elastyczny,гнучкий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0008uxcuj2wp8mhv,pl,uk,entuzjastyczny,ентузіазмований,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm0009uxcu312rye8s,pl,uk,fascynujący,захопливий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000auxcuuekoxxyr,pl,uk,gwałtowny,різкий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000buxcu38orxbc3,pl,uk,hojny,щедрий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000cuxcuk5142b2w,pl,uk,kompleksowy,комплексний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000duxcu89c32zlt,pl,uk,kreatywny,креативний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000euxcutumpthyq,pl,uk,miarodajny,показовий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000fuxcuuioywgyn,pl,uk,motywujący,мотивуючий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000guxcuf61oh7mx,pl,uk,nieoceniony,неоціненний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000huxcu6mrcxy3l,pl,uk,niesamowity,неймовірний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000iuxcub3dpzstg,pl,uk,niezwykły,незвичайний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000juxcugialck6y,pl,uk,obiektywny,об’єктивний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000kuxcugeisnwp7,pl,uk,oczywisty,очевидний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000luxcuivrnbnbh,pl,uk,ograniczony,обмежений,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000muxcu6tfwjg3m,pl,uk,opanowany,стриманий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000nuxcu1noywmwn,pl,uk,optymistyczny,оптимістичний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000ouxcuev456inz,pl,uk,oryginalny,оригінальний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysm000puxcumkl00xk4,pl,uk,oszczędny,економний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000quxcu9n60dkf3,pl,uk,otwarty,відкритий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000ruxcu7gu5ejqk,pl,uk,pesymistyczny,песимістичний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000suxcu5nf4bdkg,pl,uk,pozytywny,позитивний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000tuxcueahr97uc,pl,uk,praktyczny,практичний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000uuxcux9xzrcm5,pl,uk,rzetelny,сумлінний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000vuxcu2n5kxeg1,pl,uk,skuteczny,ефективний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000wuxcup5p4oxt2,pl,uk,spontaniczny,спонтанний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000xuxcusrimauhu,pl,uk,subtelny,тонкий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000yuxcu8jdqh39q,pl,uk,taktyczny,тактичний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn000zuxcu2kgzaaj4,pl,uk,tolerancyjny,толерантний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0010uxcuothk25zt,pl,uk,utalentowany,талановитий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0011uxcu98nzvga9,pl,uk,wyjątkowy,винятковий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0012uxcukwti9ppb,pl,uk,wyrozumiały,поблажливий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0013uxcuqaqqy34s,pl,uk,zaangażowany,залучений,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0014uxcu4khf2p2f,pl,uk,zrównoważony,врівноважений,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0015uxcu6z5vk711,pl,uk,absolutny,абсолютний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0016uxcugrfbqsfw,pl,uk,adekwatny,адекватний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0017uxcu2j3jdi2g,pl,uk,autentyczny,справжній,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0018uxcu40oct6l8,pl,uk,bezwzględny,безумовний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0019uxcu0zgyrj5l,pl,uk,bezinteresowny,безкорисливий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001auxcuxh47vapc,pl,uk,dynamiczny,динамічний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001buxcuur7dultt,pl,uk,formalny,формальний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001cuxcuxhwrkt5m,pl,uk,funkcjonalny,функціональний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001duxcu4ggkvfrm,pl,uk,fundamentalny,фундаментальний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001euxcurhzyyp1f,pl,uk,głęboki,глибокий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001fuxcuuo02tf2u,pl,uk,imponujący,вражаючий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001guxcu9mepnnka,pl,uk,inspirujący,надихаючий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001huxcudk89t599,pl,uk,intuicyjny,інтуїтивний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001iuxcuhaif8szv,pl,uk,intensywny,інтенсивний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001juxcutk5awwue,pl,uk,ironiczny,іронічний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001kuxcualp74jl3,pl,uk,komunikatywny,комунікабельний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001luxcuyngu5gzy,pl,uk,konstruktywny,конструктивний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001muxcua80viprx,pl,uk,korzystny,вигідний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001nuxcu7wyrs06s,pl,uk,minimalny,мінімальний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001ouxcu7nng05yg,pl,uk,maksymalny,максимальний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001puxcud64b4zjg,pl,uk,mocny,сильний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001quxcuiv1ikgt0,pl,uk,naturalny,природний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001ruxculrnsrbq5,pl,uk,niechętny,неохочий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001suxcu1irw80mx,pl,uk,niejasny,неясний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001tuxcuc6fydiwz,pl,uk,obowiązkowy,обов’язковий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001uuxcu7l34mqiy,pl,uk,przeciętny,середній,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001vuxcuf310hbfd,pl,uk,przekonujący,переконливий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001wuxcuq1m1bovi,pl,uk,prosty,простий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001xuxcuu2n2qdj0,pl,uk,rozsądny,розумний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001yuxcupn8e4t9c,pl,uk,systematyczny,систематичний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn001zuxcujjyt9wo3,pl,uk,uczuciowy,емоційний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0020uxcug1q1ordq,pl,uk,umiejętny,умілий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0021uxcu5nf00a1i,pl,uk,wiarygodny,достовірний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0022uxcuhu9e35je,pl,uk,wielostronny,багатосторонній,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0023uxcu269y259w,pl,uk,wspaniały,чудовий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0024uxcuy3958jwz,pl,uk,wyczerpany,виснажений,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0025uxcuyg235d9t,pl,uk,wykwalifikowany,кваліфікований,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0026uxcu6prdlvpf,pl,uk,wzajemny,взаємний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0027uxcu0asa1dzm,pl,uk,zainteresowany,зацікавлений,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0028uxcuoo3wkvi1,pl,uk,znakomity,відмінний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn0029uxcu9twglv2q,pl,uk,znany,відомий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002auxcum2hoc7mj,pl,uk,zmienny,мінливий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002buxcugexvm02x,pl,uk,zaawansowany,просунутий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002cuxcuifrxu8vm,pl,uk,zrozumiały,зрозумілий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002duxcu5oair2te,pl,uk,wszechstronny,багатогранний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002euxcut2j15w7r,pl,uk,niezwykły,винятковий,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002fuxcu3funeq34,pl,uk,elokwentny,красномовний,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002guxcu116b3ye4,pl,uk,intensywniejszy,інтенсивніший,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002huxcuq2moglwp,pl,uk,mam pełną świadomość,маю повну свідомість,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002iuxcuk35c0ci1,pl,uk,jestem pod wrażeniem,я є під враженням,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002juxcu6ebthx3x,pl,uk,to nie przypadek,це не випадок,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002kuxcupxjz6dvo,pl,uk,nie mam nic przeciwko,не маю нічого проти,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002luxcui7r30pcx,pl,uk,nie ma mowy,нема мови,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002muxcuo2tqy5re,pl,uk,szczerze mówiąc,щиро кажучи,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002nuxcuroxcssrs,pl,uk,między nami mówiąc,між нами кажучи,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002ouxcu1lzeqmpy,pl,uk,nie mogę zaprzeczyć,не можу заперечити,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002puxcu54wx4f7p,pl,uk,to mnie nie dziwi,це мене не дивує,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002quxcujrd4wt22,pl,uk,to się nie zdarza,це не трапляється,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002ruxcu6vjhzx7h,pl,uk,to ma znaczenie,це має значення,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002suxcu74legd9m,pl,uk,to się zdarza,це трапляється,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002tuxcuyeqdsiyj,pl,uk,nie do wiary,не до віри,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002uuxcu1lc9ukxg,pl,uk,nie wiem dlaczego,не знаю чому,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002vuxcub5bkihs8,pl,uk,nie wiem jak,не знаю як,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002wuxcubyovjy18,pl,uk,daj mi chwilę,дай мені хвилю,[],2025-10-15 18:23:54.406,C2
+cmgsbkysn002xuxcu485ovxi1,pl,uk,nie przeszkadzaj,не заважай,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso002yuxcux3k2hghe,pl,uk,daj mi spokój,дай мені спокій,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso002zuxcurd37c14v,pl,uk,to się okaże,це покаже себе,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0030uxcu2zupwtqc,pl,uk,to mnie zaskoczyło,це мене здивувало,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0031uxcutt3njqxu,pl,uk,to brzmi dziwnie,це звучить дивно,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0032uxcu9rzvhcuc,pl,uk,to się udało,це вдалося,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0033uxcubdxdwpc0,pl,uk,to się nie udało,це не вдалося,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0034uxcuc9a8g13a,pl,uk,to nie jest łatwe,це не є легке,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0035uxcushyam3h6,pl,uk,to jest oczywiste,це є очевидне,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0036uxcu8hn01rqd,pl,uk,to się zgadza,це сходиться,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0037uxcu6fxrtcc4,pl,uk,to nieprawda,це неправда,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0038uxcukqnfiyf3,pl,uk,to się różni,це різниться,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso0039uxcuch3evtx8,pl,uk,to się powtarza,це повторюється,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso003auxcun32kuv1l,pl,uk,to brzmi głupio,це звучить дурно,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso003buxcu49hm7jpr,pl,uk,to działa,це працює,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso003duxcudpywq8f3,pl,uk,to mnie denerwuje,це мене дратує,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso003euxcum32vuvpk,pl,uk,to mnie cieszy,це мене радує,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso003fuxcugxzrs2wj,pl,uk,to mnie martwi,це мене турбує,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso003guxcu0jc9pnfj,pl,uk,to mnie nie obchodzi,це мене не обходить,[],2025-10-15 18:23:54.406,C2
+cmgsbkyso003huxcu3i5trmfg,pl,uk,to mnie nie dotyczy,це мене не стосується,[],2025-10-15 18:23:54.406,C2

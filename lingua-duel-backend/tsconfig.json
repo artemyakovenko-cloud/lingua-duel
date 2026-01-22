@@ -9,5 +9,11 @@
     "skipLibCheck": true,
     "outDir": "dist"
   },
-  "include": ["src", "prisma"]
+  "include": ["src", "prisma"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "prisma/seed.ts",
+    "prisma/seed_pl.ts"
+  ]
 }

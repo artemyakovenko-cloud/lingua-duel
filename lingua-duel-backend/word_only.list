@@ -1,0 +1,418 @@
+;
+; Archive created at 2026-01-21 19:01:02 CET
+;     dbname: postgres
+;     TOC Entries: 409
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 17.6
+;     Dumped by pg_dump version: 18.0
+;
+;
+; Selected TOC Entries:
+;
+;18; 2615 16494 SCHEMA - auth supabase_admin
+;14; 2615 16388 SCHEMA - extensions postgres
+;17; 2615 16624 SCHEMA - graphql supabase_admin
+;16; 2615 16613 SCHEMA - graphql_public supabase_admin
+;11; 2615 16386 SCHEMA - pgbouncer pgbouncer
+;9; 2615 16605 SCHEMA - realtime supabase_admin
+;19; 2615 16542 SCHEMA - storage supabase_admin
+;15; 2615 16653 SCHEMA - vault supabase_admin
+;6; 3079 16689 EXTENSION - pg_graphql 
+;4155; 0 0 COMMENT - EXTENSION pg_graphql 
+;4; 3079 16389 EXTENSION - pg_stat_statements 
+;4156; 0 0 COMMENT - EXTENSION pg_stat_statements 
+;2; 3079 16443 EXTENSION - pgcrypto 
+;4157; 0 0 COMMENT - EXTENSION pgcrypto 
+;5; 3079 16654 EXTENSION - supabase_vault 
+;4158; 0 0 COMMENT - EXTENSION supabase_vault 
+;3; 3079 16432 EXTENSION - uuid-ossp 
+;4159; 0 0 COMMENT - EXTENSION "uuid-ossp" 
+;1101; 1247 16782 TYPE auth aal_level supabase_auth_admin
+;1125; 1247 16923 TYPE auth code_challenge_method supabase_auth_admin
+;1098; 1247 16776 TYPE auth factor_status supabase_auth_admin
+;1095; 1247 16771 TYPE auth factor_type supabase_auth_admin
+;1051; 1247 37348 TYPE auth oauth_authorization_status supabase_auth_admin
+;1170; 1247 37421 TYPE auth oauth_client_type supabase_auth_admin
+;1137; 1247 17004 TYPE auth oauth_registration_type supabase_auth_admin
+;1054; 1247 37358 TYPE auth oauth_response_type supabase_auth_admin
+;1131; 1247 16965 TYPE auth one_time_token_type supabase_auth_admin
+;1212; 1247 46564 TYPE public CEFRLevel postgres
+;1150; 1247 17154 TYPE realtime action supabase_admin
+;1161; 1247 17115 TYPE realtime equality_op supabase_admin
+;1164; 1247 17129 TYPE realtime user_defined_filter supabase_admin
+;1185; 1247 17197 TYPE realtime wal_column supabase_admin
+;1182; 1247 17167 TYPE realtime wal_rls supabase_admin
+;1218; 1247 29571 TYPE storage buckettype supabase_storage_admin
+;372; 1255 16540 FUNCTION auth email() supabase_auth_admin
+;4160; 0 0 COMMENT auth FUNCTION email() supabase_auth_admin
+;391; 1255 16753 FUNCTION auth jwt() supabase_auth_admin
+;371; 1255 16539 FUNCTION auth role() supabase_auth_admin
+;4161; 0 0 COMMENT auth FUNCTION role() supabase_auth_admin
+;370; 1255 16538 FUNCTION auth uid() supabase_auth_admin
+;4162; 0 0 COMMENT auth FUNCTION uid() supabase_auth_admin
+;373; 1255 16597 FUNCTION extensions grant_pg_cron_access() supabase_admin
+;4163; 0 0 COMMENT extensions FUNCTION grant_pg_cron_access() supabase_admin
+;377; 1255 16618 FUNCTION extensions grant_pg_graphql_access() supabase_admin
+;4164; 0 0 COMMENT extensions FUNCTION grant_pg_graphql_access() supabase_admin
+;374; 1255 16599 FUNCTION extensions grant_pg_net_access() supabase_admin
+;4165; 0 0 COMMENT extensions FUNCTION grant_pg_net_access() supabase_admin
+;375; 1255 16609 FUNCTION extensions pgrst_ddl_watch() supabase_admin
+;376; 1255 16610 FUNCTION extensions pgrst_drop_watch() supabase_admin
+;378; 1255 16620 FUNCTION extensions set_graphql_placeholder() supabase_admin
+;4166; 0 0 COMMENT extensions FUNCTION set_graphql_placeholder() supabase_admin
+;320; 1255 16387 FUNCTION pgbouncer get_auth(text) supabase_admin
+;433; 1255 46469 FUNCTION public set_updated_at() postgres
+;406; 1255 17189 FUNCTION realtime apply_rls(jsonb, integer) supabase_admin
+;412; 1255 17274 FUNCTION realtime broadcast_changes(text, text, text, text, text, record, record, text) supabase_admin
+;408; 1255 17202 FUNCTION realtime build_prepared_statement_sql(text, regclass, realtime.wal_column[]) supabase_admin
+;404; 1255 17151 FUNCTION realtime cast(text, regtype) supabase_admin
+;403; 1255 17146 FUNCTION realtime check_equality_op(realtime.equality_op, regtype, text, text) supabase_admin
+;407; 1255 17198 FUNCTION realtime is_visible_through_filters(realtime.wal_column[], realtime.user_defined_filter[]) supabase_admin
+;409; 1255 17210 FUNCTION realtime list_changes(name, name, integer, integer) supabase_admin
+;402; 1255 17145 FUNCTION realtime quote_wal2json(regclass) supabase_admin
+;411; 1255 17273 FUNCTION realtime send(jsonb, text, text, boolean) supabase_admin
+;401; 1255 17143 FUNCTION realtime subscription_check_filters() supabase_admin
+;405; 1255 17178 FUNCTION realtime to_regrole(text) supabase_admin
+;410; 1255 17267 FUNCTION realtime topic() supabase_realtime_admin
+;416; 1255 29549 FUNCTION storage add_prefixes(text, text) supabase_storage_admin
+;397; 1255 17058 FUNCTION storage can_insert_object(text, text, uuid, jsonb) supabase_storage_admin
+;428; 1255 29589 FUNCTION storage delete_leaf_prefixes(text[], text[]) supabase_storage_admin
+;417; 1255 29550 FUNCTION storage delete_prefix(text, text) supabase_storage_admin
+;420; 1255 29553 FUNCTION storage delete_prefix_hierarchy_trigger() supabase_storage_admin
+;425; 1255 29568 FUNCTION storage enforce_bucket_name_length() supabase_storage_admin
+;394; 1255 17032 FUNCTION storage extension(text) supabase_storage_admin
+;393; 1255 17031 FUNCTION storage filename(text) supabase_storage_admin
+;392; 1255 17030 FUNCTION storage foldername(text) supabase_storage_admin
+;413; 1255 29531 FUNCTION storage get_level(text) supabase_storage_admin
+;414; 1255 29547 FUNCTION storage get_prefix(text) supabase_storage_admin
+;415; 1255 29548 FUNCTION storage get_prefixes(text) supabase_storage_admin
+;423; 1255 29566 FUNCTION storage get_size_by_bucket() supabase_storage_admin
+;399; 1255 17097 FUNCTION storage list_multipart_uploads_with_delimiter(text, text, text, integer, text, text) supabase_storage_admin
+;398; 1255 17060 FUNCTION storage list_objects_with_delimiter(text, text, text, integer, text, text) supabase_storage_admin
+;427; 1255 29588 FUNCTION storage lock_top_prefixes(text[], text[]) supabase_storage_admin
+;429; 1255 29590 FUNCTION storage objects_delete_cleanup() supabase_storage_admin
+;419; 1255 29552 FUNCTION storage objects_insert_prefix_trigger() supabase_storage_admin
+;430; 1255 29591 FUNCTION storage objects_update_cleanup() supabase_storage_admin
+;432; 1255 29596 FUNCTION storage objects_update_level_trigger() supabase_storage_admin
+;424; 1255 29567 FUNCTION storage objects_update_prefix_trigger() supabase_storage_admin
+;400; 1255 17113 FUNCTION storage operation() supabase_storage_admin
+;431; 1255 29592 FUNCTION storage prefixes_delete_cleanup() supabase_storage_admin
+;418; 1255 29551 FUNCTION storage prefixes_insert_trigger() supabase_storage_admin
+;395; 1255 17047 FUNCTION storage search(text, text, integer, integer, integer, text, text, text) supabase_storage_admin
+;422; 1255 29564 FUNCTION storage search_legacy_v1(text, text, integer, integer, integer, text, text, text) supabase_storage_admin
+;421; 1255 29563 FUNCTION storage search_v1_optimised(text, text, integer, integer, integer, text, text, text) supabase_storage_admin
+;426; 1255 29587 FUNCTION storage search_v2(text, text, integer, integer, text, text, text, text) supabase_storage_admin
+;396; 1255 17048 FUNCTION storage update_updated_at_column() supabase_storage_admin
+;266; 1259 16525 TABLE auth audit_log_entries supabase_auth_admin
+;4167; 0 0 COMMENT auth TABLE audit_log_entries supabase_auth_admin
+;283; 1259 16927 TABLE auth flow_state supabase_auth_admin
+;4168; 0 0 COMMENT auth TABLE flow_state supabase_auth_admin
+;274; 1259 16725 TABLE auth identities supabase_auth_admin
+;4169; 0 0 COMMENT auth TABLE identities supabase_auth_admin
+;4170; 0 0 COMMENT auth COLUMN identities.email supabase_auth_admin
+;265; 1259 16518 TABLE auth instances supabase_auth_admin
+;4171; 0 0 COMMENT auth TABLE instances supabase_auth_admin
+;278; 1259 16814 TABLE auth mfa_amr_claims supabase_auth_admin
+;4172; 0 0 COMMENT auth TABLE mfa_amr_claims supabase_auth_admin
+;277; 1259 16802 TABLE auth mfa_challenges supabase_auth_admin
+;4173; 0 0 COMMENT auth TABLE mfa_challenges supabase_auth_admin
+;276; 1259 16789 TABLE auth mfa_factors supabase_auth_admin
+;4174; 0 0 COMMENT auth TABLE mfa_factors supabase_auth_admin
+;4175; 0 0 COMMENT auth COLUMN mfa_factors.last_webauthn_challenge_data supabase_auth_admin
+;303; 1259 37361 TABLE auth oauth_authorizations supabase_auth_admin
+;308; 1259 58150 TABLE auth oauth_client_states supabase_auth_admin
+;4176; 0 0 COMMENT auth TABLE oauth_client_states supabase_auth_admin
+;285; 1259 17009 TABLE auth oauth_clients supabase_auth_admin
+;304; 1259 37394 TABLE auth oauth_consents supabase_auth_admin
+;284; 1259 16977 TABLE auth one_time_tokens supabase_auth_admin
+;264; 1259 16507 TABLE auth refresh_tokens supabase_auth_admin
+;4177; 0 0 COMMENT auth TABLE refresh_tokens supabase_auth_admin
+;263; 1259 16506 SEQUENCE auth refresh_tokens_id_seq supabase_auth_admin
+;4178; 0 0 SEQUENCE OWNED BY auth refresh_tokens_id_seq supabase_auth_admin
+;281; 1259 16856 TABLE auth saml_providers supabase_auth_admin
+;4179; 0 0 COMMENT auth TABLE saml_providers supabase_auth_admin
+;282; 1259 16874 TABLE auth saml_relay_states supabase_auth_admin
+;4180; 0 0 COMMENT auth TABLE saml_relay_states supabase_auth_admin
+;267; 1259 16533 TABLE auth schema_migrations supabase_auth_admin
+;4181; 0 0 COMMENT auth TABLE schema_migrations supabase_auth_admin
+;275; 1259 16755 TABLE auth sessions supabase_auth_admin
+;4182; 0 0 COMMENT auth TABLE sessions supabase_auth_admin
+;4183; 0 0 COMMENT auth COLUMN sessions.not_after supabase_auth_admin
+;4184; 0 0 COMMENT auth COLUMN sessions.refresh_token_hmac_key supabase_auth_admin
+;4185; 0 0 COMMENT auth COLUMN sessions.refresh_token_counter supabase_auth_admin
+;280; 1259 16841 TABLE auth sso_domains supabase_auth_admin
+;4186; 0 0 COMMENT auth TABLE sso_domains supabase_auth_admin
+;279; 1259 16832 TABLE auth sso_providers supabase_auth_admin
+;4187; 0 0 COMMENT auth TABLE sso_providers supabase_auth_admin
+;4188; 0 0 COMMENT auth COLUMN sso_providers.resource_id supabase_auth_admin
+;262; 1259 16495 TABLE auth users supabase_auth_admin
+;4189; 0 0 COMMENT auth TABLE users supabase_auth_admin
+;4190; 0 0 COMMENT auth COLUMN users.is_sso_user supabase_auth_admin
+;305; 1259 46451 TABLE public Game postgres
+;300; 1259 22869 TABLE public Room postgres
+;298; 1259 22854 TABLE public Round postgres
+;299; 1259 22861 TABLE public Score postgres
+;296; 1259 22830 TABLE public User postgres
+;297; 1259 22838 TABLE public Word postgres
+;295; 1259 22821 TABLE public _prisma_migrations postgres
+;294; 1259 17277 TABLE realtime messages supabase_realtime_admin
+;286; 1259 17025 TABLE realtime schema_migrations supabase_admin
+;291; 1259 17131 TABLE realtime subscription supabase_admin
+;290; 1259 17130 SEQUENCE realtime subscription_id_seq supabase_admin
+;268; 1259 16546 TABLE storage buckets supabase_storage_admin
+;4191; 0 0 COMMENT storage COLUMN buckets.owner supabase_storage_admin
+;302; 1259 29576 TABLE storage buckets_analytics supabase_storage_admin
+;306; 1259 58113 TABLE storage buckets_vectors supabase_storage_admin
+;270; 1259 16588 TABLE storage migrations supabase_storage_admin
+;269; 1259 16561 TABLE storage objects supabase_storage_admin
+;4192; 0 0 COMMENT storage COLUMN objects.owner supabase_storage_admin
+;301; 1259 29532 TABLE storage prefixes supabase_storage_admin
+;287; 1259 17062 TABLE storage s3_multipart_uploads supabase_storage_admin
+;288; 1259 17076 TABLE storage s3_multipart_uploads_parts supabase_storage_admin
+;307; 1259 58123 TABLE storage vector_indexes supabase_storage_admin
+;3625; 2604 16510 DEFAULT auth refresh_tokens id supabase_auth_admin
+;4111; 0 16525 TABLE DATA auth audit_log_entries supabase_auth_admin
+;4125; 0 16927 TABLE DATA auth flow_state supabase_auth_admin
+;4116; 0 16725 TABLE DATA auth identities supabase_auth_admin
+;4110; 0 16518 TABLE DATA auth instances supabase_auth_admin
+;4120; 0 16814 TABLE DATA auth mfa_amr_claims supabase_auth_admin
+;4119; 0 16802 TABLE DATA auth mfa_challenges supabase_auth_admin
+;4118; 0 16789 TABLE DATA auth mfa_factors supabase_auth_admin
+;4141; 0 37361 TABLE DATA auth oauth_authorizations supabase_auth_admin
+;4146; 0 58150 TABLE DATA auth oauth_client_states supabase_auth_admin
+;4127; 0 17009 TABLE DATA auth oauth_clients supabase_auth_admin
+;4142; 0 37394 TABLE DATA auth oauth_consents supabase_auth_admin
+;4126; 0 16977 TABLE DATA auth one_time_tokens supabase_auth_admin
+;4109; 0 16507 TABLE DATA auth refresh_tokens supabase_auth_admin
+;4123; 0 16856 TABLE DATA auth saml_providers supabase_auth_admin
+;4124; 0 16874 TABLE DATA auth saml_relay_states supabase_auth_admin
+;4112; 0 16533 TABLE DATA auth schema_migrations supabase_auth_admin
+;4117; 0 16755 TABLE DATA auth sessions supabase_auth_admin
+;4122; 0 16841 TABLE DATA auth sso_domains supabase_auth_admin
+;4121; 0 16832 TABLE DATA auth sso_providers supabase_auth_admin
+;4107; 0 16495 TABLE DATA auth users supabase_auth_admin
+;4143; 0 46451 TABLE DATA public Game postgres
+;4138; 0 22869 TABLE DATA public Room postgres
+;4136; 0 22854 TABLE DATA public Round postgres
+;4137; 0 22861 TABLE DATA public Score postgres
+;4134; 0 22830 TABLE DATA public User postgres
+4135; 0 22838 TABLE DATA public Word postgres
+;4133; 0 22821 TABLE DATA public _prisma_migrations postgres
+;4128; 0 17025 TABLE DATA realtime schema_migrations supabase_admin
+;4132; 0 17131 TABLE DATA realtime subscription supabase_admin
+;4113; 0 16546 TABLE DATA storage buckets supabase_storage_admin
+;4140; 0 29576 TABLE DATA storage buckets_analytics supabase_storage_admin
+;4144; 0 58113 TABLE DATA storage buckets_vectors supabase_storage_admin
+;4115; 0 16588 TABLE DATA storage migrations supabase_storage_admin
+;4114; 0 16561 TABLE DATA storage objects supabase_storage_admin
+;4139; 0 29532 TABLE DATA storage prefixes supabase_storage_admin
+;4129; 0 17062 TABLE DATA storage s3_multipart_uploads supabase_storage_admin
+;4130; 0 17076 TABLE DATA storage s3_multipart_uploads_parts supabase_storage_admin
+;4145; 0 58123 TABLE DATA storage vector_indexes supabase_storage_admin
+;3615; 0 16658 TABLE DATA vault secrets supabase_admin
+;4193; 0 0 SEQUENCE SET auth refresh_tokens_id_seq supabase_auth_admin
+;4194; 0 0 SEQUENCE SET realtime subscription_id_seq supabase_admin
+;3786; 2606 16827 CONSTRAINT auth mfa_amr_claims amr_id_pk supabase_auth_admin
+;3740; 2606 16531 CONSTRAINT auth audit_log_entries audit_log_entries_pkey supabase_auth_admin
+;3809; 2606 16933 CONSTRAINT auth flow_state flow_state_pkey supabase_auth_admin
+;3764; 2606 16951 CONSTRAINT auth identities identities_pkey supabase_auth_admin
+;3766; 2606 16961 CONSTRAINT auth identities identities_provider_id_provider_unique supabase_auth_admin
+;3738; 2606 16524 CONSTRAINT auth instances instances_pkey supabase_auth_admin
+;3788; 2606 16820 CONSTRAINT auth mfa_amr_claims mfa_amr_claims_session_id_authentication_method_pkey supabase_auth_admin
+;3784; 2606 16808 CONSTRAINT auth mfa_challenges mfa_challenges_pkey supabase_auth_admin
+;3776; 2606 17001 CONSTRAINT auth mfa_factors mfa_factors_last_challenged_at_key supabase_auth_admin
+;3778; 2606 16795 CONSTRAINT auth mfa_factors mfa_factors_pkey supabase_auth_admin
+;3858; 2606 37382 CONSTRAINT auth oauth_authorizations oauth_authorizations_authorization_code_key supabase_auth_admin
+;3860; 2606 37380 CONSTRAINT auth oauth_authorizations oauth_authorizations_authorization_id_key supabase_auth_admin
+;3862; 2606 37378 CONSTRAINT auth oauth_authorizations oauth_authorizations_pkey supabase_auth_admin
+;3882; 2606 58156 CONSTRAINT auth oauth_client_states oauth_client_states_pkey supabase_auth_admin
+;3819; 2606 17020 CONSTRAINT auth oauth_clients oauth_clients_pkey supabase_auth_admin
+;3866; 2606 37404 CONSTRAINT auth oauth_consents oauth_consents_pkey supabase_auth_admin
+;3868; 2606 37406 CONSTRAINT auth oauth_consents oauth_consents_user_client_unique supabase_auth_admin
+;3813; 2606 16986 CONSTRAINT auth one_time_tokens one_time_tokens_pkey supabase_auth_admin
+;3732; 2606 16514 CONSTRAINT auth refresh_tokens refresh_tokens_pkey supabase_auth_admin
+;3735; 2606 16738 CONSTRAINT auth refresh_tokens refresh_tokens_token_unique supabase_auth_admin
+;3798; 2606 16867 CONSTRAINT auth saml_providers saml_providers_entity_id_key supabase_auth_admin
+;3800; 2606 16865 CONSTRAINT auth saml_providers saml_providers_pkey supabase_auth_admin
+;3805; 2606 16881 CONSTRAINT auth saml_relay_states saml_relay_states_pkey supabase_auth_admin
+;3743; 2606 16537 CONSTRAINT auth schema_migrations schema_migrations_pkey supabase_auth_admin
+;3771; 2606 16759 CONSTRAINT auth sessions sessions_pkey supabase_auth_admin
+;3795; 2606 16848 CONSTRAINT auth sso_domains sso_domains_pkey supabase_auth_admin
+;3790; 2606 16839 CONSTRAINT auth sso_providers sso_providers_pkey supabase_auth_admin
+;3725; 2606 16921 CONSTRAINT auth users users_phone_key supabase_auth_admin
+;3727; 2606 16501 CONSTRAINT auth users users_pkey supabase_auth_admin
+;3872; 2606 46461 CONSTRAINT public Game Game_pkey postgres
+;3849; 2606 22876 CONSTRAINT public Room Room_pkey postgres
+;3844; 2606 22860 CONSTRAINT public Round Round_pkey postgres
+;3846; 2606 22868 CONSTRAINT public Score Score_pkey postgres
+;3837; 2606 22837 CONSTRAINT public User User_pkey postgres
+;3840; 2606 22845 CONSTRAINT public Word Word_pkey postgres
+;3835; 2606 22829 CONSTRAINT public _prisma_migrations _prisma_migrations_pkey postgres
+;3833; 2606 17291 CONSTRAINT realtime messages messages_pkey supabase_realtime_admin
+;3829; 2606 17139 CONSTRAINT realtime subscription pk_subscription supabase_admin
+;3821; 2606 17029 CONSTRAINT realtime schema_migrations schema_migrations_pkey supabase_admin
+;3854; 2606 58146 CONSTRAINT storage buckets_analytics buckets_analytics_pkey supabase_storage_admin
+;3746; 2606 16554 CONSTRAINT storage buckets buckets_pkey supabase_storage_admin
+;3876; 2606 58122 CONSTRAINT storage buckets_vectors buckets_vectors_pkey supabase_storage_admin
+;3756; 2606 16595 CONSTRAINT storage migrations migrations_name_key supabase_storage_admin
+;3758; 2606 16593 CONSTRAINT storage migrations migrations_pkey supabase_storage_admin
+;3754; 2606 16571 CONSTRAINT storage objects objects_pkey supabase_storage_admin
+;3852; 2606 29541 CONSTRAINT storage prefixes prefixes_pkey supabase_storage_admin
+;3826; 2606 17085 CONSTRAINT storage s3_multipart_uploads_parts s3_multipart_uploads_parts_pkey supabase_storage_admin
+;3824; 2606 17070 CONSTRAINT storage s3_multipart_uploads s3_multipart_uploads_pkey supabase_storage_admin
+;3879; 2606 58132 CONSTRAINT storage vector_indexes vector_indexes_pkey supabase_storage_admin
+;3741; 1259 16532 INDEX auth audit_logs_instance_id_idx supabase_auth_admin
+;3715; 1259 16748 INDEX auth confirmation_token_idx supabase_auth_admin
+;3716; 1259 16750 INDEX auth email_change_token_current_idx supabase_auth_admin
+;3717; 1259 16751 INDEX auth email_change_token_new_idx supabase_auth_admin
+;3774; 1259 16829 INDEX auth factor_id_created_at_idx supabase_auth_admin
+;3807; 1259 16937 INDEX auth flow_state_created_at_idx supabase_auth_admin
+;3762; 1259 16917 INDEX auth identities_email_idx supabase_auth_admin
+;4195; 0 0 COMMENT auth INDEX identities_email_idx supabase_auth_admin
+;3767; 1259 16745 INDEX auth identities_user_id_idx supabase_auth_admin
+;3810; 1259 16934 INDEX auth idx_auth_code supabase_auth_admin
+;3880; 1259 58157 INDEX auth idx_oauth_client_states_created_at supabase_auth_admin
+;3811; 1259 16935 INDEX auth idx_user_id_auth_method supabase_auth_admin
+;3782; 1259 16940 INDEX auth mfa_challenge_created_at_idx supabase_auth_admin
+;3779; 1259 16801 INDEX auth mfa_factors_user_friendly_name_unique supabase_auth_admin
+;3780; 1259 16946 INDEX auth mfa_factors_user_id_idx supabase_auth_admin
+;3856; 1259 37393 INDEX auth oauth_auth_pending_exp_idx supabase_auth_admin
+;3817; 1259 17024 INDEX auth oauth_clients_deleted_at_idx supabase_auth_admin
+;3863; 1259 37419 INDEX auth oauth_consents_active_client_idx supabase_auth_admin
+;3864; 1259 37417 INDEX auth oauth_consents_active_user_client_idx supabase_auth_admin
+;3869; 1259 37418 INDEX auth oauth_consents_user_order_idx supabase_auth_admin
+;3814; 1259 16993 INDEX auth one_time_tokens_relates_to_hash_idx supabase_auth_admin
+;3815; 1259 16992 INDEX auth one_time_tokens_token_hash_hash_idx supabase_auth_admin
+;3816; 1259 16994 INDEX auth one_time_tokens_user_id_token_type_key supabase_auth_admin
+;3718; 1259 16752 INDEX auth reauthentication_token_idx supabase_auth_admin
+;3719; 1259 16749 INDEX auth recovery_token_idx supabase_auth_admin
+;3728; 1259 16515 INDEX auth refresh_tokens_instance_id_idx supabase_auth_admin
+;3729; 1259 16516 INDEX auth refresh_tokens_instance_id_user_id_idx supabase_auth_admin
+;3730; 1259 16744 INDEX auth refresh_tokens_parent_idx supabase_auth_admin
+;3733; 1259 16831 INDEX auth refresh_tokens_session_id_revoked_idx supabase_auth_admin
+;3736; 1259 16936 INDEX auth refresh_tokens_updated_at_idx supabase_auth_admin
+;3801; 1259 16873 INDEX auth saml_providers_sso_provider_id_idx supabase_auth_admin
+;3802; 1259 16938 INDEX auth saml_relay_states_created_at_idx supabase_auth_admin
+;3803; 1259 16888 INDEX auth saml_relay_states_for_email_idx supabase_auth_admin
+;3806; 1259 16887 INDEX auth saml_relay_states_sso_provider_id_idx supabase_auth_admin
+;3768; 1259 16939 INDEX auth sessions_not_after_idx supabase_auth_admin
+;3769; 1259 37431 INDEX auth sessions_oauth_client_id_idx supabase_auth_admin
+;3772; 1259 16830 INDEX auth sessions_user_id_idx supabase_auth_admin
+;3793; 1259 16855 INDEX auth sso_domains_domain_idx supabase_auth_admin
+;3796; 1259 16854 INDEX auth sso_domains_sso_provider_id_idx supabase_auth_admin
+;3791; 1259 16840 INDEX auth sso_providers_resource_id_idx supabase_auth_admin
+;3792; 1259 17002 INDEX auth sso_providers_resource_id_pattern_idx supabase_auth_admin
+;3781; 1259 16999 INDEX auth unique_phone_factor_per_user supabase_auth_admin
+;3773; 1259 16828 INDEX auth user_id_created_at_idx supabase_auth_admin
+;3720; 1259 16908 INDEX auth users_email_partial_key supabase_auth_admin
+;4196; 0 0 COMMENT auth INDEX users_email_partial_key supabase_auth_admin
+;3721; 1259 16746 INDEX auth users_instance_id_email_idx supabase_auth_admin
+;3722; 1259 16505 INDEX auth users_instance_id_idx supabase_auth_admin
+;3723; 1259 16963 INDEX auth users_is_anonymous_idx supabase_auth_admin
+;3870; 1259 50302 INDEX public Game_one_active_per_user postgres
+;3847; 1259 22878 INDEX public Room_code_key postgres
+;3838; 1259 37574 INDEX public Word_langFrom_langTo_textFrom_textToCorrect_key postgres
+;3841; 1259 37573 INDEX public by_lang_pair postgres
+;3842; 1259 46589 INDEX public by_lang_pair_level postgres
+;3873; 1259 46579 INDEX public idx_games_created postgres
+;3874; 1259 46578 INDEX public idx_games_user_created postgres
+;3827; 1259 17292 INDEX realtime ix_realtime_subscription_entity supabase_admin
+;3831; 1259 17293 INDEX realtime messages_inserted_at_topic_index supabase_realtime_admin
+;3830; 1259 17188 INDEX realtime subscription_subscription_id_entity_filters_key supabase_admin
+;3744; 1259 16560 INDEX storage bname supabase_storage_admin
+;3747; 1259 16582 INDEX storage bucketid_objname supabase_storage_admin
+;3855; 1259 58147 INDEX storage buckets_analytics_unique_name_idx supabase_storage_admin
+;3822; 1259 17096 INDEX storage idx_multipart_uploads_list supabase_storage_admin
+;3748; 1259 29559 INDEX storage idx_name_bucket_level_unique supabase_storage_admin
+;3749; 1259 17061 INDEX storage idx_objects_bucket_id_name supabase_storage_admin
+;3750; 1259 29561 INDEX storage idx_objects_lower_name supabase_storage_admin
+;3850; 1259 29562 INDEX storage idx_prefixes_lower_name supabase_storage_admin
+;3751; 1259 16583 INDEX storage name_prefix_search supabase_storage_admin
+;3752; 1259 29560 INDEX storage objects_bucket_id_level_idx supabase_storage_admin
+;3877; 1259 58138 INDEX storage vector_indexes_name_bucket_id_idx supabase_storage_admin
+;3917; 2620 46470 TRIGGER public Game trg_game_updated_at postgres
+;3914; 2620 17144 TRIGGER realtime subscription tr_check_filters supabase_admin
+;3909; 2620 29569 TRIGGER storage buckets enforce_bucket_name_length_trigger supabase_storage_admin
+;3910; 2620 29599 TRIGGER storage objects objects_delete_delete_prefix supabase_storage_admin
+;3911; 2620 29555 TRIGGER storage objects objects_insert_create_prefix supabase_storage_admin
+;3912; 2620 29598 TRIGGER storage objects objects_update_create_prefix supabase_storage_admin
+;3915; 2620 29565 TRIGGER storage prefixes prefixes_create_hierarchy supabase_storage_admin
+;3916; 2620 29600 TRIGGER storage prefixes prefixes_delete_hierarchy supabase_storage_admin
+;3913; 2620 17049 TRIGGER storage objects update_objects_updated_at supabase_storage_admin
+;3885; 2606 16732 FK CONSTRAINT auth identities identities_user_id_fkey supabase_auth_admin
+;3890; 2606 16821 FK CONSTRAINT auth mfa_amr_claims mfa_amr_claims_session_id_fkey supabase_auth_admin
+;3889; 2606 16809 FK CONSTRAINT auth mfa_challenges mfa_challenges_auth_factor_id_fkey supabase_auth_admin
+;3888; 2606 16796 FK CONSTRAINT auth mfa_factors mfa_factors_user_id_fkey supabase_auth_admin
+;3903; 2606 37383 FK CONSTRAINT auth oauth_authorizations oauth_authorizations_client_id_fkey supabase_auth_admin
+;3904; 2606 37388 FK CONSTRAINT auth oauth_authorizations oauth_authorizations_user_id_fkey supabase_auth_admin
+;3905; 2606 37412 FK CONSTRAINT auth oauth_consents oauth_consents_client_id_fkey supabase_auth_admin
+;3906; 2606 37407 FK CONSTRAINT auth oauth_consents oauth_consents_user_id_fkey supabase_auth_admin
+;3895; 2606 16987 FK CONSTRAINT auth one_time_tokens one_time_tokens_user_id_fkey supabase_auth_admin
+;3883; 2606 16765 FK CONSTRAINT auth refresh_tokens refresh_tokens_session_id_fkey supabase_auth_admin
+;3892; 2606 16868 FK CONSTRAINT auth saml_providers saml_providers_sso_provider_id_fkey supabase_auth_admin
+;3893; 2606 16941 FK CONSTRAINT auth saml_relay_states saml_relay_states_flow_state_id_fkey supabase_auth_admin
+;3894; 2606 16882 FK CONSTRAINT auth saml_relay_states saml_relay_states_sso_provider_id_fkey supabase_auth_admin
+;3886; 2606 37426 FK CONSTRAINT auth sessions sessions_oauth_client_id_fkey supabase_auth_admin
+;3887; 2606 16760 FK CONSTRAINT auth sessions sessions_user_id_fkey supabase_auth_admin
+;3891; 2606 16849 FK CONSTRAINT auth sso_domains sso_domains_sso_provider_id_fkey supabase_auth_admin
+;3907; 2606 46590 FK CONSTRAINT public Game Game_userId_fkey postgres
+;3899; 2606 46464 FK CONSTRAINT public Round Round_gameId_fkey postgres
+;3900; 2606 22889 FK CONSTRAINT public Round Round_wordId_fkey postgres
+;3901; 2606 22894 FK CONSTRAINT public Score Score_userId_fkey postgres
+;3884; 2606 16572 FK CONSTRAINT storage objects objects_bucketId_fkey supabase_storage_admin
+;3902; 2606 29542 FK CONSTRAINT storage prefixes prefixes_bucketId_fkey supabase_storage_admin
+;3896; 2606 17071 FK CONSTRAINT storage s3_multipart_uploads s3_multipart_uploads_bucket_id_fkey supabase_storage_admin
+;3897; 2606 17091 FK CONSTRAINT storage s3_multipart_uploads_parts s3_multipart_uploads_parts_bucket_id_fkey supabase_storage_admin
+;3898; 2606 17086 FK CONSTRAINT storage s3_multipart_uploads_parts s3_multipart_uploads_parts_upload_id_fkey supabase_storage_admin
+;3908; 2606 58133 FK CONSTRAINT storage vector_indexes vector_indexes_bucket_id_fkey supabase_storage_admin
+;4069; 0 16525 ROW SECURITY auth audit_log_entries supabase_auth_admin
+;4083; 0 16927 ROW SECURITY auth flow_state supabase_auth_admin
+;4074; 0 16725 ROW SECURITY auth identities supabase_auth_admin
+;4068; 0 16518 ROW SECURITY auth instances supabase_auth_admin
+;4078; 0 16814 ROW SECURITY auth mfa_amr_claims supabase_auth_admin
+;4077; 0 16802 ROW SECURITY auth mfa_challenges supabase_auth_admin
+;4076; 0 16789 ROW SECURITY auth mfa_factors supabase_auth_admin
+;4084; 0 16977 ROW SECURITY auth one_time_tokens supabase_auth_admin
+;4067; 0 16507 ROW SECURITY auth refresh_tokens supabase_auth_admin
+;4081; 0 16856 ROW SECURITY auth saml_providers supabase_auth_admin
+;4082; 0 16874 ROW SECURITY auth saml_relay_states supabase_auth_admin
+;4070; 0 16533 ROW SECURITY auth schema_migrations supabase_auth_admin
+;4075; 0 16755 ROW SECURITY auth sessions supabase_auth_admin
+;4080; 0 16841 ROW SECURITY auth sso_domains supabase_auth_admin
+;4079; 0 16832 ROW SECURITY auth sso_providers supabase_auth_admin
+;4066; 0 16495 ROW SECURITY auth users supabase_auth_admin
+;4096; 0 46451 ROW SECURITY public Game postgres
+;4093; 0 22869 ROW SECURITY public Room postgres
+;4091; 0 22854 ROW SECURITY public Round postgres
+;4092; 0 22861 ROW SECURITY public Score postgres
+;4089; 0 22830 ROW SECURITY public User postgres
+;4090; 0 22838 ROW SECURITY public Word postgres
+;4088; 0 22821 ROW SECURITY public _prisma_migrations postgres
+;4105; 3256 48790 POLICY public _prisma_migrations block_all_on_migrations postgres
+;4100; 3256 48740 POLICY public Game game_insert_own postgres
+;4099; 3256 48739 POLICY public Game game_select_own postgres
+;4101; 3256 48741 POLICY public Round round_select_own postgres
+;4102; 3256 48742 POLICY public Score score_select_own postgres
+;4103; 3256 48743 POLICY public User user_select_self postgres
+;4104; 3256 48744 POLICY public Word word_read_all postgres
+;4087; 0 17277 ROW SECURITY realtime messages supabase_realtime_admin
+;4071; 0 16546 ROW SECURITY storage buckets supabase_storage_admin
+;4095; 0 29576 ROW SECURITY storage buckets_analytics supabase_storage_admin
+;4097; 0 58113 ROW SECURITY storage buckets_vectors supabase_storage_admin
+;4073; 0 16588 ROW SECURITY storage migrations supabase_storage_admin
+;4072; 0 16561 ROW SECURITY storage objects supabase_storage_admin
+;4094; 0 29532 ROW SECURITY storage prefixes supabase_storage_admin
+;4085; 0 17062 ROW SECURITY storage s3_multipart_uploads supabase_storage_admin
+;4086; 0 17076 ROW SECURITY storage s3_multipart_uploads_parts supabase_storage_admin
+;4098; 0 58123 ROW SECURITY storage vector_indexes supabase_storage_admin
+;4106; 6104 16426 PUBLICATION - supabase_realtime postgres
+;3608; 3466 16621 EVENT TRIGGER - issue_graphql_placeholder supabase_admin
+;3613; 3466 16700 EVENT TRIGGER - issue_pg_cron_access supabase_admin
+;3607; 3466 16619 EVENT TRIGGER - issue_pg_graphql_access supabase_admin
+;3614; 3466 16703 EVENT TRIGGER - issue_pg_net_access supabase_admin
+;3609; 3466 16622 EVENT TRIGGER - pgrst_ddl_watch supabase_admin
+;3610; 3466 16623 EVENT TRIGGER - pgrst_drop_watch supabase_admin

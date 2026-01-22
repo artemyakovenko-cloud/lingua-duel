@@ -2,7 +2,7 @@ import { useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useUser } from '../store/useUser';
 
-export default function UserInfo() {
+export default function Profile() {
   const nav = useNavigate();
   const { nickname, rename } = useUser();
   const [nick, setNick] = useState(nickname || '');

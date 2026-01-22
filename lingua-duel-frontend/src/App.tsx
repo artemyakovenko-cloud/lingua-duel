@@ -9,7 +9,9 @@ export default function App() {
         <Link to="/" className="link">Lingua Duel</Link>
         <Link to="/profile" className="nick link">{nickname ? `@${nickname}` : ''} ⚙️</Link>
       </div>
-      <Outlet />
+      <main>
+        <Outlet /> {/* ← тут з’явиться Home / Game / Result */}
+      </main>
     </div>
   );
 }
